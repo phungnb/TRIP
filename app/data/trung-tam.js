@@ -52,6 +52,8 @@ var TRUNG_TAM_TINH_LAI = { "quang-tri": 1 };
       hubs.forEach(function (h) { var d = hav(x.lat, x.lng, h.lat, h.lng); if (h.island && d > 30) return; if (d < bd) { bd = d; best = h; } });
       if (!best || best.main) { /* gần thủ phủ nhất: giữ km đã kiểm tay */
         if (best && TRUNG_TAM_TINH_LAI[prov.id] && /^(rh|bs|dm)-/.test(x.id)) x.dist = Math.round(bd);
+        /* điểm thêm sau chưa có km (làng nghề ln-…): tính theo đường chim bay từ thủ phủ */
+        else if (best && x.dist == null) x.dist = Math.round(bd);
         return;
       }
       x.dist = Math.round(bd);

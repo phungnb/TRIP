@@ -11,7 +11,7 @@ const fold = s => String(s || "").toLowerCase().replace(/đ/g, "d").normalize("N
 const main = s => String(s || "").split(" (")[0].split(" — ")[0].trim();
 const kb = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/buitrip-ai/js-port/kb.json"), "utf8"));
 const ctx = { console }; ctx.window = ctx; vm.createContext(ctx);
-for (const f of ["data/prov-data.js", "data/bo-sung.js", "data/dia-diem-moi.js", "data/an-o-moi.js", "data/lam-giau.js", "data/racehub-places.js"]) {
+for (const f of ["data/prov-data.js", "data/bo-sung.js", "data/dia-diem-moi.js", "data/lang-nghe.js", "data/an-o-moi.js", "data/lam-giau.js", "data/racehub-places.js"]) {
   const p = path.join(ROOT, "app", f); if (fs.existsSync(p)) try { vm.runInContext(fs.readFileSync(p, "utf8") + "\n;this.PROV_DATA=typeof PROV_DATA!=='undefined'?PROV_DATA:this.PROV_DATA;", ctx); } catch (e) { console.error("bỏ qua", f, e.message); }
 }
 const TEN = new Set(), TINH = new Set();
