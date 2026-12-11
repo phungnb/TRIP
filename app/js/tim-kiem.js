@@ -122,16 +122,29 @@
     }
     /* Gõ theo nhóm ("làng nghề", "làng hoa Huế", "xưởng thủ công Bắc Ninh"): trả mọi địa danh cùng chủ đề,
        có tên tỉnh (mới hoặc cũ) trong câu thì chỉ lấy tỉnh đó */
-    var nq = norm(q), THEME = [["lang-nghe", / (lang nghe|xuong thu cong|nghe thu cong|nghe truyen thong|lang nghe truyen thong) /], ["lang-hoa", / (lang hoa|vuon hoa|cay canh|hoa kieng|cay kieng) /]];
+    var nq = norm(q), THEME = [["lang-nghe", /lang nghe truyen thong|lang nghe|xuong thu cong|nghe thu cong|nghe truyen thong/],
+      ["lang-hoa", /lang hoa|vuon hoa|cay canh|hoa kieng|cay kieng/],
+      ["chua-thap", /chua chien|den chua|thap cham|thap co|chua|den|thap/],
+      ["suoi-thac", /suoi khoang nong|suoi nuoc nong|suoi khoang|thac nuoc|suoi thac|suoi|thac/]];
+    /* chỉ khi câu gõ là tên nhóm (có thể kèm tên tỉnh và vài từ nối): "chùa Huế", "suối thác Lâm Đồng".
+       Gõ tên riêng ("Chùa Thiên Mụ") thì không bung cả nhóm. */
+    var only = PROV_DATA.filter(function (prov) {
+      var names = [prov.name].concat((typeof SAP_NHAP !== "undefined" && SAP_NHAP[prov.id]) || []);
+      return names.some(function (nm) { var k = norm(nm).trim(); return k.length >= 3 && nq.indexOf(" " + k + " ") >= 0; });
+    });
+    var rest = nq, oldHit = {};
+    only.forEach(function (prov) { [prov.name].concat((typeof SAP_NHAP !== "undefined" && SAP_NHAP[prov.id]) || []).forEach(function (nm, i) { var k = " " + norm(nm).trim() + " "; if (rest.indexOf(k) >= 0 && nm !== prov.name) oldHit[prov.id] = nm; rest = rest.split(k).join(" "); }); });
     THEME.forEach(function (t) {
-      if (!t[1].test(nq)) return;
-      var only = PROV_DATA.filter(function (prov) {
-        var names = [prov.name].concat((typeof SAP_NHAP !== "undefined" && SAP_NHAP[prov.id]) || []);
-        return names.some(function (nm) { var k = norm(nm).trim(); return k.length >= 3 && nq.indexOf(" " + k + " ") >= 0; });
-      });
+      var m = (" " + rest + " ").replace(/\s+/g, " ").match(new RegExp(" (" + t[1].source + ") "));
+      if (!m) return;
+      var left = (" " + rest + " ").replace(" " + m[1] + " ", " ").replace(/ (o|tai|cac|nhung|dep|noi tieng|gan|va|di) /g, " ").replace(/ (o|tai|cac|nhung|dep|noi tieng|gan|va|di) /g, " ").trim();
+      if (left) return;
       (only.length ? only : PROV_DATA).forEach(function (prov) {
+        var on = oldHit[prov.id];
         prov.places.forEach(function (x) {
-          if (x.theme === t[0] && !res.some(function (r) { return r.kind === "place" && r.x && r.x.id === x.id; })) res.push({ kind: "place", prov: prov, x: x, s: 65 });
+          /* gõ tên tỉnh cũ ("chùa Bình Định"): chỉ lấy điểm thuộc vùng tỉnh cũ đó */
+          if (on && x.old_prov !== on && (x.address || "").indexOf(on) < 0 && x.name.indexOf(on) < 0) return;
+          if (x.theme === t[0] && !res.some(function (r) { return r.kind === "place" && r.x && r.x.id === x.id; })) res.push({ kind: "place", prov: prov, x: x, s: 72 });
         });
       });
     });

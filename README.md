@@ -3,7 +3,7 @@
 App web cho người đi tự túc: địa danh, chỗ ở, món ăn, phương tiện, lịch trình mẫu và chi phí, kèm ngày kiểm giá.
 
 - **App:** https://buitrip.com (Vercel tự triển khai từ nhánh `main`, thư mục gốc `app/`).
-- **Số đếm hiện tại (11/12/2026):** 988 địa danh · 696 chỗ ở · 646 món · 34 tỉnh/thành. Số này đếm sau khi nạp đủ các file dữ liệu của app (xem mục Nguồn dữ liệu), bằng `node tests/du-lieu.mjs`.
+- **Số đếm hiện tại (11/12/2026):** 1094 địa danh · 696 chỗ ở · 646 món · 34 tỉnh/thành. Số này đếm sau khi nạp đủ các file dữ liệu của app (xem mục Nguồn dữ liệu), bằng `node tests/du-lieu.mjs`.
 - **Mọi giá là khoảng giá từ nguồn công khai, kèm ngày kiểm.** Chỗ ở chưa kiểm chứng ghi rõ "Chưa kiểm chứng / chưa đối tác / chưa thu phí". Chỗ nào chưa có dữ liệu thì ghi rõ chưa có, không đoán.
 
 ## Nguồn dữ liệu: một nguồn duy nhất
@@ -18,7 +18,7 @@ App nạp dữ liệu theo thứ tự, file sau nối thêm hoặc sửa file tr
 4. `app/data/lam-giau.js` — thông tin làm giàu cho địa danh (sinh bằng `tools/nhap-lam-giau.js`).
 5. `app/data/bo-sung.js` — bổ sung điểm hot và giá vé kiểm tay, sửa theo id.
 6. `app/data/dia-diem-moi.js` — địa danh bổ sung theo tỉnh (từ các file bổ sung 23/11/2026).
-7. `app/data/lang-nghe.js` — làng nghề, làng hoa, xưởng thủ công, điểm nhỏ đáng ghé (đợt 11/12/2026, tọa độ và giá là ước tính, chưa kiểm); gắn `theme` cho cả địa danh có sẵn để lọc "Làng nghề", "Làng hoa" ở trang tỉnh và tìm theo cụm "làng nghề", "làng hoa".
+7. `app/data/lang-nghe.js` — làng nghề, làng hoa, xưởng thủ công, chùa, đền, tháp, suối, thác, điểm nhỏ đáng ghé (đợt 11/12/2026, tọa độ và giá là ước tính, chưa kiểm); gắn `theme` cho cả địa danh có sẵn để lọc "Làng nghề", "Làng hoa", "Chùa, đền, tháp", "Suối, thác" ở trang tỉnh và tìm theo nhóm ("chùa Huế", "suối thác Lâm Đồng").
 8. `app/data/an-o-moi.js` — món ăn và chỗ ở bổ sung (sinh bằng `tools/nhap-an-o.mjs`).
 9. `app/data/gia-tham-khao.js` — giá vé tham khảo kèm ngày kiểm, sinh bằng `node tools/nhap-gia-tham-khao.mjs` từ `tools/nguon/`, không sửa tay.
 10. `app/data/trung-tam.js` — mốc tính khoảng cách từng tỉnh và nhãn khoảng cách.
