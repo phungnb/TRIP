@@ -120,6 +120,21 @@
         if (!res.some(function (r) { return r.kind === "place" && r.prov.id === ap.id && r.x.id === x.id; })) res.push({ kind: "place", prov: ap, x: x, s: 70 });
       });
     }
+    /* Gõ theo nhóm ("làng nghề", "làng hoa Huế", "xưởng thủ công Bắc Ninh"): trả mọi địa danh cùng chủ đề,
+       có tên tỉnh (mới hoặc cũ) trong câu thì chỉ lấy tỉnh đó */
+    var nq = norm(q), THEME = [["lang-nghe", / (lang nghe|xuong thu cong|nghe thu cong|nghe truyen thong|lang nghe truyen thong) /], ["lang-hoa", / (lang hoa|vuon hoa|cay canh|hoa kieng|cay kieng) /]];
+    THEME.forEach(function (t) {
+      if (!t[1].test(nq)) return;
+      var only = PROV_DATA.filter(function (prov) {
+        var names = [prov.name].concat((typeof SAP_NHAP !== "undefined" && SAP_NHAP[prov.id]) || []);
+        return names.some(function (nm) { var k = norm(nm).trim(); return k.length >= 3 && nq.indexOf(" " + k + " ") >= 0; });
+      });
+      (only.length ? only : PROV_DATA).forEach(function (prov) {
+        prov.places.forEach(function (x) {
+          if (x.theme === t[0] && !res.some(function (r) { return r.kind === "place" && r.x && r.x.id === x.id; })) res.push({ kind: "place", prov: prov, x: x, s: 65 });
+        });
+      });
+    });
     res.sort(function (a, b) { return (b.s - a.s) || (ORDER[a.kind] - ORDER[b.kind]); });
     res.loose = loose;
     return res;

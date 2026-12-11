@@ -12,7 +12,7 @@ const kb = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/buitrip-ai/js-port/
 /* tên địa danh trong dữ liệu app: đọc prov-data.js, bo-sung.js… trong vm cho chắc */
 import vm from "node:vm";
 const ctx = { window: {}, console }; ctx.window = ctx; vm.createContext(ctx);
-for (const f of ["data/prov-data.js", "data/bo-sung.js", "data/dia-diem-moi.js", "data/lam-giau.js", "data/racehub-places.js"]) {
+for (const f of ["data/prov-data.js", "data/bo-sung.js", "data/dia-diem-moi.js", "data/lang-nghe.js", "data/lam-giau.js", "data/racehub-places.js"]) {
   const p = path.join(ROOT, "app", f); if (fs.existsSync(p)) try { vm.runInContext(fs.readFileSync(p, "utf8") + "\n;this.PROV_DATA=typeof PROV_DATA!=='undefined'?PROV_DATA:this.PROV_DATA;", ctx); } catch (e) { console.error("bỏ qua", f, e.message); }
 }
 const TEN = new Set(); (ctx.PROV_DATA || []).forEach(p => p.places.forEach(x => TEN.add(fold(main(x.name)))));
