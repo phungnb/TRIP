@@ -23,7 +23,18 @@
   "làm sao để đến {p}",
   "bắt xe gì về {p}",
   "sài gòn ra {p} đi gì",
-  "{p} đi limousine được không"
+  "{p} đi limousine được không",
+  "từ {a} đi {b} bằng gì",
+  "từ {a} lên {b} mất bao lâu",
+  "{a} đi {b} đường nào nhanh nhất",
+  "đường từ {a} tới {b} đi quốc lộ nào",
+  "chạy xe máy từ {a} về {b} được không",
+  "{a} cách {b} bao xa",
+  "đi {b} từ {a} có xe khách không",
+  "từ {a} ra {b} có tàu không",
+  "đi {p} theo quốc lộ nào",
+  "đường lên {p} có đèo không",
+  "tự lái ô tô đi {p} đường có dễ không"
  ],
  "dilai": [
   "thuê xe máy ở {p}",
@@ -128,7 +139,9 @@
   "{p} 2 người hết bao nhiêu",
   "tổng chi phí chuyến {p}",
   "đi {p} có đắt không",
-  "dự trù tiền đi {p}"
+  "dự trù tiền đi {p}",
+  "đi {a} rồi {b} 5 ngày hết bao nhiêu",
+  "combo {a} {b} tốn khoảng bao nhiêu"
  ],
  "lichtrinh": [
   "lịch trình {p} 3 ngày",
@@ -142,7 +155,16 @@
   "sắp xếp lịch đi {p}",
   "{p} nên đi điểm nào trước",
   "plan đi {p}",
-  "{p} cuối tuần đi đâu cho hết"
+  "{p} cuối tuần đi đâu cho hết",
+  "lộ trình {a} {b} 3 ngày",
+  "lên lịch đi {a} rồi qua {b}",
+  "cung đường {a} {b} nên đi mấy ngày",
+  "đi {a} kết hợp {b} 4 ngày được không",
+  "gợi ý lộ trình {a} rồi {b}",
+  "nên đi {a} trước hay {b} trước",
+  "cung đường {p} đẹp nhất đi thế nào",
+  "lộ trình phượt {p} mấy ngày",
+  "vòng cung {p} đi theo thứ tự nào"
  ],
  "chatchem": [
   "{p} có bị chặt chém không",
@@ -186,7 +208,11 @@
   "{p} chụp ảnh ở đâu đẹp",
   "danh lam ở {p}",
   "{p} có gì để xem",
-  "{p} có chỗ nào cho trẻ con chơi"
+  "{p} có chỗ nào cho trẻ con chơi",
+  "trên đường từ {a} đi {b} ghé đâu chơi",
+  "dọc đường {a} {b} có điểm nào đẹp",
+  "từ {a} đi {b} nên dừng chân ở đâu",
+  "đi {p} dọc đường có gì đáng ghé"
  ],
  "khancap": [
   "số cấp cứu ở {p}",

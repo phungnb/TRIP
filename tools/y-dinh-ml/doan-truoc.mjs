@@ -20,5 +20,5 @@ for (let i = 0; i < Q.length; i += 1) { /* từng câu một như trên trình d
   B.forEach((q, j) => { const r = A.yDinhTuVecto(dau, o.data.slice(j * d, (j + 1) * d)); out[q] = { y: r.y, p: +r.p.toFixed(3) }; });
 }
 const bam = crypto.createHash("sha256").update(fs.readFileSync(DAU)).digest("hex").slice(0, 16);
-fs.writeFileSync(ra, JSON.stringify({ dau: bam, cau: out }) + "\n");
+fs.writeFileSync(ra, JSON.stringify({ dau: bam, nguong: dau.nguong, nguong_de: dau.nguong_de, cau: out }) + "\n");
 console.log("đã đoán", Q.length, "câu ->", path.relative(ROOT, ra), "· đầu phân loại", bam);

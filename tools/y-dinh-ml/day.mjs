@@ -9,7 +9,9 @@ import { pipeline, env } from "@huggingface/transformers";
 import { boCau, DIR } from "./du-lieu.mjs";
 import { quyTac } from "./quy-tac.mjs";
 /* mặc định: đúng mô hình app đang dùng (app/ai/ml/v1/y-dinh). Thử mô hình khác: node day.mjs <thư mục chứa mô hình> (vd ./mo-hinh-gon) */
-const PRE = "query: ", NGUONG = 0.5, NGUONG_DE = 0.9;
+/* Cách gộp, đúng như app/ai/index.js: mô hình dùng khi quy tắc không ra ý định và mô hình tin ≥ NGUONG, hoặc khi tin ≥ NGUONG_DE (đè quy tắc).
+   Đo 23/12: NGUONG 0 + không đè (NGUONG_DE > 1) cho câu thử 84,3% mà bộ thử trợ lý không tụt; cho đè ở 0,7 được 85,5% nhưng tụt 4 câu ngân hàng + 1 câu ngoài dữ liệu. */
+const PRE = "query: ", NGUONG = 0, NGUONG_DE = 1.01;
 const MH = process.argv[2] ? path.resolve(process.argv[2]) : path.join(DIR, "../../app/ai/ml/v1/y-dinh");
 env.localModelPath = path.dirname(MH) + "/"; env.allowRemoteModels = false;
 const f = await pipeline("feature-extraction", path.basename(MH), { dtype: "q8" });
@@ -32,15 +34,15 @@ for (let ep = 1; ep <= 300; ep++) {
 async function cham(L) {
   if (!L.length) return null;
   const U = uniq(L), X = await nhung(U.map(x => x[0])), mp = new Map(U.map((u, i) => [u[0], xs(X[i])]));
-  let a = 0, b = 0, c = 0; const sai = {};
+  let a = 0, b = 0, c = 0; const sai = {}, saiMau = {};
   for (const x of L) {
-    const p = mp.get(x.m), k = p.indexOf(Math.max(...p)), mh = Y[k], qt = quyTac(x.q), kh = !qt || p[k] >= NGUONG ? mh : qt;
-    if (qt === x.y) a++; if (mh === x.y) b++; if (kh === x.y) c++; else { const s = x.y + "→" + (kh || "(trống)"); sai[s] = (sai[s] || 0) + 1; }
+    const p = mp.get(x.m), k = p.indexOf(Math.max(...p)), mh = Y[k], qt = quyTac(x.q), kh = (!qt && p[k] >= NGUONG) || p[k] >= NGUONG_DE ? mh : qt;
+    if (qt === x.y) a++; if (mh === x.y) b++; if (kh === x.y) c++; else { const s = x.y + "→" + (kh || "(trống)"); sai[s] = (sai[s] || 0) + 1; const k = x.m + "  [" + s + "]"; saiMau[k] = (saiMau[k] || 0) + 1; }
   }
   const pc = v => +(100 * v / L.length).toFixed(1);
-  return { n: L.length, quy_tac: pc(a), mo_hinh: pc(b), ket_hop: pc(c), sai_nhieu_nhat: Object.entries(sai).sort((x, y) => y[1] - x[1]).slice(0, 8) };
+  return { n: L.length, quy_tac: pc(a), mo_hinh: pc(b), ket_hop: pc(c), sai_nhieu_nhat: Object.entries(sai).sort((x, y) => y[1] - x[1]).slice(0, 8), cau_sai_nhieu: Object.entries(saiMau).sort((x, y) => y[1] - x[1]).slice(0, 25) };
 }
-const kq = { ngay: new Date().toISOString().slice(0, 10), mo_hinh: path.relative(DIR, MH), nguong: NGUONG, so_mau: Ud.length, thu: await cham(thu), cau_that: await cham(that) };
+const kq = { ngay: new Date().toISOString().slice(0, 10), mo_hinh: path.relative(DIR, MH), nguong: NGUONG, nguong_de: NGUONG_DE, so_mau: Ud.length, thu: await cham(thu), cau_that: await cham(that) };
 /* Cổng: (1) kết hợp ≥ quy tắc trên câu thử; (2) không tụt quá 0,5 điểm so với bản đang dùng (ket-qua.json, do dua-len.mjs ghi);
    (3) câu thật đã duyệt: kết hợp đúng ≥ 90% (mô hình đã học các câu này, dưới mức đó là nhãn mâu thuẫn nhau, cần xem lại). */
 const dangDung = fs.existsSync(path.join(DIR, "ket-qua.json")) ? JSON.parse(fs.readFileSync(path.join(DIR, "ket-qua.json"), "utf8")) : null;

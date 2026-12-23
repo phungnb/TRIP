@@ -32,6 +32,21 @@ V.forEach(c => {
   A.yDinhGoiY = Object.assign({ q: "câu khác hẳn", nguong: 0.5, nguong_de: 0.9 }, g);
   const x = W.askBuiTrip(c.q, { noCtx: true }); A.yDinhGoiY = null; if (x && x.ml) sai(c.q + ": áp gợi ý của câu khác");
 });
+/* người dùng sửa ý qua "Chưa đúng": nhớ theo cách hỏi, có hiệu lực ngay (không cần mô hình), đè quy tắc, gỡ được */
+{
+  const kho = {}; W.localStorage = { getItem: k => kho[k] ?? null, setItem: (k, v) => { kho[k] = String(v); }, removeItem: k => { delete kho[k]; } };
+  const q1 = "Huế đi hướng nào nhanh", q2 = "Nha Trang đi hướng nào nhanh";
+  const truoc = W.askBuiTrip(q2, { noCtx: true });
+  A.yDinhGhiNho(q1, "diden");
+  const sau = W.askBuiTrip(q2, { noCtx: true });
+  if (!sau || sau.ml !== "diden" || chu(sau.html).indexOf("Đi đến") < 0) sai("nhớ ý trên máy: \"" + q2 + "\" chưa theo ý đã sửa ở \"" + q1 + "\"");
+  A.yDinhGhiNho("Huế ăn gì", "mua");
+  const de = W.askBuiTrip("Đà Nẵng ăn gì", { noCtx: true }); if (!de || de.ml !== "mua") sai("ý người dùng sửa phải đè quy tắc");
+  A.yDinhGhiNho("Huế ăn gì", "");
+  const go = W.askBuiTrip("Đà Nẵng ăn gì", { noCtx: true }); if (go && go.ml) sai("gỡ ý đã nhớ chưa có hiệu lực");
+  if (chu(truoc && truoc.html) === chu(sau.html)) sai("nhớ ý trên máy không đổi câu trả lời");
+  delete W.localStorage;
+}
 /* toàn bộ bộ thử trợ lý khi có gợi ý mô hình */
 const env = { ...process.env, BT_YDINH: path.join(path.dirname(new URL(import.meta.url).pathname), "hypotheses/goi-y-ml.json"), BT_YDINH_NGUONG: String(dau.nguong), BT_YDINH_DE: String(dau.nguong_de) };
 for (const f of ["hypotheses/run.mjs", "hypotheses/goi-y.mjs"]) {

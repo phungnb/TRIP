@@ -1,49 +1,111 @@
 {
  "ngay": "2026-12-23",
  "mo_hinh": "../../app/ai/ml/v1/y-dinh",
- "nguong": 0.5,
- "so_mau": 250,
+ "nguong": 0,
+ "nguong_de": 1.01,
+ "so_mau": 897,
  "thu": {
-  "n": 4881,
-  "quy_tac": 67.8,
-  "mo_hinh": 68.5,
-  "ket_hop": 80.6,
+  "n": 5476,
+  "quy_tac": 77.6,
+  "mo_hinh": 71.7,
+  "ket_hop": 91.6,
   "sai_nhieu_nhat": [
-   [
-    "didau→odau",
-    166
-   ],
-   [
-    "dilai→diden",
-    154
-   ],
-   [
-    "dilai→didau",
-    88
-   ],
-   [
-    "khancap→odau",
-    88
-   ],
    [
     "diden→dilai",
     87
+   ],
+   [
+    "lichtrinh→diden",
+    82
+   ],
+   [
+    "diden→so_sanh",
+    78
+   ],
+   [
+    "angi→odau",
+    76
    ],
    [
     "mua→ngoai_mien",
     67
    ],
    [
-    "gia→odau",
+    "diden→gia",
+    23
+   ],
+   [
+    "didau→diden",
+    17
+   ],
+   [
+    "mua→dilai",
+    15
+   ]
+  ],
+  "cau_sai_nhieu": [
+   [
+    "đi X nên đi xe hay bay  [diden→so_sanh]",
     67
    ],
    [
-    "mang→dilai",
+    "bắt xe gì về X  [diden→dilai]",
     67
+   ],
+   [
+    "X hải sản ăn ở đâu  [angi→odau]",
+    67
+   ],
+   [
+    "X có lạnh không  [mua→ngoai_mien]",
+    67
+   ],
+   [
+    "vòng cung X đi theo thứ tự nào  [lichtrinh→diden]",
+    67
+   ],
+   [
+    "bat xe gi ve X  [diden→gia]",
+    23
+   ],
+   [
+    "X di limousine duoc khong  [diden→dilai]",
+    20
+   ],
+   [
+    "X co cho nao cho tre con choi  [didau→diden]",
+    17
+   ],
+   [
+    "X di dip tet co on khong  [mua→dilai]",
+    15
+   ],
+   [
+    "vong cung X di theo thu tu nao  [lichtrinh→diden]",
+    15
+   ],
+   [
+    "di X co can ao am khong  [mang→angi]",
+    14
+   ],
+   [
+    "di X nen di xe hay bay  [diden→so_sanh]",
+    11
+   ],
+   [
+    "X hai san an o dau  [angi→odau]",
+    9
    ]
   ]
  },
- "cau_that": null,
+ "cau_that": {
+  "n": 1,
+  "quy_tac": 0,
+  "mo_hinh": 100,
+  "ket_hop": 100,
+  "sai_nhieu_nhat": [],
+  "cau_sai_nhieu": []
+ },
  "dat": true,
  "ly_do": []
 }

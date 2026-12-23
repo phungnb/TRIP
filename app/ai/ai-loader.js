@@ -57,7 +57,8 @@
     if (!box) return;
     var q = btn.getAttribute("data-q") || "", k = btn.getAttribute("data-k") || "";
     saveVote({ q: q, ok: false, t: Date.now() });
-    box.innerHTML = '<div class="bt-ai-fix"><label class="small">Bạn hỏi về nơi nào? <input class="bt-ai-ten" type="text" maxlength="80" placeholder="vd: Phố cổ Hội An"></label> ' +
+    var Y = typeof BTAI !== "undefined" && BTAI.Y_NHAN ? BTAI.Y_NHAN : [];
+    box.innerHTML = '<div class="bt-ai-fix">' + (Y.length ? '<label class="small">Bạn muốn biết gì? <select class="bt-ai-y"><option value="">(chọn nếu trợ lý hiểu sai ý)</option>' + Y.map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join("") + '</select></label> ' : '') + '<label class="small">Bạn hỏi về nơi nào? <input class="bt-ai-ten" type="text" maxlength="80" placeholder="vd: Phố cổ Hội An"></label> ' +
       '<label class="small">Cần thông tin gì, sai ở đâu? <input class="bt-ai-ghi" type="text" maxlength="300" placeholder="vd: hỏi giờ mở cửa mà trả giá vé"></label> ' +
       '<button class="btn btn-primary" type="button" onclick="btAiFixSave(this,0)" data-q="' + escQ(q) + '" data-k="' + escQ(k) + '">Lưu trên máy này</button> ' +
       '<button class="btn btn-ghost" type="button" onclick="btAiFixSave(this,1)" data-q="' + escQ(q) + '" data-k="' + escQ(k) + '">Lưu và gửi cho BuiTrip</button>' +
@@ -66,9 +67,13 @@
   window.btAiFixSave = function (btn, gui) {
     var box = btn.closest ? btn.closest(".bt-ai-fix") : null; if (!box) return;
     var ten = (box.querySelector(".bt-ai-ten") || {}).value || "", ghi = (box.querySelector(".bt-ai-ghi") || {}).value || "";
+    var yd = (box.querySelector(".bt-ai-y") || {}).value || "";
     ten = ten.trim(); ghi = ghi.trim();
     var q = btn.getAttribute("data-q") || "", k = btn.getAttribute("data-k") || "", msg = box.querySelector(".bt-ai-msg");
-    if (!ten && !ghi) { if (msg) msg.textContent = "Bạn ghi tên nơi đúng hoặc chỗ sai giúp mình nhé."; return; }
+    if (!ten && !ghi && !yd) { if (msg) msg.textContent = "Bạn chọn ý muốn hỏi, ghi tên nơi đúng hoặc chỗ sai giúp mình nhé."; return; }
+    /* ý đúng: nhớ ngay trên máy này theo cách hỏi (ai/y-dinh-ml.js) */
+    var hocY = "";
+    if (yd && typeof BTAI !== "undefined" && BTAI.yDinhGhiNho) { BTAI.yDinhGhiNho(q, yd); var yn = (BTAI.Y_NHAN || []).filter(function (x) { return x[0] === yd; })[0]; hocY = "Đã nhớ trên máy này: hỏi kiểu này là hỏi \"" + (yn ? yn[1].toLowerCase() : yd) + "\". "; }
     var hoc = "";
     /* chỉ học tên nơi app có trong dữ liệu */
     if (ten && typeof BTAI !== "undefined") {
@@ -77,13 +82,13 @@
       var cum = cumOf(q);
       if (okTen && cum !== fold(okTen)) { var m = load("buitrip_ai_sua", "{}"), ks = Object.keys(m); if (ks.length >= 100) delete m[ks[0]]; m[cum] = okTen; save("buitrip_ai_sua", m); hoc = okTen; }
     }
-    saveVote({ q: q, ok: false, fix: ten, ghi: ghi, t: Date.now() });
+    saveVote({ q: q, ok: false, fix: ten, ghi: ghi, y: yd, t: Date.now() });
     var done = function (t) { var b = btn.closest ? btn.closest(".bt-ai-fb") : null; if (b) b.innerHTML = '<span class="small">' + t + '</span>'; };
-    var hocTxt = hoc ? "Đã nhớ trên máy này: từ nay gõ \"" + escQ(cumOf(q)) + "\" mình hiểu là " + hoc + ". " : (ten ? "App chưa có nơi \"" + escQ(ten) + "\" trong dữ liệu nên chưa học được. " : "");
+    var hocTxt = hocY + (hoc ? "Đã nhớ trên máy này: từ nay gõ \"" + escQ(cumOf(q)) + "\" mình hiểu là " + hoc + ". " : (ten ? "App chưa có nơi \"" + escQ(ten) + "\" trong dữ liệu nên chưa học được. " : ""));
     if (!gui) return done(hocTxt + "Cảm ơn bạn.");
     if (typeof fetch !== "function") return done(hocTxt + "Chưa gửi được.");
     fetch("/api/hotro", { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ msg: "[Trợ lý] Câu hỏi: " + q + " | Loại trả lời: " + k + " | Nơi đúng: " + ten + " | Ghi chú: " + ghi, page: "/#tro-ly" }) })
+      body: JSON.stringify({ msg: "[Trợ lý] Câu hỏi: " + q + " | Loại trả lời: " + k + " | Nơi đúng: " + ten + " | Ghi chú: " + ghi + (yd ? " | Ý đúng: " + yd : ""), page: "/#tro-ly" }) })
       .then(function (r) { done(hocTxt + (r.ok ? "Đã gửi cho đội BuiTrip, cảm ơn bạn." : "Chưa gửi được, thử lại sau.")); })
       .catch(function () { done(hocTxt + "Chưa gửi được, thử lại sau."); });
   };
