@@ -1,0 +1,3 @@
+y-dinh/: intfloat/multilingual-e5-small (MIT License, https://huggingface.co/intfloat/multilingual-e5-small), cắt từ vựng và lượng tử 8 bit bằng tools/y-dinh-ml/cat-tu-vung.py.
+transformers.min.js: @huggingface/transformers 3.8.1 (Apache License 2.0).
+ort-wasm-simd-threaded.jsep.*: onnxruntime-web (MIT License).

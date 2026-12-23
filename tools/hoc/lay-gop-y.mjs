@@ -13,10 +13,13 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
 const TU = arg("--tu") || "2026-11-24", RA = arg("--ra") || path.join(DIR, "ra", "nhat-ky.jsonl");
 
 /* "[Trợ lý] Câu hỏi: … | Loại trả lời: … | Nơi đúng: … | Ghi chú: …" -> {q, ok:false, fix, ghi, loai} */
+/* từ 23/12/2026 có thêm " | Ý đúng: <nhãn>" khi người dùng chọn ý muốn hỏi (dạy mô hình ý định: tools/y-dinh-ml) */
 export function docTin(msg) {
-  const m = String(msg || "").match(/^\[Trợ lý\] Câu hỏi: (.*?) \| Loại trả lời: (.*?) \| Nơi đúng: (.*?) \| Ghi chú: (.*)$/s);
+  const m = String(msg || "").match(/^\[Trợ lý\] Câu hỏi: (.*?) \| Loại trả lời: (.*?) \| Nơi đúng: (.*?) \| Ghi chú: (.*?)(?: \| Ý đúng: ([a-z_]+))?$/s);
   if (!m) return null;
-  return { q: xoaRieng(m[1]), ok: false, loai: m[2], fix: xoaRieng(m[3]), ghi: xoaRieng(m[4]) };
+  const o = { q: xoaRieng(m[1]), ok: false, loai: m[2], fix: xoaRieng(m[3]), ghi: xoaRieng(m[4]) };
+  if (m[5]) o.y = m[5];
+  return o;
 }
 
 if (import.meta.url === "file://" + process.argv[1]) {

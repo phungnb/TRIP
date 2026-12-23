@@ -61,15 +61,27 @@
       '<p class="small tl-note">Trợ lý trả lời ngay trên máy từ dữ liệu cẩm nang, mất sóng vẫn hỏi được. Giá, giờ có thể đổi; kiểm lại trước khi đi.'+(m.length?' <button type="button" class="linkbtn" onclick="tlReset()">Hỏi lại từ đầu</button>':'')+'</p>';
   }
   window.tlReset=function(){ ss(KEY_CHAT,[]); if(window.BTAI&&BTAI.ctx) BTAI.ctx.reset(); render(); };
+  /* Lớp ý định học máy (ai/y-dinh-ml.js): tải nền sau câu hỏi đầu; đã tải xong thì đoán ý định (~10–30 ms) rồi mới trả lời.
+     Quá 800 ms hoặc lỗi thì trả lời bằng quy tắc như cũ. */
   window.tlAsk=function(text){
-    var i=document.getElementById("tlIn"), q=String(text!=null?text:(i?i.value:"")).trim(); if(!q) return;
+    var i=document.getElementById("tlIn"), q=String(text!=null?text:(i?i.value:"")).trim(); if(!q||st.busy) return;
+    var M=window.BTAI&&BTAI.yDinhML;
+    if(M&&M.san()){
+      var xong=false, go=function(){ if(xong) return; xong=true; st.busy=false; traLoi(q); };
+      st.busy=true; render(); M.doan(q).then(go,go); setTimeout(go,800); return;
+    }
+    traLoi(q);
+    if(M) setTimeout(M.nap,2000);
+  };
+  function traLoi(q){
     var m=msgs(), a="";
     try{ a=typeof window.askQuick==="function"?window.askQuick(q):""; }catch(z){}
     if(window.btTrack) btTrack("tim_kiem",{loai:"tro_ly"});
     m.push({r:"u",t:q},a?{r:"a",h:1,t:a}:{r:"a",t:"Chưa trả lời được câu này. Thử ghi tên tỉnh hoặc địa danh, hoặc gửi câu hỏi ở thẻ Hỗ trợ.",err:1});
+    if(window.BTAI) BTAI.yDinhGoiY=null;
     ss(KEY_CHAT,m.slice(-24)); render();
     var n=document.getElementById("tlIn"); if(n) n.focus();
-  };
+  }
 
   /* ---------- Hỗ trợ ---------- */
   function toks(){ var t=ls(KEY_TOK); return Array.isArray(t)?t:[]; }

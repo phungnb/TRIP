@@ -187,6 +187,16 @@
       if (ti && ti.s >= 80 && !ti.ambiguous) q = tail;
     }
     var I = { q: q, intent: A.intentOf(q), want: A.wantOf(q), mode: A.modeOf(q), from: A.fromOf(q), days: A.daysOf(q), budget: A.budgetOf(q) };
+    /* Ý định do mô hình học máy đoán (ai/y-dinh-ml.js, chỉ có khi mô hình đã tải xong trên máy). Chỉ dùng khi quy tắc không ra
+       ý định, hoặc khi mô hình rất chắc (≥ nguong_de); không bao giờ đổi tên nơi, số liệu: phần trả lời vẫn lấy từ dữ liệu. */
+    /* người dùng đã sửa ý định của cách hỏi này trên máy này (nút "Chưa đúng") thì theo người dùng, đè cả quy tắc */
+    var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
+    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= G.nguong || G.p >= G.nguong_de) && G.y !== I.intent) {
+      if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
+      else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
+      else I.intent = G.y;
+      I.ml = G.y;
+    }
     if (I.mode && !I.intent) I.intent = "diden";
     /* "Cột cờ Lũng Cú ở đâu", "Thác Bản Giốc nằm ở đâu": hỏi vị trí 1 địa danh, không phải hỏi chỗ ngủ */
     if (I.intent === "odau" && !/\b(khach san|homestay|resort|nha nghi|ngu|phong|luu tru|o dau (tot|re|dep|gan|ngon|on|hop)|nen o)\b/.test(A.fold(q))) {
@@ -266,7 +276,7 @@
     var ent = res.ent || null;
     if (ent && ent.item) { var it = ent.item; ent = { prov: it.prov.id, itemKey: it.prov.id + "|" + it.kind + "|" + it.x.id }; }
     if (useCtx) A.ctx.push({ q: q, intent: I.intent, ent: ent });
-    res.ent = ent; res.intent = I.intent; res.ms = Date.now() - t0;
+    res.ent = ent; res.intent = I.intent; if (I.ml) res.ml = I.ml; res.ms = Date.now() - t0;
     return res;
   };
   /* Một luồng duy nhất. Engine TF-IDF/Naive Bayes học trước đã gỡ khỏi app 24/11/2026 (làm hỏng 38 câu, cứu 2);

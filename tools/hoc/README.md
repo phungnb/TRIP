@@ -42,3 +42,7 @@ Engine học trước (`tools/buitrip-ai/wiki_learn.py`, chạy hằng tuần b�
 `node tools/tao-boi-canh.mjs` lấy phần đó cho địa danh có trong app, cắt ở câu trọn vẹn, ghi `app/ai/boi-canh.js`.
 Trợ lý dùng cho câu hỏi giới thiệu, lịch sử ("Hồ Gươm vì sao có tên", "lịch sử Hoàng thành Thăng Long"), ghi giấy phép CC BY-SA 4.0 dưới đoạn trích.
 Không lấy giá, giờ, số điện thoại từ Wikipedia.
+
+## Dạy lớp ý định học máy
+
+Câu "Chưa đúng" mà trợ lý hiểu sai **ý** (không phải sai nơi, không phải thiếu dữ liệu) thì dạy cho mô hình ý định: xem `tools/y-dinh-ml/QUY-TRINH.md`.

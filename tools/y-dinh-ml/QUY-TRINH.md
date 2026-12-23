@@ -1,0 +1,90 @@
+# Dạy lớp ý định học máy của trợ lý BuiTrip
+
+Trợ lý trả lời bằng 3 lớp. Chỉ lớp 2 là học máy, và nó chỉ đoán **người hỏi muốn gì**, không sinh chữ:
+
+1. Tìm nơi (thuc-the.js): câu hỏi nói về tỉnh, khu, địa danh nào. Quy tắc, không học máy.
+2. Đoán ý định, theo thứ tự ưu tiên:
+   - ý người dùng đã sửa trên máy họ qua nút "Chưa đúng" (nhớ theo cách hỏi, có hiệu lực ngay, không cần mô hình);
+   - bộ quy tắc (y-dinh.js);
+   - mô hình (y-dinh-ml.js), chỉ lấp chỗ quy tắc không ra ý định và không nhận ra trường cần hỏi (giá, giờ, mùa). Mô hình không đè quy tắc: cho đè ở mức tin 0,7 thì câu thử tăng thêm 1 điểm nhưng tụt 4 câu ngân hàng và 1 câu ngoài dữ liệu.
+3. Trả lời (tra-loi.js): lấy giá, giờ, cách đi, chỗ ở từ dữ liệu app. Không học máy, nên mô hình sai cũng không thể bịa số.
+
+Mô hình: multilingual-e5-small, cắt từ vựng còn 25.002 token (30 MB, nén 19 MB), đóng băng. Phần học là **đầu phân loại** (`app/ai/ml/dau.json`, ~40 KB): mỗi lần dạy lại chỉ đổi tệp này, không đổi mô hình.
+
+## Bộ quy tắc: cái gì được dạy, cái gì không
+
+| | Được | Không |
+|---|---|---|
+| Nguồn câu | Góp ý "Chưa đúng" người dùng tự bấm gửi (`tools/hoc/lay-gop-y.mjs`); câu admin tự đặt; từ khóa của bộ quy tắc và câu hỏi thật trong bộ thử mà quy tắc gán nhãn chắc (`nguon-them.mjs`, tự động) | Câu người dùng gõ mà không bấm gửi (app không thu) |
+| Thông tin riêng | Xóa trước: tên, email, số điện thoại, mã vé, số dài | Lưu câu còn thông tin riêng (`them-cau.mjs` chặn số ≥ 6 chữ số và email) |
+| Nội dung dạy | **Ý định** của câu (13 nhãn dưới đây) | Tên nơi, giá, giờ, số điện thoại, tọa độ: những thứ này sửa ở dữ liệu theo quy trình nhập dữ liệu |
+| Người quyết | Admin duyệt từng câu và chọn nhãn | Mô hình tự học từ câu chưa duyệt; dạy trên máy người dùng |
+| Đưa lên | Qua cổng tự động + `npm test` + PR, gộp khi có lệnh "gộp" | Đẩy thẳng lên app |
+
+13 nhãn ý định (`mau-cau.json`):
+
+| Nhãn | Người hỏi muốn | Ví dụ |
+|---|---|---|
+| diden | đi tới nơi đó bằng gì, đường nào | đà lạt đi hướng nào nhanh |
+| dilai | đi lại bên trong nơi đó | ở huế thuê xe máy được không |
+| angi | ăn gì, quán nào | X có món gì ngon |
+| odau | ngủ ở đâu, khu nào | đà nẵng ở khu nào tiện |
+| mua | tháng nào đẹp, thời tiết theo mùa | hà giang lúc nào đẹp nhất |
+| gia | giá vé, giá 1 thứ cụ thể | vé cáp treo bà nà bao nhiêu |
+| chiphi | tổng chi phí chuyến đi | đi hội an 3 ngày hết bao nhiêu |
+| lichtrinh | lịch trình mấy ngày | lịch 2 ngày ở X |
+| chatchem | sợ bị chặt chém, lừa | ở vũng tàu sợ bị chặt chém quá |
+| mang | mang gì, mặc gì | phú quốc cần đem theo gì |
+| didau | có gì chơi, đi đâu | nha trang chơi gì |
+| khancap | cấp cứu, công an, bệnh viện | X bệnh viện nào gần |
+| thuoc_tinh | nay thuộc tỉnh nào | X giờ là tỉnh nào |
+
+Nhãn khó: hỏi "bệnh viện ở đâu" là `khancap`, không phải `odau`; "X xa không" là `diden`. Câu hỏi 2 ý ("ăn gì và ở đâu") thì chọn ý đứng trước. Câu ngoài phạm vi (tỷ giá, đặt phòng hộ) không dạy cho mô hình: quy tắc `ngoai_mien` đã lo.
+
+## Người dùng bấm "Chưa đúng" thì sao
+
+1. Ô sửa hiện: "Bạn muốn biết gì?" (chọn 1 trong 13 ý ở bảng trên), "Bạn hỏi về nơi nào?", "Sai ở đâu?".
+2. Chọn ý rồi bấm lưu: máy đó nhớ ngay theo **cách hỏi**, tên nơi đã che (localStorage `buitrip_ai_y`, tối đa 100). Sửa "đà lạt đi hướng nào nhanh" là đường đi thì "cần thơ đi hướng nào nhanh" cũng trả đường đi. Ghi tên nơi thì nhớ nơi như cũ (`buitrip_ai_sua`).
+3. Bấm "Lưu và gửi cho BuiTrip": góp ý về `/api/hotro` kèm `| Ý đúng: <nhãn>`. Chỉ tới đây mới thành dữ liệu cho mọi người, và chỉ sau khi admin duyệt (bước 1–2 dưới).
+
+## Quy trình dạy (mỗi 2–4 tuần, hoặc khi có ≥ 20 câu "Chưa đúng" mới)
+
+Cài một lần: `cd tools/y-dinh-ml && npm install`.
+
+1. **Gom câu trượt.** `BT_DB_URL=... node tools/hoc/lay-gop-y.mjs` rồi `node tools/hoc/de-xuat.mjs` (như cũ). Mục `sai` trong `de-xuat.md` là nguồn câu cho bước 2.
+2. **Admin duyệt và gán nhãn.** `node cho-duyet.mjs` gom các góp ý thành `ra/cho-duyet.json`: mỗi câu có ý người dùng chọn và ý bộ quy tắc đoán. Với mỗi câu trợ lý hiểu sai ý (không phải sai nơi, không phải thiếu dữ liệu):
+   - đặt `"duyet": true`, sửa `"y"` nếu người dùng chọn chưa đúng, rồi `node them-cau.mjs --tu ra/cho-duyet.json`;
+   - câu admin tự đặt: `node them-cau.mjs "<câu hỏi>" <nhãn>` (ghi vào `cau-that.json`).
+   - Nếu đó là một **cách hỏi** mới dùng được cho mọi nơi: thêm mẫu câu có `{p}` vào đúng nhãn trong `mau-cau.json`. Một mẫu câu sinh 67 câu, nên đây là cách dạy mạnh nhất.
+   - Quy tắc sai rõ ràng (một từ khóa hiểu nhầm, như "về" thành "vé") thì sửa thẳng `app/ai/y-dinh.js`: đó cũng là học.
+   - Sai nơi thì sửa ở `tools/hoc` (biến thể tên); thiếu dữ liệu thì làm quy trình nhập dữ liệu. Không gán nhãn cho các câu này.
+3. **Dạy lại.** `node day.mjs`. In ra độ đúng trên câu thử (mẫu câu chưa dạy), câu thật đã duyệt, các cặp nhầm nhiều nhất. Cổng tự động:
+   - kết hợp (mô hình + quy tắc, đúng cách app gộp) ≥ quy tắc;
+   - không tụt quá 0,5 điểm so với bản đang dùng (`ket-qua.json`);
+   - câu thật đã duyệt đúng ≥ 90% (thấp hơn là nhãn mâu thuẫn nhau: xem lại bước 2).
+4. **Đưa vào app và kiểm cả trợ lý.** `node dua-len.mjs`: chép `dau.json` vào app, đoán trước ý định cho mọi câu trong bộ thử, chạy bộ thử trợ lý **không** và **có** mô hình. Có mô hình mà tụt bất kỳ mục nào thì tự trả lại `dau.json` cũ.
+5. **Kiểm toàn bộ.** `cd tests && npm test` (có `y-dinh-ml.mjs`: trượt nếu quên bước 4 sau khi dạy).
+6. **Phát hành.** Tăng `VER` trong `app/sw.js`, mở PR, chỉ gộp khi được duyệt. Người dùng nhận `dau.json` mới ở lần mở app sau (tệp này luôn hỏi lại máy chủ; mô hình 30 MB không tải lại).
+
+## Theo dõi sau khi đưa lên
+
+- Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
+- Cặp nhầm nhiều nhất từ `day.mjs` là việc của lần dạy sau: thêm mẫu câu tách 2 nhãn đó.
+
+## Khi nào làm lại mô hình (hiếm)
+
+Chỉ khi dữ liệu đổi nhiều tên mới (thêm tỉnh, khu) hoặc muốn thử mô hình khác: `python cat-tu-vung.py` (cần Python, `transformers`, `torch`, `onnx`, `onnxruntime`; tải mô hình gốc từ huggingface.co) ra `mo-hinh-gon/`, thử bằng `node day.mjs ./mo-hinh-gon`, tốt hơn thì chép vào `app/ai/ml/v2/y-dinh/`, đổi `MH` trong `app/ai/y-dinh-ml.js` sang `v2/` (thư mục mới vì `v1/` được trình duyệt giữ 1 năm).
+
+## Số đo (23/12/2026)
+
+Câu thử: 5.476 câu sinh từ 30% mẫu câu không dùng để dạy. Cách gộp đo đúng như app chạy.
+
+| | Trước | Bản đang dùng |
+|---|---|---|
+| Chỉ quy tắc | 66,6% | 77,6% |
+| Chỉ mô hình | 71,6% | 71,7% |
+| Kết hợp | 73,0% | 91,6% |
+
+Cả 2 cột đã dạy thêm 1.346 câu từ từ khóa quy tắc và câu hỏi thật trong bộ thử, cùng 26 mẫu câu tuyến đường/lộ trình. "Trước" gộp kiểu cũ: mô hình tin ≥ 0,5 mới lấp chỗ trống, tin ≥ 0,9 mới đè quy tắc. Bản đang dùng: mô hình lấp mọi chỗ quy tắc bỏ trống, không đè; sửa các lỗi quy tắc ("về", "tiện", "già" bị hiểu là hỏi giá; "chụp ảnh ở đâu" thành hỏi chỗ ngủ; đi bộ, xe ôm, mất đồ, an toàn, tỉnh mới); dạy câu người dùng báo sai ("đà lạt đi hướng nào nhanh"). Các lỗi quy tắc này lộ ra từ chính câu thử, nên phần tăng của "chỉ quy tắc" (66,6% lên 77,6%) đo trên câu đã nhìn thấy, không phải câu mới hoàn toàn. Đã thử và bỏ: SetFit dạy lại cả mô hình, 65,9%.
+
+Bộ thử trợ lý có và không có mô hình bằng nhau: ngân hàng 956/961, live 120/120, ngoài dữ liệu 20/20, sinh thêm 14.726/14.889, diễn đàn 153/161, gợi ý 66/66. Trình duyệt (Chromium, máy 4 lõi): 20–45 ms mỗi câu. Độ đúng trên câu người dùng thật chưa đo được: mới có 1 câu thật đã duyệt.

@@ -1,0 +1,14 @@
+{
+  "name": "buitrip-y-dinh-ml",
+  "private": true,
+  "type": "module",
+  "description": "Dạy và kiểm lớp ý định học máy của trợ lý BuiTrip (xem QUY-TRINH.md)",
+  "scripts": {
+    "day": "node day.mjs",
+    "kiem": "node kiem-app.mjs",
+    "dua-len": "node dua-len.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1"
+  }
+}
