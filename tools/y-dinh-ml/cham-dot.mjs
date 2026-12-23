@@ -17,7 +17,7 @@ for (const x of L) {
   A.yDinhGoiY = { q: x.q, y: r.y, p: r.p, nguong: dau.nguong, nguong_de: dau.nguong_de };
   const a = W.askBuiTrip(x.q, { noCtx: true }); A.yDinhGoiY = null;
   let y = a && a.kind === "isle" ? "diden" : DOI[a && a.intent] || (a && a.intent) || "";
-  if (y === "didau" || !y) { if (a && a.want && a.want.includes && a.want.includes("price")) y = "gia"; }
+  if ((y === "didau" || !y) && A.wantOf(x.q).includes("price")) y = "gia"; /* hỏi giá 1 thứ: app không đặt ý, chỉ nhận trường giá */
   const ok = y === x.y; tk[x.y] = tk[x.y] || [0, 0]; tk[x.y][1]++; if (ok) { tk[x.y][0]++; dung++; } else sai.push([x.y, y || "(trống)", a && a.kind, x.q]);
 }
 console.log("Đúng ý " + dung + "/" + L.length + " (" + (100 * dung / L.length).toFixed(1) + "%)");

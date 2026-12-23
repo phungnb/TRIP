@@ -3,16 +3,20 @@
  "mo_hinh": "../../app/ai/ml/v1/y-dinh",
  "nguong": 0,
  "nguong_de": 1.01,
- "so_mau": 1300,
+ "so_mau": 1487,
  "thu": {
   "n": 6445,
-  "quy_tac": 84.9,
-  "mo_hinh": 77.9,
-  "ket_hop": 94,
+  "quy_tac": 87.4,
+  "mo_hinh": 76.8,
+  "ket_hop": 94.4,
   "sai_nhieu_nhat": [
    [
+    "diden→dilai",
+    87
+   ],
+   [
     "lichtrinh→diden",
-    164
+    82
    ],
    [
     "diden→so_sanh",
@@ -21,10 +25,6 @@
    [
     "mua→ngoai_mien",
     67
-   ],
-   [
-    "diden→dilai",
-    20
    ],
    [
     "didau→diden",
@@ -37,10 +37,6 @@
    [
     "mang→angi",
     14
-   ],
-   [
-    "lichtrinh→chiphi",
-    12
    ]
   ],
   "cau_sai_nhieu": [
@@ -49,15 +45,15 @@
     67
    ],
    [
+    "X đi limousine được không  [diden→dilai]",
+    67
+   ],
+   [
     "X có lạnh không  [mua→ngoai_mien]",
     67
    ],
    [
     "vòng cung X đi theo thứ tự nào  [lichtrinh→diden]",
-    67
-   ],
-   [
-    "plan đi X  [lichtrinh→diden]",
     67
    ],
    [
@@ -77,16 +73,8 @@
     15
    ],
    [
-    "goi y lo trinh X roi X  [lichtrinh→diden]",
-    15
-   ],
-   [
     "di X co can ao am khong  [mang→angi]",
     14
-   ],
-   [
-    "plan di X  [lichtrinh→chiphi]",
-    12
    ],
    [
     "di X nen di xe hay bay  [diden→so_sanh]",
@@ -95,10 +83,10 @@
   ]
  },
  "cau_that": {
-  "n": 117,
-  "quy_tac": 89.7,
-  "mo_hinh": 94,
-  "ket_hop": 94,
+  "n": 247,
+  "quy_tac": 89.9,
+  "mo_hinh": 89.9,
+  "ket_hop": 96,
   "sai_nhieu_nhat": [
    [
     "odau→gia",
@@ -110,6 +98,18 @@
    ],
    [
     "odau→didau",
+    1
+   ],
+   [
+    "diden→dilai",
+    1
+   ],
+   [
+    "odau→dilai",
+    1
+   ],
+   [
+    "gia→diden",
     1
    ]
   ],
@@ -140,6 +140,18 @@
    ],
    [
     "X ks trung tâm giá rẻ đi công tác  [odau→gia]",
+    1
+   ],
+   [
+    "đường từ X lên bà nà đi xe máy có dốc lắm không  [diden→dilai]",
+    1
+   ],
+   [
+    "đi X ở đâu tiện ra sân bay  [odau→dilai]",
+    1
+   ],
+   [
+    "vé xe điện X  [gia→diden]",
     1
    ]
   ]
