@@ -75,6 +75,18 @@ Giao `nhiem-vu` hỏi thử (390 câu mới, AI tự chấm theo câu trả lờ
 
 Đợt 23/12/2026: 124 câu sai ý trên 390 câu. Sau khi sửa quy tắc: 116/124 đúng ý (trước: 5/124). Còn sai: 4 câu hỏi giá 1 thứ (vé thuyền, cáp treo), 2 câu chỗ đứng xem/ngắm, 1 câu so sánh 2 khu ở, 1 câu mùa thu hoạch tỏi Lý Sơn. Đúng ý chưa chắc đủ ý: hỏi chặt chém ở hầu hết khu vẫn trả "app chưa có cảnh báo riêng", hỏi chi phí chỉ có bảng ở một số tỉnh; đó là việc thêm dữ liệu.
 
+## Vòng tự học có kiểm (23/12/2026)
+
+Cách làm để biết học có thật hay chỉ thuộc bài: đặt câu hỏi mới (260 câu, 20 câu mỗi ý), chia đôi theo từng ý. Chỉ được học và sửa quy tắc từ **nửa học**; **nửa kiểm** không được nhìn để sửa, chỉ dùng để đo. Tệp: `dot/2026-12-23-tu-hoc-hoc.json`, `dot/2026-12-23-tu-hoc-kiem.json`.
+
+| | Nửa học | Nửa kiểm |
+|---|---|---|
+| Trước | 84,6% | 84,6% |
+| Chỉ dạy mô hình | 86,2% | 84,6% |
+| Dạy mô hình + sửa quy tắc từ nửa học | 97,7% | 86,9% |
+
+Kết luận: dạy mô hình gần như không đổi gì vì mô hình chỉ lấp chỗ quy tắc bỏ trống; phần tăng thật đến từ sửa quy tắc, và trên câu chưa thấy chỉ tăng 2,3 điểm (3 câu). Nửa học tăng nhiều hơn hẳn nửa kiểm nghĩa là phần lớn là thuộc câu, chưa phải hiểu cách hỏi. Lỗi lặp lại nhiều nhất ở nửa kiểm (dành cho vòng sau): "ở X đi tới Y trong vùng bằng gì" bị hiểu là đi đến X (4 câu), "X giờ thuộc đâu/là Y hả" (3 câu).
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
