@@ -1,0 +1,214 @@
+{
+ "angi": [
+  {
+   "mau": "{p} món đặc sản ăn ở đâu ngon",
+   "vi_du_sai": "hội an cao lầu ăn ở đâu đúng vị, giá tầm nhiêu"
+  },
+  {
+   "mau": "{p} đặc sản mua ở đâu chuẩn vị",
+   "vi_du_sai": "tây ninh bánh tráng phơi sương mua ở đâu chuẩn"
+  },
+  {
+   "mau": "quán đặc sản {p} còn bán không, mấy giờ mở",
+   "vi_du_sai": "huế chè hẻm có còn bán không, mấy giờ mở"
+  }
+ ],
+ "chatchem": [
+  {
+   "mau": "ở {p} bị chém giá thì xử lý sao",
+   "vi_du_sai": "đi đà lạt sợ bị chém giá dâu tây ở chợ đêm, mua sao cho chắc"
+  },
+  {
+   "mau": "thuê xe ở {p} sợ bị giữ giấy tờ, phòng sao",
+   "vi_du_sai": "vũng tàu thuê xe máy sợ bị giữ giấy tờ đòi tiền sửa, lưu ý gì"
+  },
+  {
+   "mau": "ở {p} mặc cả trả giá thế nào khỏi bị hớ",
+   "vi_du_sai": "đà nẵng chợ hàn mua quà có bị nói thách gấp mấy lần không"
+  },
+  {
+   "mau": "đi {p} tip thêm có bắt buộc không",
+   "vi_du_sai": "ninh bình đi thuyền tam cốc có bị đòi tiền tip ép buộc không"
+  }
+ ],
+ "chiphi": [
+  {
+   "mau": "đi {p} {n} ngày mỗi người cầm bao nhiêu là đủ",
+   "vi_du_sai": "nhóm 4 người phượt hà giang 4 ngày mỗi người cầm bao nhiêu là đủ"
+  },
+  {
+   "mau": "cặp đôi đi {p} {n} ngày hết khoảng nhiêu",
+   "vi_du_sai": "cặp đôi đi sa pa 2 ngày 1 đêm từ hn hết khoảng nhiêu"
+  },
+  {
+   "mau": "đi {p} {n} ngày ăn ở đi lại hết khoảng bao nhiêu",
+   "vi_du_sai": "2 vợ chồng đi đà lạt 3 ngày ăn ở đi lại hết khoảng bao nhiêu"
+  },
+  {
+   "mau": "nhóm đi {p} {n} ngày mỗi đứa góp bao nhiêu",
+   "vi_du_sai": "nhóm bạn đi măng đen kon tum 3 ngày mỗi đứa góp bao nhiêu"
+  }
+ ],
+ "didau": [
+  {
+   "mau": "{p} ngoài điểm nổi tiếng còn chỗ nào ít người biết mà đẹp",
+   "vi_du_sai": "đà lạt ngoài hồ xuân hương còn chỗ nào ít người biết mà đẹp"
+  },
+  {
+   "mau": "{p} buổi tối đứng xem ở đâu đẹp",
+   "vi_du_sai": "đà nẵng cầu rồng phun lửa tối thứ mấy, đứng xem ở đâu"
+  }
+ ],
+ "diden": [
+  {
+   "mau": "đi {p} từ {a} đường có đèo dốc lắm không",
+   "vi_du_sai": "đi mộc châu từ hn đường có đèo dốc lắm ko, xe 4 chỗ chạy nổi không"
+  },
+  {
+   "mau": "{a} qua {b} tầm bao nhiêu cây số",
+   "vi_du_sai": "đà nẵng qua hội an tầm bao nhiêu cây số, chạy xe máy ổn không"
+  },
+  {
+   "mau": "{p} bay thẳng từ {a} được không hay phải nối chuyến",
+   "vi_du_sai": "phú quốc bay thẳng từ cần thơ được không hay phải nối chuyến sg"
+  }
+ ],
+ "dilai": [
+  {
+   "mau": "{p} có xe buýt ra sân bay không",
+   "vi_du_sai": "nha trang có xe buýt ra sân bay cam ranh không"
+  },
+  {
+   "mau": "ở {p} thuê ô tô tự lái giá sao",
+   "vi_du_sai": "ở phú quốc thuê ô tô tự lái giá sao, có cần bằng lái quốc tế ko"
+  },
+  {
+   "mau": "ở {p} đi lại bằng gì, có grab chưa",
+   "vi_du_sai": "ở măng đen đi lại bằng gì, có grab chưa"
+  },
+  {
+   "mau": "thuê xe máy ở {p} có cần bằng lái không",
+   "vi_du_sai": "ở đà nẵng thuê xe máy có cần bằng lái không, công an hay bắt không"
+  }
+ ],
+ "gia": [
+  {
+   "mau": "vé thuyền ở {p} bao nhiêu một người",
+   "vi_du_sai": "vào khu du lịch tràng an vé thuyền bao nhiêu một người"
+  },
+  {
+   "mau": "thuê thuyền ở {p} một giờ bao nhiêu tiền",
+   "vi_du_sai": "thuê thuyền rồng huế một giờ bao nhiêu tiền"
+  },
+  {
+   "mau": "cáp treo {p} vé bao nhiêu",
+   "vi_du_sai": "cáp treo núi cấm an giang vé bao nhiêu"
+  }
+ ],
+ "khancap": [
+  {
+   "mau": "ở {p} bị thương, trạm y tế gần nhất chỗ nào",
+   "vi_du_sai": "đi phượt hà giang té xe xây xát, trạm y tế gần nhất chỗ nào"
+  },
+  {
+   "mau": "mất hộ chiếu ở {p} báo ở đâu",
+   "vi_du_sai": "mất hộ chiếu ở nha trang làm sao, báo ở đâu"
+  },
+  {
+   "mau": "mất đồ trên xe ở {p} liên hệ ai",
+   "vi_du_sai": "mất balo trên xe khách đi đà lạt, liên hệ nhà xe sao"
+  },
+  {
+   "mau": "ở {p} bị chó cắn tiêm phòng ở đâu",
+   "vi_du_sai": "ở hà tiên bị chó cắn, tiêm phòng dại ở đâu"
+  },
+  {
+   "mau": "trẻ lạc ở {p} báo ai",
+   "vi_du_sai": "trẻ lạc ở chợ đêm đà lạt báo ai, loa phát thanh ở đâu"
+  }
+ ],
+ "lichtrinh": [
+  {
+   "mau": "{p} {n} ngày đi điểm nào trước điểm nào sau",
+   "vi_du_sai": "lý sơn 2 ngày đảo lớn đảo bé đi ngày nào trước"
+  }
+ ],
+ "mang": [
+  {
+   "mau": "đi {p} mùa mưa mang giày gì",
+   "vi_du_sai": "đi đà lạt mùa mưa mang giày gì khỏi trơn trượt"
+  },
+  {
+   "mau": "đi {p} mang theo gì là đủ",
+   "vi_du_sai": "tắm biển nha trang nên mang kem chống nắng loại nào, có bị cấm gì không"
+  },
+  {
+   "mau": "đi {p} mặc đồ màu gì chụp ảnh đẹp",
+   "vi_du_sai": "chụp ảnh đồi chè mộc châu mặc màu gì lên hình đẹp"
+  },
+  {
+   "mau": "đi {p} mang vali cỡ nào",
+   "vi_du_sai": "du lịch phú quốc 4 ngày vali cỡ nào là đủ"
+  }
+ ],
+ "mua": [
+  {
+   "mau": "{p} tháng {n} mưa nhiều không, biển có động không",
+   "vi_du_sai": "phú quốc tháng 8 mưa nhiều không, biển có động không"
+  },
+  {
+   "mau": "{p} mùa mưa kéo dài mấy tháng",
+   "vi_du_sai": "huế mùa mưa kéo dài mấy tháng, đi tháng 11 ổn không"
+  },
+  {
+   "mau": "{p} tắm biển đẹp nhất từ tháng mấy tới tháng mấy",
+   "vi_du_sai": "đà nẵng tắm biển đẹp nhất từ tháng mấy tới tháng mấy"
+  },
+  {
+   "mau": "{p} tháng mấy ít mưa nhất",
+   "vi_du_sai": "cà mau mũi cà mau tháng mấy ít mưa nhất"
+  }
+ ],
+ "ngoai": [
+  {
+   "mau": "tìm việc làm ở {p}",
+   "vi_du_sai": "tìm việc làm ở đà nẵng lương cao"
+  },
+  {
+   "mau": "mua nhà ở {p} đầu tư có lời không",
+   "vi_du_sai": "mua nhà ở phú quốc đầu tư có lời không"
+  },
+  {
+   "mau": "đặt bàn nhà hàng ở {p} tối nay",
+   "vi_du_sai": "đặt bàn nhà hàng hải sản ở nha trang tối nay"
+  }
+ ],
+ "odau": [
+  {
+   "mau": "{p} ở khu nào tiện mà không ồn",
+   "vi_du_sai": "đà lạt ở khu nào đi bộ ra chợ đêm tiện mà không ồn"
+  },
+  {
+   "mau": "{p} khách sạn gần biển giá mềm cho gia đình",
+   "vi_du_sai": "nha trang ks gần biển giá mềm cho gia đình 4 người"
+  },
+  {
+   "mau": "{p} nên ngủ khu trung tâm hay gần biển",
+   "vi_du_sai": "hội an nên ngủ trong phố cổ hay gần biển an bàng"
+  },
+  {
+   "mau": "{p} chỗ nghỉ qua đêm giá rẻ",
+   "vi_du_sai": "gia nghĩa chỗ nghỉ qua đêm trên đường đi đà lạt"
+  }
+ ],
+ "thuoc_tinh": [
+  {
+   "mau": "{a} nhập vào {b} rồi đúng không",
+   "vi_du_sai": "thái bình nhập vào hưng yên đúng không"
+  },
+  {
+   "mau": "{a} giờ thuộc tỉnh nào",
+   "vi_du_sai": "nam định hà nam nhập vào ninh bình rồi à"
+  }
+ ]
+}

@@ -3,57 +3,49 @@
  "mo_hinh": "../../app/ai/ml/v1/y-dinh",
  "nguong": 0,
  "nguong_de": 1.01,
- "so_mau": 897,
+ "so_mau": 1300,
  "thu": {
-  "n": 5476,
-  "quy_tac": 77.6,
-  "mo_hinh": 71.7,
-  "ket_hop": 91.6,
+  "n": 6445,
+  "quy_tac": 84.9,
+  "mo_hinh": 77.9,
+  "ket_hop": 94,
   "sai_nhieu_nhat": [
    [
-    "diden→dilai",
-    87
-   ],
-   [
     "lichtrinh→diden",
-    82
+    164
    ],
    [
     "diden→so_sanh",
     78
    ],
    [
-    "angi→odau",
-    76
-   ],
-   [
     "mua→ngoai_mien",
     67
    ],
    [
-    "diden→gia",
-    23
+    "diden→dilai",
+    20
    ],
    [
     "didau→diden",
     17
    ],
    [
-    "mua→dilai",
+    "mua→chatchem",
     15
+   ],
+   [
+    "mang→angi",
+    14
+   ],
+   [
+    "lichtrinh→chiphi",
+    12
    ]
   ],
   "cau_sai_nhieu": [
    [
     "đi X nên đi xe hay bay  [diden→so_sanh]",
-    67
-   ],
-   [
-    "bắt xe gì về X  [diden→dilai]",
-    67
-   ],
-   [
-    "X hải sản ăn ở đâu  [angi→odau]",
     67
    ],
    [
@@ -65,8 +57,8 @@
     67
    ],
    [
-    "bat xe gi ve X  [diden→gia]",
-    23
+    "plan đi X  [lichtrinh→diden]",
+    67
    ],
    [
     "X di limousine duoc khong  [diden→dilai]",
@@ -77,7 +69,7 @@
     17
    ],
    [
-    "X di dip tet co on khong  [mua→dilai]",
+    "X di dip tet co on khong  [mua→chatchem]",
     15
    ],
    [
@@ -85,26 +77,72 @@
     15
    ],
    [
+    "goi y lo trinh X roi X  [lichtrinh→diden]",
+    15
+   ],
+   [
     "di X co can ao am khong  [mang→angi]",
     14
    ],
    [
-    "di X nen di xe hay bay  [diden→so_sanh]",
-    11
+    "plan di X  [lichtrinh→chiphi]",
+    12
    ],
    [
-    "X hai san an o dau  [angi→odau]",
-    9
+    "di X nen di xe hay bay  [diden→so_sanh]",
+    11
    ]
   ]
  },
  "cau_that": {
-  "n": 1,
-  "quy_tac": 0,
-  "mo_hinh": 100,
-  "ket_hop": 100,
-  "sai_nhieu_nhat": [],
-  "cau_sai_nhieu": []
+  "n": 117,
+  "quy_tac": 89.7,
+  "mo_hinh": 94,
+  "ket_hop": 94,
+  "sai_nhieu_nhat": [
+   [
+    "odau→gia",
+    5
+   ],
+   [
+    "didau→odau",
+    1
+   ],
+   [
+    "odau→didau",
+    1
+   ]
+  ],
+  "cau_sai_nhieu": [
+   [
+    "X phun lửa tối thứ mấy đứng xem ở đâu  [didau→odau]",
+    1
+   ],
+   [
+    "X ks gần biển giá mềm cho gia đình 4 người  [odau→gia]",
+    1
+   ],
+   [
+    "X ở gần sông hương ks nào sạch giá vừa  [odau→gia]",
+    1
+   ],
+   [
+    "X ở mỹ khê hay sơn trà tắm biển tiện hơn  [odau→didau]",
+    1
+   ],
+   [
+    "X ks gần chợ đêm giá sao  [odau→gia]",
+    1
+   ],
+   [
+    "X ks gần biển giá học sinh sinh viên  [odau→gia]",
+    1
+   ],
+   [
+    "X ks trung tâm giá rẻ đi công tác  [odau→gia]",
+    1
+   ]
+  ]
  },
  "dat": true,
  "ly_do": []

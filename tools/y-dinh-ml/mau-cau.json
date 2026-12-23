@@ -34,7 +34,10 @@
   "từ {a} ra {b} có tàu không",
   "đi {p} theo quốc lộ nào",
   "đường lên {p} có đèo không",
-  "tự lái ô tô đi {p} đường có dễ không"
+  "tự lái ô tô đi {p} đường có dễ không",
+  "đi {p} từ {a} đường có đèo dốc lắm không",
+  "{a} qua {b} tầm bao nhiêu cây số",
+  "{p} bay thẳng từ {a} được không hay phải nối chuyến"
  ],
  "dilai": [
   "thuê xe máy ở {p}",
@@ -51,7 +54,11 @@
   "{p} gọi xe được không",
   "{p} có thuê ô tô tự lái không",
   "di chuyển giữa các điểm ở {p}",
-  "{p} đi bộ được không"
+  "{p} đi bộ được không",
+  "{p} có xe buýt ra sân bay không",
+  "ở {p} thuê ô tô tự lái giá sao",
+  "ở {p} đi lại bằng gì, có grab chưa",
+  "thuê xe máy ở {p} có cần bằng lái không"
  ],
  "angi": [
   "{p} ăn gì",
@@ -73,7 +80,10 @@
   "{p} món nào nổi tiếng",
   "nhà hàng ở {p}",
   "{p} có gì ngon",
-  "bữa trưa ở {p} ăn gì"
+  "bữa trưa ở {p} ăn gì",
+  "{p} món đặc sản ăn ở đâu ngon",
+  "{p} đặc sản mua ở đâu chuẩn vị",
+  "quán đặc sản {p} còn bán không, mấy giờ mở"
  ],
  "odau": [
   "{p} ngủ ở đâu",
@@ -93,7 +103,11 @@
   "{p} có khách sạn gần biển không",
   "ở {p} giá bao nhiêu một đêm",
   "phòng ở {p}",
-  "chỗ ở {p} cho gia đình"
+  "chỗ ở {p} cho gia đình",
+  "{p} ở khu nào tiện mà không ồn",
+  "{p} khách sạn gần biển giá mềm cho gia đình",
+  "{p} nên ngủ khu trung tâm hay gần biển",
+  "{p} chỗ nghỉ qua đêm giá rẻ"
  ],
  "mua": [
   "{p} mùa nào đẹp",
@@ -111,7 +125,11 @@
   "{p} mùa hoa tháng nào",
   "thời tiết {p} tháng 3",
   "{p} mùa khô",
-  "{p} đi dịp Tết có ổn không"
+  "{p} đi dịp Tết có ổn không",
+  "{p} tháng {n} mưa nhiều không, biển có động không",
+  "{p} mùa mưa kéo dài mấy tháng",
+  "{p} tắm biển đẹp nhất từ tháng mấy tới tháng mấy",
+  "{p} tháng mấy ít mưa nhất"
  ],
  "gia": [
   "vé {p} bao nhiêu",
@@ -125,7 +143,10 @@
   "{p} trẻ em có mất vé không",
   "{p} có chỗ nào miễn phí không",
   "tham quan {p} tốn bao nhiêu tiền vé",
-  "vé cáp treo {p}"
+  "vé cáp treo {p}",
+  "vé thuyền ở {p} bao nhiêu một người",
+  "thuê thuyền ở {p} một giờ bao nhiêu tiền",
+  "cáp treo {p} vé bao nhiêu"
  ],
  "chiphi": [
   "đi {p} 3 ngày hết bao nhiêu",
@@ -141,7 +162,11 @@
   "đi {p} có đắt không",
   "dự trù tiền đi {p}",
   "đi {a} rồi {b} 5 ngày hết bao nhiêu",
-  "combo {a} {b} tốn khoảng bao nhiêu"
+  "combo {a} {b} tốn khoảng bao nhiêu",
+  "đi {p} {n} ngày mỗi người cầm bao nhiêu là đủ",
+  "cặp đôi đi {p} {n} ngày hết khoảng nhiêu",
+  "đi {p} {n} ngày ăn ở đi lại hết khoảng bao nhiêu",
+  "nhóm đi {p} {n} ngày mỗi đứa góp bao nhiêu"
  ],
  "lichtrinh": [
   "lịch trình {p} 3 ngày",
@@ -164,7 +189,8 @@
   "nên đi {a} trước hay {b} trước",
   "cung đường {p} đẹp nhất đi thế nào",
   "lộ trình phượt {p} mấy ngày",
-  "vòng cung {p} đi theo thứ tự nào"
+  "vòng cung {p} đi theo thứ tự nào",
+  "{p} {n} ngày đi điểm nào trước điểm nào sau"
  ],
  "chatchem": [
   "{p} có bị chặt chém không",
@@ -178,7 +204,11 @@
   "kinh nghiệm tránh bị lừa ở {p}",
   "{p} đi một mình có an toàn không",
   "những điều nên tránh ở {p}",
-  "{p} có bị ép giá không"
+  "{p} có bị ép giá không",
+  "ở {p} bị chém giá thì xử lý sao",
+  "thuê xe ở {p} sợ bị giữ giấy tờ, phòng sao",
+  "ở {p} mặc cả trả giá thế nào khỏi bị hớ",
+  "đi {p} tip thêm có bắt buộc không"
  ],
  "mang": [
   "đi {p} mang gì",
@@ -190,7 +220,11 @@
   "{p} cần mang theo gì",
   "đi {p} soạn đồ gì",
   "chuẩn bị gì trước khi đi {p}",
-  "đi {p} mang giày gì"
+  "đi {p} mang giày gì",
+  "đi {p} mùa mưa mang giày gì",
+  "đi {p} mang theo gì là đủ",
+  "đi {p} mặc đồ màu gì chụp ảnh đẹp",
+  "đi {p} mang vali cỡ nào"
  ],
  "didau": [
   "{p} có gì chơi",
@@ -212,7 +246,9 @@
   "trên đường từ {a} đi {b} ghé đâu chơi",
   "dọc đường {a} {b} có điểm nào đẹp",
   "từ {a} đi {b} nên dừng chân ở đâu",
-  "đi {p} dọc đường có gì đáng ghé"
+  "đi {p} dọc đường có gì đáng ghé",
+  "{p} ngoài điểm nổi tiếng còn chỗ nào ít người biết mà đẹp",
+  "{p} buổi tối đứng xem ở đâu đẹp"
  ],
  "khancap": [
   "số cấp cứu ở {p}",
@@ -222,7 +258,12 @@
   "bị tai nạn ở {p} gọi ai",
   "{p} số khẩn cấp",
   "mất đồ ở {p} báo ở đâu",
-  "{p} có bệnh viện lớn không"
+  "{p} có bệnh viện lớn không",
+  "ở {p} bị thương, trạm y tế gần nhất chỗ nào",
+  "mất hộ chiếu ở {p} báo ở đâu",
+  "mất đồ trên xe ở {p} liên hệ ai",
+  "ở {p} bị chó cắn tiêm phòng ở đâu",
+  "trẻ lạc ở {p} báo ai"
  ],
  "thuoc_tinh": [
   "{p} nay thuộc tỉnh nào",
@@ -232,6 +273,8 @@
   "{p} bây giờ thuộc đâu",
   "tỉnh mới của {p} là gì",
   "{p} nhập vào tỉnh nào",
-  "{p} thuộc về tỉnh nào sau sáp nhập"
+  "{p} thuộc về tỉnh nào sau sáp nhập",
+  "{a} nhập vào {b} rồi đúng không",
+  "{a} giờ thuộc tỉnh nào"
  ]
 }

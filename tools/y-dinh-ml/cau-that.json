@@ -4,5 +4,701 @@
   "y": "diden",
   "ngay": "2026-12-23",
   "nguon": "admin"
+ },
+ {
+  "q": "hội an cao lầu ăn ở đâu đúng vị, giá tầm nhiêu",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sa pa thắng cố ăn ở đâu, có khó ăn không",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phan thiết bánh căn buổi sáng bán ở đâu",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cà mau cua ăn ở đâu chắc thịt",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế chè hẻm có còn bán không, mấy giờ mở",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tây ninh bánh tráng phơi sương mua ở đâu chuẩn",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà giang thắng dền với cháo ấu tẩu ăn ở đâu",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "gia lai phở khô hai tô ăn ở đâu",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "trà vinh bún nước lèo với bánh tét trà cuôn mua ở đâu",
+  "y": "angi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà lạt sợ bị chém giá dâu tây ở chợ đêm, mua sao cho chắc",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vũng tàu thuê xe máy sợ bị giữ giấy tờ đòi tiền sửa, lưu ý gì",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phú quốc taxi dù ở sân bay có lừa khách không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà nội xích lô phố cổ hay báo giá một đằng thu một nẻo hả",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà nẵng chợ hàn mua quà có bị nói thách gấp mấy lần không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cần thơ đi chợ nổi sợ bị chặt giá trái cây trên thuyền",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mũi né thuê xe jeep đi đồi cát có bị nâng giá giữa chừng không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "quy nhơn ăn hải sản eo gió sợ giá trên trời",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tam đảo ks cuối tuần hay đội giá gấp đôi hả",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lý sơn thuê xe máy sợ bị tính giá ngày lễ",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà giang thuê xe máy sợ xe cũ hỏng giữa đèo bị đòi tiền",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ninh bình đi thuyền tam cốc có bị đòi tiền tip ép buộc không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sầm sơn tắm biển thuê ghế dù có bị chém không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà lạt chụp ảnh ở quảng trường có bị thu phí vô lý không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mộc châu hái mận tại vườn có bị tính giá cao không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phú yên ghềnh đá đĩa gửi xe có bị thu quá giá không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "an giang đi lễ bà chúa xứ sợ bị móc túi đông người",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sg chợ bến thành mua đồ có bị nói thách dữ không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế thuê xích lô dạo phố có bị đòi thêm tiền giữa đường không",
+  "y": "chatchem",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "2 vợ chồng đi đà lạt 3 ngày ăn ở đi lại hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nhóm 4 người phượt hà giang 4 ngày mỗi người cầm bao nhiêu là đủ",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi phú quốc 4 ngày 3 đêm bay từ hn tổng thiệt hại tầm nào",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sinh viên đi vũng tàu 2 ngày 1 đêm tiết kiệm nhất hết nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi hội an đà nẵng 4 ngày từ sg mỗi người khoảng mấy triệu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cặp đôi đi sa pa 2 ngày 1 đêm từ hn hết khoảng nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi miền tây 3 ngày cần thơ châu đốc hà tiên mỗi người bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "du lịch huế 2 ngày ăn ở đi lại tầm mấy triệu là thoải mái",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi lý sơn 2 ngày 1 đêm từ quảng ngãi tổng chi phí",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nhóm bạn đi măng đen kon tum 3 ngày mỗi đứa góp bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi điện biên 3 ngày bay từ hn hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "gia đình đi cát bà 2 ngày cuối tuần hết khoảng nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi ninh bình tràng an tam cốc 2 ngày từ hn mỗi người bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi bảo lộc đà lạt 4 ngày bằng xe máy hết nhiêu tiền xăng với ăn ở",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nhóm 6 người thuê villa vũng tàu 2 đêm ăn hải sản mỗi người góp bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi bái đính tràng an trong ngày từ hn hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sinh viên phượt mộc châu 2 ngày tiết kiệm hết nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi an giang châu đốc núi cấm 2 ngày mỗi người tầm mấy triệu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "về quê nam định chơi 2 ngày ăn ở hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà lạt ngoài hồ xuân hương còn chỗ nào ít người biết mà đẹp",
+  "y": "didau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà nẵng cầu rồng phun lửa tối thứ mấy, đứng xem ở đâu",
+  "y": "didau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lý sơn có chỗ nào ngắm hoàng hôn đẹp",
+  "y": "didau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cao bằng ngoài thác bản giốc còn động nào đẹp",
+  "y": "didau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi mộc châu từ hn đường có đèo dốc lắm ko, xe 4 chỗ chạy nổi không",
+  "y": "diden",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà nẵng qua hội an tầm bao nhiêu cây số, chạy xe máy ổn không",
+  "y": "diden",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phú quốc bay thẳng từ cần thơ được không hay phải nối chuyến sg",
+  "y": "diden",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nha trang có xe buýt ra sân bay cam ranh không",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở phú quốc thuê ô tô tự lái giá sao, có cần bằng lái quốc tế ko",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở quy nhơn đi kỳ co eo gió thuê cano ở đâu",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế thuê thuyền rồng nghe ca huế bến nào",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở măng đen đi lại bằng gì, có grab chưa",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mộc châu thuê xe máy có kèm áo mưa mũ bảo hiểm không",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở đà nẵng thuê xe máy có cần bằng lái không, công an hay bắt không",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở lý sơn thuê xe máy chạy quanh đảo một ngày đủ không",
+  "y": "dilai",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuyền tam cốc chở 2 người giá sao, có phải tip thêm không",
+  "y": "gia",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vào khu du lịch tràng an vé thuyền bao nhiêu một người",
+  "y": "gia",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuê thuyền rồng huế một giờ bao nhiêu tiền",
+  "y": "gia",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cáp treo núi cấm an giang vé bao nhiêu",
+  "y": "gia",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi phượt hà giang té xe xây xát, trạm y tế gần nhất chỗ nào",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mất hộ chiếu ở nha trang làm sao, báo ở đâu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mất điện thoại trên taxi ở đà nẵng liên hệ tổng đài nào",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở huế bị tai nạn giao thông gọi 115 hay số nào nhanh hơn",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi tắm biển vũng tàu bị chuột rút, đội cứu hộ ở bãi nào",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở lý sơn bị đau răng dữ, có nha khoa cấp cứu không",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "trẻ lạc ở chợ đêm đà lạt báo ai, loa phát thanh ở đâu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở măng đen bị ngộ độc thức ăn, cơ sở y tế gần nhất",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mất balo trên xe khách đi đà lạt, liên hệ nhà xe sao",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở hà tiên bị chó cắn, tiêm phòng dại ở đâu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đang leo núi bà đen bị ngất, đội cứu hộ liên hệ thế nào",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mất thẻ ngân hàng ở phú quốc khóa thẻ và báo ở đâu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở ninh bình bị rơi xuống nước ở tràng an, cứu hộ ở bến nào",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bị say nắng ở mũi né, trạm y tế phường nào gần nhất",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mất máy ảnh ở bà nà, phòng thất lạc đồ ở đâu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi thuyền chợ nổi bị lật thuyền gọi ai cứu",
+  "y": "khancap",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lý sơn 2 ngày đảo lớn đảo bé đi ngày nào trước",
+  "y": "lichtrinh",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà lạt mùa mưa mang giày gì khỏi trơn trượt",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tắm biển nha trang nên mang kem chống nắng loại nào, có bị cấm gì không",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi rừng tràm trà sư mang giày gì lội nước được",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi lý sơn có cần mang theo nước ngọt không, đảo có thiếu nước không",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi hồ ba bể ngủ nhà sàn có cần mang chăn mỏng không",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "chụp ảnh đồi chè mộc châu mặc màu gì lên hình đẹp",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi điện biên tháng 5 nắng nóng mang mũ với gì nữa",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi thác bản giốc mùa mưa mang áo mưa loại nào tiện",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "du lịch phú quốc 4 ngày vali cỡ nào là đủ",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà lạt chụp ảnh hoa dã quỳ mặc đồ màu gì hợp",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ngủ homestay bản ở sa pa có cần mang túi ngủ không",
+  "y": "mang",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phú quốc tháng 8 mưa nhiều không, biển có động không",
+  "y": "mua",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế mùa mưa kéo dài mấy tháng, đi tháng 11 ổn không",
+  "y": "mua",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà nẵng tắm biển đẹp nhất từ tháng mấy tới tháng mấy",
+  "y": "mua",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lý sơn tỏi thu hoạch mùa nào",
+  "y": "mua",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cà mau mũi cà mau tháng mấy ít mưa nhất",
+  "y": "mua",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà lạt ở khu nào đi bộ ra chợ đêm tiện mà không ồn",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nha trang ks gần biển giá mềm cho gia đình 4 người",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hội an nên ngủ trong phố cổ hay gần biển an bàng",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế ở gần sông hương ks nào sạch giá vừa",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đà nẵng ở mỹ khê hay sơn trà tắm biển tiện hơn",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cần thơ ks gần bến ninh kiều đi chợ nổi sớm tiện",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "quy nhơn ở khu nào ăn uống đi lại tiện",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "côn đảo ks gần chợ đêm giá sao",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà tiên ks gần chợ đêm hải sản",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tuy hòa ks gần biển giá học sinh sinh viên",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "gia nghĩa chỗ nghỉ qua đêm trên đường đi đà lạt",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tân an ks sạch gần quốc lộ để nghỉ chặng",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sóc trăng ở đâu tiện đi chùa dơi sáng sớm",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cao bằng ks gần thác bản giốc hay ngủ trong thành phố tiện hơn",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thái bình ks trung tâm giá rẻ đi công tác",
+  "y": "odau",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nam định hà nam nhập vào ninh bình rồi à",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thái bình nhập vào hưng yên đúng không",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-23",
+  "nguon": "chua-dung"
  }
 ]
