@@ -25,7 +25,7 @@
   function outOfDomain(I, q) {
     var f = A.fold(q);
     var E = entOf(q), ar = E.area, pv = E.prov && E.prov.prov;
-    var topic = /\b(so dien thoai|sdt|so dt|hotline)\b/.test(f) ? "phone" : /\b(may gio chay|lich chay|gio xe chay)\b/.test(f) ? "xe" : /\bphao hoa\b/.test(f) ? "event" :
+    var topic = /\b(tim viec|viec lam|ban nha|mua nha|mua dat|ban dat|hoc lai xe|sua dien thoai|ship hang|gui hang|lam ho chieu)\b/.test(f) ? "offtopic" : /\b(so dien thoai|sdt|so dt|hotline)\b/.test(f) ? "phone" : /\b(may gio chay|lich chay|gio xe chay)\b/.test(f) ? "xe" : /\bphao hoa\b/.test(f) ? "event" :
       /\b(thoi tiet|troi|du bao|mua|suong mu|nang|lanh|ret|nong|bao)\b/.test(f) && !/\bgia\b/.test(f) ? "weather" : /\b(dat|book)\b/.test(f) && !/\b(ma giam gia|voucher)\b/.test(f) ? "booking" :
       /\b(hom nay|bay gio|luc nay)\b/.test(f) && /\bgia\b/.test(f) ? "pricenow" : "offtopic";
     var WHAT = { weather: "thời tiết theo ngày", booking: "đặt chỗ hộ", phone: "số điện thoại của từng cơ sở (app không ghi số để tránh sai)", xe: "giờ chạy của từng nhà xe", event: "lịch sự kiện, pháo hoa theo năm", pricenow: "giá theo thời điểm hiện tại", offtopic: "câu hỏi ngoài du lịch trong nước" };
@@ -67,7 +67,8 @@
     /* món, địa danh mang tên đảo ("Cháo hàu Côn Đảo"): gõ trọn tên mục thì trả mục, không trả đảo */
     var pre = E.isle && !ctxEnt && rest && !A.isPlaceName(rest) ? A.findItem(rest) : null;
     if (pre && pre.s >= 95 && !pre.ambiguous && pre.best.fm.length > A.fold(E.isle.name).length) E = { isle: null, area: E.area, prov: E.prov };
-    if (E.isle && (E.isle.ban || I.intent || !I.want.length)) return { kind: "isle", html: A.answerIsle(E.isle, I), ent: { isle: E.isle.id } };
+    /* thẻ đảo trả cách ra đảo: chỉ dùng khi hỏi đi đến hoặc chỉ nêu tên đảo; hỏi mùa, ăn, mang gì, khẩn cấp ở đảo thì trả theo khu/tỉnh */
+    if (E.isle && (E.isle.ban || I.intent === "diden" || I.intent === "mua" || I.intent === "didau" || !I.intent && !I.want.length)) return { kind: "isle", html: A.answerIsle(E.isle, I), ent: { isle: E.isle.id } };
     /* địa danh, món, chỗ ở */
     var it = null;
     if (ctxEnt && ctxEnt.item) it = { best: ctxEnt.item, s: 100, cands: [ctxEnt.item] };
@@ -95,11 +96,13 @@
       if (I.intent === "mua") I.want = ["season"];
       return { kind: "item", html: dc + A.answerItem(e, I.want, { treEm: treEm }), ent: ent };
     }
-    if (E.isle) return { kind: "isle", html: A.answerIsle(E.isle, I), ent: { isle: E.isle.id } };
-    if (E.area) return { kind: "area", html: A.answerArea(E.area, I), ent: { area: E.area.id, prov: E.area.prov } };
+    if (E.isle && (E.isle.ban || !I.intent || I.intent === "diden" || I.intent === "mua" || I.intent === "didau" || !E.area && !E.prov)) return { kind: "isle", html: A.answerIsle(E.isle, I), ent: { isle: E.isle.id } };
+    /* hỏi ăn, ở, mang gì, khẩn cấp... ở 1 đảo chưa có dữ liệu riêng: nói rõ rồi trả theo tỉnh có đảo */
+    var leadDao = E.isle ? '<p class="ask-old">' + A.esc(E.isle.name) + ' thuộc ' + A.esc(E.prov ? E.prov.prov.name : "") + '. App chưa có dữ liệu riêng cho đảo, trả lời theo tỉnh.</p>' : "";
+    if (E.area) return { kind: "area", html: leadDao + A.answerArea(E.area, I), ent: { area: E.area.id, prov: E.area.prov } };
     if (E.prov) {
       if (I.want.indexOf("season") >= 0 && !I.intent) I.intent = "mua";
-      return { kind: "prov", html: A.answerProv(E.prov, I), ent: { prov: E.prov.prov.id, old: E.prov.old, alias: E.prov.alias } };
+      return { kind: "prov", html: leadDao + A.answerProv(E.prov, I), ent: { prov: E.prov.prov.id, old: E.prov.old, alias: E.prov.alias } };
     }
     return null;
   }

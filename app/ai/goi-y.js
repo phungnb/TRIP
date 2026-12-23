@@ -355,7 +355,7 @@
     return '<p class="ask-h">Giới thiệu ' + esc(x.name.split(" (")[0]) + ' (' + esc(p.name) + ')</p>' + h + A.answerItem(e, []).replace(/^<p class="ask-h">[^<]*<\/p>/, "");
   };
   /* viết tắt hay gặp (chỉ khi đứng riêng 1 chữ): "dl tháng 6 có đẹp ko" */
-  var TAT = { dl: "Đà Lạt", hn: "Hà Nội", sg: "Sài Gòn", hcm: "TP.HCM", tphcm: "TP.HCM", dn: "Đà Nẵng", pq: "Phú Quốc", nt: "Nha Trang", hg: "Hà Giang", qn: "Quy Nhơn", hl: "Hạ Long", vt: "Vũng Tàu", ko: "không", hok: "không", khum: "không", dc: "được", đc: "được", ntn: "như thế nào", bn: "bao nhiêu", bnhieu: "bao nhiêu" };
+  var TAT = { dl: "Đà Lạt", hn: "Hà Nội", sg: "Sài Gòn", hcm: "TP.HCM", tphcm: "TP.HCM", dn: "Đà Nẵng", pq: "Phú Quốc", nt: "Nha Trang", hg: "Hà Giang", qn: "Quy Nhơn", hl: "Hạ Long", vt: "Vũng Tàu", ko: "không", hok: "không", khum: "không", dc: "được", đc: "được", ntn: "như thế nào", bn: "bao nhiêu", bnhieu: "bao nhiêu", ks: "khách sạn" };
   A.vietTat = function (q) { return String(q).replace(/(^|[\s,?.!])([a-zđ]{2,7})(?=$|[\s,?.!])/gi, function (m, a, w) { var v = TAT[w.toLowerCase()]; return v ? a + v : m; }); };
   /* lấy lại chữ có dấu từ câu hỏi cho tên hiển thị */
   A.goiYTen = function (q, folded) { var w = String(q).split(/\s+/), n = folded.split(" ").length; for (var i = 0; i + n <= w.length; i++) { var c = w.slice(i, i + n).join(" "); if (fold(c) === folded) return c.toLowerCase(); } return folded; };

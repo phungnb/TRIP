@@ -1,0 +1,994 @@
+[
+ {
+  "q": "hội an cao lầu ăn ở đâu đúng vị, giá tầm nhiêu",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu (khách sạn) tại Hội An; hỏi cao lầu ăn ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sa pa thắng cố ăn ở đâu, có khó ăn không",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Sa Pa; hỏi thắng cố ăn ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "phan thiết bánh căn buổi sáng bán ở đâu",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả thẻ khu Phan Thiết – Mũi Né kèm chỗ ở; hỏi bánh căn bán ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cà mau cua ăn ở đâu chắc thịt",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Cà Mau; hỏi cua ăn ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "huế chè hẻm có còn bán không, mấy giờ mở",
+  "y": "angi",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu tỉnh Huế; hỏi chè hẻm còn bán không, mấy giờ mở không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tây ninh bánh tráng phơi sương mua ở đâu chuẩn",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Tây Ninh; hỏi bánh tráng mua ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "hà giang thắng dền với cháo ấu tẩu ăn ở đâu",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Hà Giang; hỏi thắng dền, cháo ấu tẩu ăn ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "gia lai phở khô hai tô ăn ở đâu",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Gia Lai; hỏi phở khô ăn ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "trà vinh bún nước lèo với bánh tét trà cuôn mua ở đâu",
+  "y": "angi",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Trà Vinh; hỏi bún nước lèo, bánh tét mua ở đâu bị chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi đà lạt sợ bị chém giá dâu tây ở chợ đêm, mua sao cho chắc",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu tỉnh Lâm Đồng; hỏi bị chém giá dâu ở chợ đêm, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "vũng tàu thuê xe máy sợ bị giữ giấy tờ đòi tiền sửa, lưu ý gì",
+  "y": "chatchem",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại (giá thuê xe); hỏi thuê xe sợ bị giữ giấy tờ, cách phòng không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "phú quốc taxi dù ở sân bay có lừa khách không",
+  "y": "chatchem",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Phú Quốc; hỏi taxi dù lừa đảo, cách nhận biết không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "hà nội xích lô phố cổ hay báo giá một đằng thu một nẻo hả",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Hà Nội; hỏi xích lô báo giá mập mờ, cách mặc cả không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà nẵng chợ hàn mua quà có bị nói thách gấp mấy lần không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Đi đến Đà Nẵng; hỏi chợ Hàn nói thách, trả giá sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cần thơ đi chợ nổi sợ bị chặt giá trái cây trên thuyền",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Cần Thơ; hỏi bị chặt giá trái cây chợ nổi, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mũi né thuê xe jeep đi đồi cát có bị nâng giá giữa chừng không",
+  "y": "chatchem",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại; hỏi xe jeep nâng giá giữa đường, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "quy nhơn ăn hải sản eo gió sợ giá trên trời",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Eo Gió (giá vé); hỏi quán hải sản giá trên trời, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tam đảo ks cuối tuần hay đội giá gấp đôi hả",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ khu Tam Đảo; hỏi khách sạn đội giá cuối tuần, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "lý sơn thuê xe máy sợ bị tính giá ngày lễ",
+  "y": "chatchem",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi đảo Lý Sơn; hỏi thuê xe giá lễ bị hét, cách tránh không được trả lời (tên đảo cướp ý).",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "hà giang thuê xe máy sợ xe cũ hỏng giữa đèo bị đòi tiền",
+  "y": "chatchem",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại; hỏi thuê xe máy hỏng giữa đèo bị bắt đền, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ninh bình đi thuyền tam cốc có bị đòi tiền tip ép buộc không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Ninh Bình; hỏi tip chèo thuyền bị ép buộc, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sầm sơn tắm biển thuê ghế dù có bị chém không",
+  "y": "chatchem",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ giới thiệu Thanh Hóa; hỏi ghế dù bãi biển bị chém giá, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà lạt chụp ảnh ở quảng trường có bị thu phí vô lý không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Lâm Đồng; hỏi bị thu phí chụp ảnh vô lý, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mộc châu hái mận tại vườn có bị tính giá cao không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Sơn La; hỏi hái mận bị tính giá cao, cách tránh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "phú yên ghềnh đá đĩa gửi xe có bị thu quá giá không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả giá vé điểm ở Tuy Hòa; hỏi gửi xe bị thu quá giá niêm yết, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "an giang đi lễ bà chúa xứ sợ bị móc túi đông người",
+  "y": "chatchem",
+  "y_quy_tac": "khancap",
+  "ghi": "Trả số khẩn cấp (ý khancap); hỏi cách phòng móc túi ở chợ đêm — chữ 'móc túi' kéo sang khẩn cấp, không trả lời cách phòng.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sg chợ bến thành mua đồ có bị nói thách dữ không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Chợ Bến Thành; hỏi nói thách cho khách du lịch, mặc cả sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "huế thuê xích lô dạo phố có bị đòi thêm tiền giữa đường không",
+  "y": "chatchem",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Huế; hỏi xích lô đòi thêm tiền giữa đường, xử lý sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "2 vợ chồng đi đà lạt 3 ngày ăn ở đi lại hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại trong Lâm Đồng; hỏi tổng chi phí 3 ngày — chữ 'đi lại' trong câu kéo sang ý đi lại.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nhóm 4 người phượt hà giang 4 ngày mỗi người cầm bao nhiêu là đủ",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Hà Giang kèm lịch trình; hỏi mỗi người cầm bao nhiêu tiền 4 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi phú quốc 4 ngày 3 đêm bay từ hn tổng thiệt hại tầm nào",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Phú Quốc kèm lịch trình; hỏi tổng thiệt hại 4 ngày 3 đêm, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sinh viên đi vũng tàu 2 ngày 1 đêm tiết kiệm nhất hết nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Vũng Tàu kèm lịch trình; hỏi chi phí tiết kiệm 2 ngày 1 đêm, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi hội an đà nẵng 4 ngày từ sg mỗi người khoảng mấy triệu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Đi đến Hội An; hỏi chi phí 4 ngày mỗi người mấy triệu, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cặp đôi đi sa pa 2 ngày 1 đêm từ hn hết khoảng nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả gợi ý điểm cho cặp đôi ở Sa Pa; hỏi chi phí cặp đôi 2 ngày 1 đêm — chữ 'cặp đôi' kéo sang gợi ý đối tượng.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi miền tây 3 ngày cần thơ châu đốc hà tiên mỗi người bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Hà Tiên kèm lịch trình; hỏi chi phí miền Tây 3 ngày mỗi người, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "du lịch huế 2 ngày ăn ở đi lại tầm mấy triệu là thoải mái",
+  "y": "chiphi",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại trong Huế; hỏi chi phí 2 ngày mấy triệu — chữ 'đi lại' trong câu kéo sang ý đi lại.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi lý sơn 2 ngày 1 đêm từ quảng ngãi tổng chi phí",
+  "y": "chiphi",
+  "y_quy_tac": "chiphi",
+  "ghi": "Trả mục Đi đảo Lý Sơn (chỉ vé tàu); hỏi tổng chi phí 2 ngày 1 đêm, không có tổng chi phí chuyến đi.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nhóm bạn đi măng đen kon tum 3 ngày mỗi đứa góp bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Măng Đen kèm lịch trình; hỏi mỗi người góp bao nhiêu 3 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi điện biên 3 ngày bay từ hn hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình Điện Biên; hỏi chi phí 3 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "gia đình đi cát bà 2 ngày cuối tuần hết khoảng nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả thẻ khu Cát Bà kèm lịch trình; hỏi chi phí gia đình 2 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi ninh bình tràng an tam cốc 2 ngày từ hn mỗi người bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình Ninh Bình; hỏi chi phí 2 ngày mỗi người, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi bảo lộc đà lạt 4 ngày bằng xe máy hết nhiêu tiền xăng với ăn ở",
+  "y": "chiphi",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả thẻ khu Bảo Lộc kèm đi lại; hỏi tiền xăng với ăn ở 4 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nhóm 6 người thuê villa vũng tàu 2 đêm ăn hải sản mỗi người góp bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ khu Vũng Tàu; hỏi mỗi người góp bao nhiêu thuê villa, ăn hải sản, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi bái đính tràng an trong ngày từ hn hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Ninh Bình; hỏi chi phí đi trong ngày từ Hà Nội, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sinh viên phượt mộc châu 2 ngày tiết kiệm hết nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình Sơn La; hỏi chi phí phượt Mộc Châu 2 ngày tiết kiệm, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi an giang châu đốc núi cấm 2 ngày mỗi người tầm mấy triệu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình An Giang; hỏi chi phí 2 ngày mỗi người mấy triệu, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "về quê nam định chơi 2 ngày ăn ở hết khoảng bao nhiêu",
+  "y": "chiphi",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình Nam Định; hỏi chi phí ăn ở 2 ngày, không có tổng chi phí.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà lạt ngoài hồ xuân hương còn chỗ nào ít người biết mà đẹp",
+  "y": "didau",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Hồ Xuân Hương; người hỏi đã loại trừ hồ này và hỏi chỗ khác ít người biết.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà nẵng cầu rồng phun lửa tối thứ mấy, đứng xem ở đâu",
+  "y": "didau",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Đà Nẵng; hỏi cầu Rồng phun lửa tối thứ mấy, đứng xem ở đâu — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "lý sơn có chỗ nào ngắm hoàng hôn đẹp",
+  "y": "didau",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Cách ra đảo Lý Sơn kèm 'chưa có chỗ ở'; hỏi chỗ ngắm hoàng hôn trên đảo không được trả lời (tên đảo cướp ý).",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cao bằng ngoài thác bản giốc còn động nào đẹp",
+  "y": "didau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ điểm Thác Bản Giốc; người hỏi đã loại trừ thác và hỏi động khác đẹp.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi mộc châu từ hn đường có đèo dốc lắm ko, xe 4 chỗ chạy nổi không",
+  "y": "diden",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu tỉnh Sơn La; hỏi đường Hà Nội–Mộc Châu đèo dốc, xe 4 chỗ chạy nổi không, không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà nẵng qua hội an tầm bao nhiêu cây số, chạy xe máy ổn không",
+  "y": "diden",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại ở Hội An; hỏi Đà Nẵng qua Hội An bao nhiêu cây số, chạy xe máy ổn không, không trả khoảng cách tuyến.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "phú quốc bay thẳng từ cần thơ được không hay phải nối chuyến sg",
+  "y": "diden",
+  "y_quy_tac": "",
+  "ghi": "Trả so sánh Phú Quốc với TP.HCM; hỏi bay thẳng Cần Thơ–Phú Quốc có không, không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nha trang có xe buýt ra sân bay cam ranh không",
+  "y": "dilai",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Khánh Hòa (bay từ TP.HCM); hỏi xe buýt Nha Trang ra sân bay Cam Ranh không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở phú quốc thuê ô tô tự lái giá sao, có cần bằng lái quốc tế ko",
+  "y": "dilai",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ khu Phú Quốc kèm giá vé điểm; hỏi thuê ô tô tự lái giá sao, bằng lái quốc tế không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở quy nhơn đi kỳ co eo gió thuê cano ở đâu",
+  "y": "dilai",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Quy Nhơn; hỏi thuê cano đi Kỳ Co Eo Gió ở đâu — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "huế thuê thuyền rồng nghe ca huế bến nào",
+  "y": "dilai",
+  "y_quy_tac": "",
+  "ghi": "Trả danh sách Ở đâu tại Huế; hỏi thuê thuyền rồng nghe ca Huế bến nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở măng đen đi lại bằng gì, có grab chưa",
+  "y": "dilai",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Măng Đen; hỏi đi lại trong Măng Đen bằng gì, có Grab chưa, không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mộc châu thuê xe máy có kèm áo mưa mũ bảo hiểm không",
+  "y": "dilai",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa ở Sơn La (điểm trú mưa); hỏi thuê xe máy kèm áo mưa, mũ bảo hiểm — chữ 'áo mưa' kéo sang ý mưa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở đà nẵng thuê xe máy có cần bằng lái không, công an hay bắt không",
+  "y": "dilai",
+  "y_quy_tac": "khancap",
+  "ghi": "Trả số khẩn cấp (ý khancap); hỏi thuê xe máy cần bằng lái không, công an hay bắt không — chữ 'công an' kéo sang khẩn cấp.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở lý sơn thuê xe máy chạy quanh đảo một ngày đủ không",
+  "y": "dilai",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi đảo Lý Sơn (vé tàu ra đảo); hỏi thuê xe máy chạy quanh đảo một ngày đủ không, không được trả lời (tên đảo cướp ý).",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "thuyền tam cốc chở 2 người giá sao, có phải tip thêm không",
+  "y": "gia",
+  "y_quy_tac": "",
+  "ghi": "Trả gợi ý điểm cho người lớn tuổi ở Ninh Bình; hỏi giá thuyền Tam Cốc chở 2 người, tip thêm không — chữ '2 người' kéo sang gợi ý đối tượng.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "vào khu du lịch tràng an vé thuyền bao nhiêu một người",
+  "y": "gia",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Ninh Bình; hỏi vé thuyền Tràng An bao nhiêu một người, không trả giá vé.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "thuê thuyền rồng huế một giờ bao nhiêu tiền",
+  "y": "gia",
+  "y_quy_tac": "chiphi",
+  "ghi": "Trả bảng Chi phí chuyến đi Huế 3 ngày 2 đêm; hỏi giá thuê thuyền rồng một giờ, không trả giá thuê thuyền.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cáp treo núi cấm an giang vé bao nhiêu",
+  "y": "gia",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ giới thiệu An Giang; hỏi vé cáp treo Núi Cấm bao nhiêu, không trả giá vé.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi phượt hà giang té xe xây xát, trạm y tế gần nhất chỗ nào",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ khu Hà Giang (danh sách địa danh); hỏi té xe xây xát, trạm y tế gần nhất không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mất hộ chiếu ở nha trang làm sao, báo ở đâu",
+  "y": "khancap",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Khánh Hòa; hỏi mất hộ chiếu báo ở đâu — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mất điện thoại trên taxi ở đà nẵng liên hệ tổng đài nào",
+  "y": "khancap",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại trong Đà Nẵng; hỏi mất điện thoại trên taxi, liên hệ tổng đài nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở huế bị tai nạn giao thông gọi 115 hay số nào nhanh hơn",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Đi đến Huế; hỏi tai nạn giao thông gọi 115 hay số nào, không trả số khẩn cấp.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi tắm biển vũng tàu bị chuột rút, đội cứu hộ ở bãi nào",
+  "y": "khancap",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ khu Vũng Tàu (danh sách địa danh); hỏi chuột rút khi tắm biển, đội cứu hộ ở bãi nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở lý sơn bị đau răng dữ, có nha khoa cấp cứu không",
+  "y": "khancap",
+  "y_quy_tac": "khancap",
+  "ghi": "Trả mục Đi đảo Lý Sơn; hỏi đau răng dữ, nha khoa cấp cứu không được trả lời (tên đảo cướp ý).",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "trẻ lạc ở chợ đêm đà lạt báo ai, loa phát thanh ở đâu",
+  "y": "khancap",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Lâm Đồng; hỏi trẻ lạc ở chợ đêm báo ai — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở măng đen bị ngộ độc thức ăn, cơ sở y tế gần nhất",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả 'chưa có món ăn, quán riêng' của khu Măng Đen; hỏi ngộ độc thức ăn, cơ sở y tế gần nhất không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mất balo trên xe khách đi đà lạt, liên hệ nhà xe sao",
+  "y": "khancap",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Lâm Đồng; hỏi mất balo trên xe khách, liên hệ nhà xe sao không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở hà tiên bị chó cắn, tiêm phòng dại ở đâu",
+  "y": "khancap",
+  "y_quy_tac": "odau",
+  "ghi": "Trả 'chưa có chỗ ở riêng' khu Hà Tiên; hỏi chó cắn tiêm phòng dại ở đâu — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đang leo núi bà đen bị ngất, đội cứu hộ liên hệ thế nào",
+  "y": "khancap",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ điểm Núi Bà Đen (giá vé cáp treo); hỏi ngất khi leo núi, đội cứu hộ liên hệ thế nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mất thẻ ngân hàng ở phú quốc khóa thẻ và báo ở đâu",
+  "y": "khancap",
+  "y_quy_tac": "odau",
+  "ghi": "Trả gợi ý hang động, chỗ mát ở Phú Quốc; hỏi mất thẻ ngân hàng khóa thẻ, báo ở đâu không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ở ninh bình bị rơi xuống nước ở tràng an, cứu hộ ở bến nào",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả danh sách Ở đâu tại Ninh Bình; hỏi rơi xuống nước ở Tràng An, cứu hộ ở bến nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "bị say nắng ở mũi né, trạm y tế phường nào gần nhất",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả danh sách Ở đâu tại Phan Thiết – Mũi Né; hỏi say nắng, trạm y tế phường nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mất máy ảnh ở bà nà, phòng thất lạc đồ ở đâu",
+  "y": "khancap",
+  "y_quy_tac": "odau",
+  "ghi": "Trả fallback gợi ý tìm chỗ ở; hỏi mất máy ảnh, phòng thất lạc đồ ở đâu — chữ 'ở đâu' kéo sang ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi thuyền chợ nổi bị lật thuyền gọi ai cứu",
+  "y": "khancap",
+  "y_quy_tac": "",
+  "ghi": "Trả fallback gợi ý tìm sân bay; hỏi lật thuyền chợ nổi gọi ai cứu, không trả số khẩn cấp.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "lý sơn 2 ngày đảo lớn đảo bé đi ngày nào trước",
+  "y": "lichtrinh",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Đi đảo Lý Sơn; hỏi lịch 2 ngày đảo lớn đảo bé đi ngày nào trước, không có lịch trình (tên đảo cướp ý).",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi đà lạt mùa mưa mang giày gì khỏi trơn trượt",
+  "y": "mang",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa (điểm trú mưa); hỏi mùa mưa mang giày gì — chữ 'mưa' kéo sang ý trú mưa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tắm biển nha trang nên mang kem chống nắng loại nào, có bị cấm gì không",
+  "y": "mang",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ giới thiệu Khánh Hòa; hỏi mang kem chống nắng loại nào không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi rừng tràm trà sư mang giày gì lội nước được",
+  "y": "mang",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Rừng tràm Trà Sư kèm Đi đến An Giang; hỏi mang giày gì lội nước không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi lý sơn có cần mang theo nước ngọt không, đảo có thiếu nước không",
+  "y": "mang",
+  "y_quy_tac": "mang",
+  "ghi": "Trả mục Đi đảo Lý Sơn; hỏi mang nước ngọt, đồ ăn lên đảo được không — tên đảo cướp ý mang đồ.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi hồ ba bể ngủ nhà sàn có cần mang chăn mỏng không",
+  "y": "mang",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Cẩn thận ở Thái Nguyên; hỏi mang chăn theo cắm trại không, không trả lời ý mang đồ.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "chụp ảnh đồi chè mộc châu mặc màu gì lên hình đẹp",
+  "y": "mang",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Sơn La; hỏi mặc màu gì chụp ảnh đồi chè đẹp không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi điện biên tháng 5 nắng nóng mang mũ với gì nữa",
+  "y": "mang",
+  "y_quy_tac": "mua",
+  "ghi": "Trả mục Mùa đẹp Điện Biên; hỏi tháng 5 nắng nóng mang mũ với gì nữa, không có mục mang đồ.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi thác bản giốc mùa mưa mang áo mưa loại nào tiện",
+  "y": "mang",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa ở Cao Bằng (điểm trú mưa); hỏi mang áo mưa loại nào — chữ 'áo mưa' kéo sang ý trú mưa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "du lịch phú quốc 4 ngày vali cỡ nào là đủ",
+  "y": "mang",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình; hỏi mang vali cỡ nào cho chuyến 3 ngày không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đi đà lạt chụp ảnh hoa dã quỳ mặc đồ màu gì hợp",
+  "y": "mang",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Lâm Đồng; hỏi mặc đồ màu gì chụp ảnh hoa không được trả lời.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ngủ homestay bản ở sa pa có cần mang túi ngủ không",
+  "y": "mang",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu; hỏi mang túi ngủ theo cắm trại không, không trả lời ý mang đồ.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "phú quốc tháng 8 mưa nhiều không, biển có động không",
+  "y": "mua",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa Phú Quốc (điểm trú mưa); hỏi tháng 8 mưa nhiều không, biển động không — chữ 'mưa' kéo sang ý trú mưa thay vì mùa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "huế mùa mưa kéo dài mấy tháng, đi tháng 11 ổn không",
+  "y": "mua",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa ở Huế (điểm trú mưa); hỏi mùa mưa kéo dài mấy tháng, đi tháng 11 ổn không — chữ 'mưa' kéo sang ý trú mưa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà nẵng tắm biển đẹp nhất từ tháng mấy tới tháng mấy",
+  "y": "mua",
+  "y_quy_tac": "mua",
+  "ghi": "Trả gợi ý điểm biển ở Đà Nẵng; hỏi tắm biển đẹp nhất từ tháng mấy tới tháng mấy — chữ 'biển' kéo sang gợi ý điểm.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "lý sơn tỏi thu hoạch mùa nào",
+  "y": "mua",
+  "y_quy_tac": "mua",
+  "ghi": "Trả mục Đi đảo Lý Sơn; hỏi tỏi thu hoạch mùa nào — tên đảo cướp ý mùa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cà mau mũi cà mau tháng mấy ít mưa nhất",
+  "y": "mua",
+  "y_quy_tac": "mua_mua",
+  "ghi": "Trả mục Trời mưa ở Cà Mau (điểm trú mưa); hỏi tháng mấy ít mưa nhất ở Mũi Cà Mau — chữ 'mưa' kéo sang ý trú mưa.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tìm việc làm ở đà nẵng lương cao",
+  "y": "ngoai",
+  "y_quy_tac": "",
+  "ghi": "Trả danh sách Ở đâu tại Đà Nẵng; câu ngoài phạm vi (tìm việc làm) không bị từ chối, trả nội dung chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "bán nhà ở nha trang giá bao nhiêu một mét",
+  "y": "ngoai",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Khánh Hòa; câu ngoài phạm vi (bán nhà, giá mét vuông) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "học lái xe ô tô ở cần thơ bao lâu có bằng",
+  "y": "ngoai",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Cần Thơ; câu ngoài phạm vi (học lái xe ô tô) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sửa điện thoại vỡ màn hình ở huế chỗ nào",
+  "y": "ngoai",
+  "y_quy_tac": "",
+  "ghi": "Trả danh sách Ở đâu tại Huế; câu ngoài phạm vi (sửa điện thoại) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "ship hàng từ sg đi hà nội mất mấy ngày",
+  "y": "ngoai",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Đi đến Hà Nội từ TP.HCM; câu ngoài phạm vi (ship hàng) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "làm hộ chiếu nhanh ở sg mất mấy ngày",
+  "y": "ngoai",
+  "y_quy_tac": "lichtrinh",
+  "ghi": "Trả mục Lịch trình TP.HCM; câu ngoài phạm vi (làm hộ chiếu) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "mua nhà ở phú quốc đầu tư có lời không",
+  "y": "ngoai",
+  "y_quy_tac": "odau",
+  "ghi": "Trả danh sách Ở đâu tại Phú Quốc; câu ngoài phạm vi (mua nhà đầu tư) không bị từ chối.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đặt bàn nhà hàng hải sản ở nha trang tối nay",
+  "y": "ngoai",
+  "y_quy_tac": "angi",
+  "ghi": "Trả mục Ăn gì ở Khánh Hòa; yêu cầu đặt bàn nhà hàng (đặt chỗ hộ) không bị từ chối như đặt phòng, đặt vé.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà lạt ở khu nào đi bộ ra chợ đêm tiện mà không ồn",
+  "y": "odau",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại trong Lâm Đồng; hỏi ở khu nào Đà Lạt đi bộ ra chợ đêm tiện — chữ 'đi bộ' kéo sang ý đi lại.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nha trang ks gần biển giá mềm cho gia đình 4 người",
+  "y": "odau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ giới thiệu Khánh Hòa; hỏi khách sạn gần biển giá mềm cho gia đình 4 người, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "hội an nên ngủ trong phố cổ hay gần biển an bàng",
+  "y": "odau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ khu Hội An (danh sách địa danh); hỏi ngủ trong phố cổ hay gần biển An Bàng, không trả lời ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "huế ở gần sông hương ks nào sạch giá vừa",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ giới thiệu Huế; hỏi khách sạn gần sông Hương sạch giá vừa, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "đà nẵng ở mỹ khê hay sơn trà tắm biển tiện hơn",
+  "y": "odau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ giới thiệu Đà Nẵng; hỏi ở Mỹ Khê hay Sơn Trà tắm biển tiện hơn, không trả lời ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cần thơ ks gần bến ninh kiều đi chợ nổi sớm tiện",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Bến Ninh Kiều kèm Đi đến; hỏi khách sạn gần bến Ninh Kiều, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "quy nhơn ở khu nào ăn uống đi lại tiện",
+  "y": "odau",
+  "y_quy_tac": "dilai",
+  "ghi": "Trả mục Đi lại ở Quy Nhơn; hỏi ở khu nào ăn uống đi lại tiện — chữ 'đi lại' kéo sang ý đi lại.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "côn đảo ks gần chợ đêm giá sao",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ điểm Côn Đảo tổng quan (giá vé); hỏi khách sạn gần chợ đêm giá sao, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "hà tiên ks gần chợ đêm hải sản",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Ăn gì khu Hà Tiên; hỏi khách sạn gần chợ đêm hải sản — chữ 'hải sản' kéo sang ý ăn uống.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tuy hòa ks gần biển giá học sinh sinh viên",
+  "y": "odau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ khu Tuy Hòa (danh sách địa danh); hỏi khách sạn gần biển giá học sinh sinh viên, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "gia nghĩa chỗ nghỉ qua đêm trên đường đi đà lạt",
+  "y": "odau",
+  "y_quy_tac": "diden",
+  "ghi": "Trả mục Đi đến Gia Nghĩa; hỏi chỗ nghỉ qua đêm trên đường đi Đà Lạt, không trả lời ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "tân an ks sạch gần quốc lộ để nghỉ chặng",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Đi đến Tân An; hỏi khách sạn sạch gần quốc lộ nghỉ chặng, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "sóc trăng ở đâu tiện đi chùa dơi sáng sớm",
+  "y": "odau",
+  "y_quy_tac": "odau",
+  "ghi": "Trả gợi ý chùa chiền ở Sóc Trăng; hỏi ở đâu tiện đi Chùa Dơi sáng sớm — chữ 'chùa' kéo sang gợi ý điểm.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "cao bằng ks gần thác bản giốc hay ngủ trong thành phố tiện hơn",
+  "y": "odau",
+  "y_quy_tac": "didau",
+  "ghi": "Trả thẻ điểm Thác Bản Giốc (giá vé); hỏi khách sạn gần thác hay ngủ thành phố tiện hơn, không trả lời ý chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "thái bình ks trung tâm giá rẻ đi công tác",
+  "y": "odau",
+  "y_quy_tac": "",
+  "ghi": "Trả thẻ khu Thái Bình (danh sách địa danh); hỏi khách sạn trung tâm giá rẻ đi công tác, không trả danh sách chỗ ở.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "nam định hà nam nhập vào ninh bình rồi à",
+  "y": "thuoc_tinh",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Đi đến Ninh Bình; hỏi Nam Định, Hà Nam nhập vào Ninh Bình rồi à, không xác nhận sáp nhập.",
+  "noi_dung": "",
+  "duyet": false
+ },
+ {
+  "q": "thái bình nhập vào hưng yên đúng không",
+  "y": "thuoc_tinh",
+  "y_quy_tac": "",
+  "ghi": "Trả mục Đi đến Hưng Yên; hỏi Thái Bình nhập vào Hưng Yên đúng không, không xác nhận sáp nhập.",
+  "noi_dung": "",
+  "duyet": false
+ }
+]

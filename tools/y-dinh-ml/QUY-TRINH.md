@@ -66,6 +66,15 @@ Cài một lần: `cd tools/y-dinh-ml && npm install`.
 5. **Kiểm toàn bộ.** `cd tests && npm test` (có `y-dinh-ml.mjs`: trượt nếu quên bước 4 sau khi dạy).
 6. **Phát hành.** Tăng `VER` trong `app/sw.js`, mở PR, chỉ gộp khi được duyệt. Người dùng nhận `dau.json` mới ở lần mở app sau (tệp này luôn hỏi lại máy chủ; mô hình 30 MB không tải lại).
 
+## Đợt hỏi thử bằng AI khác
+
+Giao `nhiem-vu` hỏi thử (390 câu mới, AI tự chấm theo câu trả lời thật), nhận 3 tệp, lưu vào `dot/<ngày>-*`. Sau đó:
+1. `node cham-dot.mjs dot/<ngày>-cho-duyet-ai.json --sai`: chấm lại các câu sai trên bản hiện tại (đúng khi ý trợ lý dùng bằng nhãn).
+2. Từ khóa quy tắc bị hiểu nhầm: sửa `app/ai/y-dinh.js`, chạy `cham-dot.mjs` và `npm test` đến khi đúng nhiều hơn mà bộ thử không tụt.
+3. Câu duyệt được: `them-cau.mjs --tu`; mẫu câu duyệt được: chép vào `mau-cau.json` (`{n}` là số ngày). Rồi `day.mjs`, `dua-len.mjs`.
+
+Đợt 23/12/2026: 124 câu sai ý trên 390 câu. Sau khi sửa quy tắc: 116/124 đúng ý (trước: 5/124). Còn sai: 4 câu hỏi giá 1 thứ (vé thuyền, cáp treo), 2 câu chỗ đứng xem/ngắm, 1 câu so sánh 2 khu ở, 1 câu mùa thu hoạch tỏi Lý Sơn. Đúng ý chưa chắc đủ ý: hỏi chặt chém ở hầu hết khu vẫn trả "app chưa có cảnh báo riêng", hỏi chi phí chỉ có bảng ở một số tỉnh; đó là việc thêm dữ liệu.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
@@ -84,6 +93,8 @@ Câu thử: 5.476 câu sinh từ 30% mẫu câu không dùng để dạy. Cách 
 | Chỉ quy tắc | 66,6% | 77,6% |
 | Chỉ mô hình | 71,6% | 71,7% |
 | Kết hợp | 73,0% | 91,6% |
+
+Sau đợt hỏi thử 23/12 (câu thử tăng lên 6.445 câu vì thêm mẫu câu): quy tắc 84,9%, mô hình 77,9%, kết hợp 94,0%.
 
 Cả 2 cột đã dạy thêm 1.346 câu từ từ khóa quy tắc và câu hỏi thật trong bộ thử, cùng 26 mẫu câu tuyến đường/lộ trình. "Trước" gộp kiểu cũ: mô hình tin ≥ 0,5 mới lấp chỗ trống, tin ≥ 0,9 mới đè quy tắc. Bản đang dùng: mô hình lấp mọi chỗ quy tắc bỏ trống, không đè; sửa các lỗi quy tắc ("về", "tiện", "già" bị hiểu là hỏi giá; "chụp ảnh ở đâu" thành hỏi chỗ ngủ; đi bộ, xe ôm, mất đồ, an toàn, tỉnh mới); dạy câu người dùng báo sai ("đà lạt đi hướng nào nhanh"). Các lỗi quy tắc này lộ ra từ chính câu thử, nên phần tăng của "chỉ quy tắc" (66,6% lên 77,6%) đo trên câu đã nhìn thấy, không phải câu mới hoàn toàn. Đã thử và bỏ: SetFit dạy lại cả mô hình, 65,9%.
 
