@@ -10,7 +10,18 @@ import { napAI, napTimKiem, chu } from "../nap-ai.mjs";
 import { APP } from "../nap-du-lieu.mjs";
 
 export function moi() {
-  return dung(napTimKiem(napAI()));
+  const W = napTimKiem(napAI());
+  /* Thử lớp ý định học máy: BT_GHI_CAU=tệp ghi mọi câu được hỏi; BT_YDINH=tệp {câu: {y, p}} (tools/y-dinh-ml/doan-truoc.mjs) gắn gợi ý ý định trước mỗi câu */
+  if (process.env.BT_GHI_CAU || process.env.BT_YDINH) {
+    const goc = W.askBuiTrip, H = process.env.BT_YDINH ? JSON.parse(fs.readFileSync(process.env.BT_YDINH, "utf8")).cau : null;
+    const nguong = +(process.env.BT_YDINH_NGUONG || 0.5), de = +(process.env.BT_YDINH_DE || 0.9);
+    W.askBuiTrip = function (q, o) {
+      if (process.env.BT_GHI_CAU) fs.appendFileSync(process.env.BT_GHI_CAU, JSON.stringify(String(q)) + "\n");
+      W.BTAI.yDinhGoiY = H && H[q] ? Object.assign({ q, nguong, nguong_de: de }, H[q]) : null;
+      return goc.call(this, q, o);
+    };
+  }
+  return dung(W);
 }
 
 function dung(W) {

@@ -1,2 +1,7 @@
 tests/hypotheses/sinh-them.json
 tools/hoi-gemini/ra/
+tools/y-dinh-ml/node_modules/
+tools/y-dinh-ml/mo-hinh-gon/
+tools/y-dinh-ml/.cache/
+tools/y-dinh-ml/.tmp_tok/
+tools/y-dinh-ml/ra/

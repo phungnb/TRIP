@@ -1,0 +1,49 @@
+{
+ "ngay": "2026-12-23",
+ "mo_hinh": "../../app/ai/ml/v1/y-dinh",
+ "nguong": 0.5,
+ "so_mau": 250,
+ "thu": {
+  "n": 4881,
+  "quy_tac": 67.8,
+  "mo_hinh": 68.5,
+  "ket_hop": 80.6,
+  "sai_nhieu_nhat": [
+   [
+    "didau→odau",
+    166
+   ],
+   [
+    "dilai→diden",
+    154
+   ],
+   [
+    "dilai→didau",
+    88
+   ],
+   [
+    "khancap→odau",
+    88
+   ],
+   [
+    "diden→dilai",
+    87
+   ],
+   [
+    "mua→ngoai_mien",
+    67
+   ],
+   [
+    "gia→odau",
+    67
+   ],
+   [
+    "mang→dilai",
+    67
+   ]
+  ]
+ },
+ "cau_that": null,
+ "dat": true,
+ "ly_do": []
+}
