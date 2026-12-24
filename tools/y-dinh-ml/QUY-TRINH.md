@@ -176,6 +176,31 @@ Quy tắc:
 
 Biết mà không sửa: hỏi giá thuê xe máy, giá vé máy bay/tàu bị chấm sai nhãn (`dilai`, `diden` thay vì `gia`), nhưng câu trả lời hiện tại có đúng bảng giá; ép về nhãn `gia` thì mất bảng giá đó. Nên sửa cách chấm trong `cham-dot.mjs`, không sửa app.
 
+### Vòng tự học 2026-12-24 (19h UTC)
+
+350 câu mới do Gemini đặt: K1, K3 (70 câu) bằng gemini-4-hydrogen, 8 kiểu còn lại bằng gemini-3.5-flash-lite; gemini-pro-latest và gemini-4-hydrogen hết hạn mức ngày. `dat-cau.sh` treo lâu khi hết hạn mức nên 9 kiểu sau K1 gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 9, bỏ cờ nhập nhằng 51, thêm cờ 22. Còn 303 câu: `dot/2026-12-24-19-tu-hoc-hoc.json` 154, `-kiem.json` 149.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (149) | 77,9% | 81,2% |
+| Nửa học mới (154) | 76,0% | 93,5% |
+| Bộ Gemini (350) | 74,3% | 75,7% |
+| kho-kiem (152) | 56,6% | 57,9% |
+| tu-hoc-07-kiem (154) | 78,6% | 79,9% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 93,8 / 87,7 / 88,5% | 94,6 / 90,0 / 90,0% |
+
+Nửa kiểm tăng 5 câu, không câu nào từ đúng thành sai. Mẫu nhỏ: 5/149 câu, đừng coi là mức tăng chắc chắn.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng**: câu thử mẫu tụt 96,2% xuống 95,7%, nửa kiểm 81,2% xuống 80,5%, và mất một câu trẻ sốt cao (khẩn cấp). `dau.json` giữ bản cũ. 124 câu nửa học vẫn vào `cau-that.json` cho lần dạy sau.
+
+Quy tắc:
+- `A.trongTam(q)`: phần đáng hỏi của câu. Câu từ 25 chữ có vế cuối mở đầu bằng "rồi", "xong rồi", "sẵn tiện hỏi", "rốt cuộc", "mà" thì lấy vế cuối; có vế "không hỏi", "không lo" thì bỏ vế đó. Cả ý định và trường cần hỏi (giá, giờ, mùa) đều đọc trên phần này; mô hình không đè khi đã tách được.
+- "quán ... nào không bị chặt chém" là hỏi quán; "gặp bão" khác "gấp báo" (khẩn cấp); "tháng 7 có mưa không" là hỏi mùa; "bao nhiêu km/phút/tiếng" không phải hỏi giá.
+- Thêm từ: tỉnh mới (giờ ai quản lý, giờ gộp với, là của tỉnh), y tế (thuốc nào trị), cứu hộ (thủng lốp, hỏng dọc đường), chặt chém (giữ cọc, bị đi vòng), ngoài phạm vi (du học, học bổng), chỗ ngủ ("ở khu A hay gần B").
+- Câu trả lời: vế cần hỏi có tên một địa danh hoặc hỏi giá thì không rơi vào nhánh gợi ý nơi đi vì tháng, hoa, tuyết ở phần kể.
+
+Biết mà chưa sửa (sai nơi, không phải sai ý): "vé cáp treo Fansipan bao nhiêu" trả giá Cáp treo Hòn Thơm, có từ trước vòng này. "Fansipan giá vé" thì đúng. Cần sửa cách tìm địa danh ở `thuc-the.js`.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
