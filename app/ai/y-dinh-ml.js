@@ -81,7 +81,7 @@
         var T = x[0], env = T.env; st.dau = x[1];
         env.allowRemoteModels = false; env.allowLocalModels = true; env.localModelPath = DIR + MH; env.useBrowserCache = true;
         env.backends.onnx.wasm.wasmPaths = DIR + MH; env.backends.onnx.wasm.numThreads = 1; env.backends.onnx.wasm.proxy = false;
-        return T.pipeline("feature-extraction", "y-dinh", { dtype: "q8", device: "wasm" });
+        return T.pipeline("feature-extraction", "y-dinh-2", { dtype: "q8", device: "wasm" });
       }).then(function (f) { st.f = f; st.trang = "san"; }).catch(function (e) { st.trang = "loi"; if (typeof console !== "undefined") console.warn("y-dinh-ml", e); });
     },
     /* Promise<{q, y, p, nguong, nguong_de}> hoặc null; tự đặt A.yDinhGoiY cho câu q */

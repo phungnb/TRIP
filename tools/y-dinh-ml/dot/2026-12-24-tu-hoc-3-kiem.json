@@ -1,0 +1,522 @@
+[
+ {
+  "q": "cho mình hỏi từ hà nội về ninh bình có xe limousine không",
+  "y": "diden"
+ },
+ {
+  "q": "bay từ hải phòng vào phú quốc có chuyến thẳng không",
+  "y": "diden"
+ },
+ {
+  "q": "từ lạng sơn về hà nội bắt xe ở đâu",
+  "y": "diden"
+ },
+ {
+  "q": "đi đà lạt từ cần thơ nên bay hay đi xe",
+  "y": "diden"
+ },
+ {
+  "q": "xe khách từ sài gòn lên buôn ma thuột chạy mấy tiếng",
+  "y": "diden"
+ },
+ {
+  "q": "ra cát bà từ hà nội cách nào tiện nhất",
+  "y": "diden"
+ },
+ {
+  "q": "từ vinh vào đồng hới đi tàu được không",
+  "y": "diden"
+ },
+ {
+  "q": "có xe đêm hà nội đi hà giang không",
+  "y": "diden"
+ },
+ {
+  "q": "bay ra côn đảo từ cần thơ được không",
+  "y": "diden"
+ },
+ {
+  "q": "từ pleiku xuống quy nhơn đường nào đẹp",
+  "y": "diden"
+ },
+ {
+  "q": "ở huế đi chợ đông ba bằng xích lô bao lâu",
+  "y": "dilai"
+ },
+ {
+  "q": "ở sa pa đi thung lũng mường hoa bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở phú quốc thuê ô tô tự lái có dễ không",
+  "y": "dilai"
+ },
+ {
+  "q": "ở hà giang đi cột cờ lũng cú bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở vũng tàu đi tượng chúa bằng xe gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở ninh bình đi bái đính bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở hạ long đi đảo ti tốp bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở côn đảo đi bãi đầm trầu bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "ở sài gòn đi chợ lớn bằng xe buýt số mấy",
+  "y": "dilai"
+ },
+ {
+  "q": "ở mộc châu đi rừng thông bản áng bằng gì",
+  "y": "dilai"
+ },
+ {
+  "q": "cao lầu hội an ăn ở đâu",
+  "y": "angi"
+ },
+ {
+  "q": "đặc sản hà giang mua về làm quà",
+  "y": "angi"
+ },
+ {
+  "q": "đi sa pa ăn thắng cố được không",
+  "y": "angi"
+ },
+ {
+  "q": "phú quốc ăn bún quậy ở đâu",
+  "y": "angi"
+ },
+ {
+  "q": "ở quy nhơn có bún chả cá ngon không",
+  "y": "angi"
+ },
+ {
+  "q": "ăn lẩu mắm ở cần thơ chỗ nào",
+  "y": "angi"
+ },
+ {
+  "q": "lên mộc châu ăn gì ngon",
+  "y": "angi"
+ },
+ {
+  "q": "cao bằng sáng ăn gì",
+  "y": "angi"
+ },
+ {
+  "q": "đặc sản phan thiết mua gì về",
+  "y": "angi"
+ },
+ {
+  "q": "côn đảo ăn hải sản ở đâu rẻ",
+  "y": "angi"
+ },
+ {
+  "q": "tìm chỗ ngủ ở sa pa view ruộng bậc thang",
+  "y": "odau"
+ },
+ {
+  "q": "ở phú quốc khu dương đông có tiện không",
+  "y": "odau"
+ },
+ {
+  "q": "ninh bình có homestay nào giữa đồng lúa",
+  "y": "odau"
+ },
+ {
+  "q": "đi hà giang nên ngủ ở đồng văn hay mèo vạc",
+  "y": "odau"
+ },
+ {
+  "q": "ở đà nẵng nên ở gần biển mỹ khê không",
+  "y": "odau"
+ },
+ {
+  "q": "nhà nghỉ gần bến xe mỹ đình",
+  "y": "odau"
+ },
+ {
+  "q": "mũi né có resort nào sát biển",
+  "y": "odau"
+ },
+ {
+  "q": "ở vũng tàu có khách sạn cho thú cưng không",
+  "y": "odau"
+ },
+ {
+  "q": "ở mộc châu chỗ ngủ nào có lò sưởi",
+  "y": "odau"
+ },
+ {
+  "q": "ở cao bằng nên nghỉ ở trung tâm hay gần thác",
+  "y": "odau"
+ },
+ {
+  "q": "tháng 9 đi sa pa có đẹp không",
+  "y": "mua"
+ },
+ {
+  "q": "đà lạt mùa mai anh đào nở khi nào",
+  "y": "mua"
+ },
+ {
+  "q": "hội an mùa lũ vào tháng nào",
+  "y": "mua"
+ },
+ {
+  "q": "ninh bình mùa sen là khi nào",
+  "y": "mua"
+ },
+ {
+  "q": "cao bằng mùa nào thác bản giốc nhiều nước",
+  "y": "mua"
+ },
+ {
+  "q": "đi quy nhơn mùa nào biển đẹp",
+  "y": "mua"
+ },
+ {
+  "q": "đà nẵng tháng 9 có bão không",
+  "y": "mua"
+ },
+ {
+  "q": "tháng 1 đi mù cang chải có gì đẹp",
+  "y": "mua"
+ },
+ {
+  "q": "mùa thu hà nội bắt đầu từ tháng nào",
+  "y": "mua"
+ },
+ {
+  "q": "tháng 12 đi phú quốc có đông không",
+  "y": "mua"
+ },
+ {
+  "q": "giá vé cáp treo bà nà",
+  "y": "gia"
+ },
+ {
+  "q": "giá vé bảo tàng chứng tích chiến tranh",
+  "y": "gia"
+ },
+ {
+  "q": "vé thuyền đi tam cốc bao nhiêu",
+  "y": "gia"
+ },
+ {
+  "q": "giá vé tàu hỏa hà nội huế",
+  "y": "gia"
+ },
+ {
+  "q": "vé vào cổng trời bali đồng nai",
+  "y": "gia"
+ },
+ {
+  "q": "giá vé ra hòn mun nha trang",
+  "y": "gia"
+ },
+ {
+  "q": "giá vé máy bay sài gòn côn đảo khoảng bao nhiêu",
+  "y": "gia"
+ },
+ {
+  "q": "vé tham quan vườn quốc gia cúc phương",
+  "y": "gia"
+ },
+ {
+  "q": "giá vé vào phố cổ hội an năm nay",
+  "y": "gia"
+ },
+ {
+  "q": "vé vào chợ nổi cái răng có mất tiền không",
+  "y": "gia"
+ },
+ {
+  "q": "2 người đi đà nẵng 4 ngày tốn bao nhiêu",
+  "y": "chiphi"
+ },
+ {
+  "q": "đi hà giang bằng xe máy chi phí bao nhiêu",
+  "y": "chiphi"
+ },
+ {
+  "q": "tính giúp chi phí đi huế 3 ngày",
+  "y": "chiphi"
+ },
+ {
+  "q": "du lịch hạ long 2 ngày hết bao nhiêu tiền",
+  "y": "chiphi"
+ },
+ {
+  "q": "đi miền tây 2 ngày cho sinh viên hết bao nhiêu",
+  "y": "chiphi"
+ },
+ {
+  "q": "đi ninh bình 2 ngày 1 đêm tốn bao nhiêu",
+  "y": "chiphi"
+ },
+ {
+  "q": "chi phí ăn ở 1 ngày ở hội an",
+  "y": "chiphi"
+ },
+ {
+  "q": "đi cao bằng xe máy 3 ngày tốn bao nhiêu",
+  "y": "chiphi"
+ },
+ {
+  "q": "4 triệu đi phú quốc 3 ngày được không",
+  "y": "chiphi"
+ },
+ {
+  "q": "đi cát bà 3 ngày chi phí thế nào",
+  "y": "chiphi"
+ },
+ {
+  "q": "gợi ý lịch trình đà nẵng 4 ngày 3 đêm",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "1 ngày ở huế nên đi những đâu",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "lịch trình hội an 2 ngày",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "sắp xếp lịch trình miền tây 2 ngày",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "gợi ý đi đà lạt 2 ngày cho cặp đôi",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "đi quy nhơn 4 ngày nên đi những đâu theo ngày",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "lịch trình mộc châu 3 ngày",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "lịch trình sài gòn 3 ngày cho người nước ngoài",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "đi phong nha 3 ngày lịch trình",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "ngày thứ hai ở sa pa nên đi đâu",
+  "y": "lichtrinh"
+ },
+ {
+  "q": "ở phú quốc mua hải sản ở chợ có bị cân điêu không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở hà nội xích lô phố cổ có bị chém không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở hạ long mua ngọc trai có bị lừa không",
+  "y": "chatchem"
+ },
+ {
+  "q": "quán ăn ở vũng tàu có bị tính tiền khăn lạnh không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở huế có bị lừa vé thuyền không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở nha trang bị chèo kéo vào quán massage",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở ninh bình người chèo đò có xin tiền thêm không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở sài gòn có bị giật điện thoại không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở mũi né thuê xe jeep có bị đòi thêm tiền không",
+  "y": "chatchem"
+ },
+ {
+  "q": "ở cần thơ đi chợ nổi có bị ép mua trái cây không",
+  "y": "chatchem"
+ },
+ {
+  "q": "đi biển nha trang mang theo gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi côn đảo cần chuẩn bị đồ gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi phú quốc với trẻ nhỏ mang gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi trekking tà xùa chuẩn bị gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi hạ long mùa đông cần mang gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi cát bà có cần mang đồ bơi không",
+  "y": "mang"
+ },
+ {
+  "q": "đi miền tây mang theo thuốc gì",
+  "y": "mang"
+ },
+ {
+  "q": "đi cao bằng mùa đông có cần găng tay không",
+  "y": "mang"
+ },
+ {
+  "q": "đi lặn ngắm san hô có cần mang kính riêng không",
+  "y": "mang"
+ },
+ {
+  "q": "đi phong nha vào động tối cần đèn pin không",
+  "y": "mang"
+ },
+ {
+  "q": "ở hà giang nên ghé những điểm nào",
+  "y": "didau"
+ },
+ {
+  "q": "huế có lăng nào đẹp nhất",
+  "y": "didau"
+ },
+ {
+  "q": "đi sa pa nên tham quan bản nào",
+  "y": "didau"
+ },
+ {
+  "q": "đà lạt có quán cà phê view đồi",
+  "y": "didau"
+ },
+ {
+  "q": "vũng tàu có điểm nào cho trẻ em",
+  "y": "didau"
+ },
+ {
+  "q": "mộc châu có đồi chè nào đẹp",
+  "y": "didau"
+ },
+ {
+  "q": "hạ long có bãi tắm nào đẹp",
+  "y": "didau"
+ },
+ {
+  "q": "sài gòn buổi tối đi đâu chơi",
+  "y": "didau"
+ },
+ {
+  "q": "cao bằng có hồ nào đẹp",
+  "y": "didau"
+ },
+ {
+  "q": "phong nha có hang nào cho người mới",
+  "y": "didau"
+ },
+ {
+  "q": "bị lạc trong động phong nha thì sao",
+  "y": "khancap"
+ },
+ {
+  "q": "bị ong đốt ở ninh bình xử lý thế nào",
+  "y": "khancap"
+ },
+ {
+  "q": "mất điện thoại ở nha trang trình báo ở đâu",
+  "y": "khancap"
+ },
+ {
+  "q": "bị say sóng khi đi tàu ra côn đảo",
+  "y": "khancap"
+ },
+ {
+  "q": "bị thương khi leo núi gọi cứu hộ",
+  "y": "khancap"
+ },
+ {
+  "q": "bị cuốn trôi khi tắm suối phải làm gì",
+  "y": "khancap"
+ },
+ {
+  "q": "bị cướp giật ở sài gòn báo công an ở đâu",
+  "y": "khancap"
+ },
+ {
+  "q": "bị sốc nhiệt khi đi biển",
+  "y": "khancap"
+ },
+ {
+  "q": "ở cát bà bị đau răng tìm nha sĩ",
+  "y": "khancap"
+ },
+ {
+  "q": "ở quy nhơn có phòng khám quốc tế không",
+  "y": "khancap"
+ },
+ {
+  "q": "hội an sau sáp nhập là của đâu",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "bình thuận giờ nhập vào tỉnh nào",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "vũng tàu giờ thuộc thành phố hồ chí minh hả",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "huế bây giờ là thành phố trực thuộc trung ương à",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "quảng bình giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "đà lạt giờ có còn là lâm đồng không",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "hà giang bây giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "kiên giang giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "tây ninh giờ gộp với long an phải không",
+  "y": "thuoc_tinh"
+ },
+ {
+  "q": "cao bằng có bị sáp nhập không",
+  "y": "thuoc_tinh"
+ }
+]
