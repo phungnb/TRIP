@@ -1,6 +1,6 @@
-# Vòng tự học (chạy theo lịch, 2 lần/ngày)
+# Vòng tự học (chạy theo lịch, 2 lần/ngày, tự gộp)
 
-Mỗi lần một phiên Claude Code chạy theo lịch làm đúng các bước dưới đây, rồi **cập nhật PR cuộn và dừng**. Phiên này không bao giờ tự gộp PR: chủ dự án duyệt rồi nhắn "gộp".
+Mỗi lần một phiên Claude Code chạy theo lịch làm đúng các bước dưới đây, rồi **mở PR, đợi CI xanh và tự gộp** (chủ dự án cho phép ngày 24/12/2026: "em canh tự duyệt pr và gộp luôn giúp anh"). Chỉ gộp khi đủ cổng ở bước 10 và CI `kiem-tra`, `sinh-gon` đều success.
 
 ## Luật
 
@@ -13,11 +13,7 @@ Mỗi lần một phiên Claude Code chạy theo lịch làm đúng các bước
 
 ## Các bước
 
-Từ gốc repo. **PR cuộn:** mọi vòng dồn vào một PR duy nhất, để chủ dự án gộp khi nào tiện mà không phải duyệt từng vòng.
-
-- Tìm PR đang mở có nhánh bắt đầu bằng `tro-ly-tu-hoc-cuon`. Có thì checkout nhánh đó và `git merge origin/main`. Nếu xung đột, ưu tiên bản của `main` cho `app/ai/ml/` và chạy lại từ bước 7.
-- Không có thì tạo nhánh mới `tro-ly-tu-hoc-cuon-<yyyy-mm-dd>` từ `main`.
-- Mỗi vòng là một commit mới (không amend, không force-push). Thêm một dòng vào bảng trong mô tả PR.
+Từ gốc repo, nhánh mới `tro-ly-tu-hoc-<yyyy-mm-dd>-<hh>` tạo từ `main` mới nhất. Nếu còn PR tự học cũ đang mở (vòng trước hỏng giữa chừng), đóng nó lại bằng một bình luận ghi lý do rồi làm từ `main`; không chồng lên.
 
 1. **Cài.** `cd tools/y-dinh-ml && npm install`, `cd tests && npm install` nếu cần.
 2. **Câu người dùng thật (nếu có).** Nếu biến `BT_DB_URL` có sẵn: `node tools/hoc/lay-gop-y.mjs`, rồi `node tools/y-dinh-ml/cho-duyet.mjs`. Câu "Chưa đúng" vì hiểu sai Ý: soát, gán nhãn, đưa vào nửa học (`node them-cau.mjs`). Không có biến thì bỏ qua.
@@ -46,7 +42,12 @@ Từ gốc repo. **PR cuộn:** mọi vòng dồn vào một PR duy nhất, đ�
 11. **Phát hành.**
     - Thêm 1 mục "Vòng tự học <ngày>" vào `QUY-TRINH.md`, gồm bảng số trước/sau và các thay đổi quy tắc.
     - Trước khi commit: `git checkout tests/hypotheses/ket-qua-bank.csv`; xoá `tools/buitrip-ai/__pycache__`, `tools/hoi-gemini/ra` và `tools/y-dinh-ml/checkpoints`.
-    - Tăng `VER` tối đa 1 lần cho cả PR cuộn (nếu nhánh đã tăng so với `main` thì thôi).
-    - Push lên nhánh PR cuộn (hoặc mở PR mới). Mô tả PR giữ bảng mỗi vòng một dòng: ngày, số câu mới, nửa kiểm trước→sau, bộ Gemini, bộ kiểm cũ, npm test.
+    - Nếu sửa `app/` thì tăng `VER` trong `app/sw.js`.
+    - Mở PR vào `main`. Đầu PR là bảng trước/sau: nửa kiểm mới, bộ Gemini, các bộ kiểm cũ, npm test; rồi các câu đã sửa nhãn; rồi rủi ro lớn nhất.
+12. **Tự gộp.** Đợi check-runs của commit đầu PR (`gh api repos/phungnb/TRIP/commits/<sha>/check-runs`, hỏi lại mỗi 60 giây, tối đa 30 phút).
+    - `kiem-tra` và `sinh-gon` đều success: `gh api -X PUT repos/phungnb/TRIP/pulls/<n>/merge -f sha=<sha> -f merge_method=squash`.
+    - Một check failure: đọc log, sửa nếu là lỗi của vòng này rồi push (tối đa 2 lần). Không sửa được thì để PR mở, ghi lý do, không gộp.
+    - Không bao giờ tắt, bỏ qua test để cho xanh; không force-push.
+13. **Sau khi gộp.** Đợi 3 phút, `curl -s https://buitrip.com/sw.js | head -3` phải thấy `VER` mới (nếu vòng này sửa app). Không thấy thì ghi vào PR đã gộp; không tự hoàn tác.
 
 Ghi chú: mục bank 2 trong bộ thử phụ thuộc tốc độ máy (>100 ms là SAI), thỉnh thoảng 955/956 dao động; đó không phải tụt.

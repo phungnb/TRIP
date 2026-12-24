@@ -6,7 +6,7 @@
 # Mỗi kiểu lấy ngẫu nhiên 14 tên nơi để các lần chạy không lặp nhau. Chạy lại thì bỏ qua kiểu đã có tệp.
 set -u
 D=$(cd "$(dirname "$0")" && pwd); RA=${1:?thu muc ra}; SO=${2:-35}; mkdir -p "$RA"
-MODELS=${BT_GEMINI_MODELS:-"gemini-4-hydrogen gemini-3.5-flash-lite"}
+MODELS=${BT_GEMINI_MODELS:-"gemini-pro-latest gemini-4-hydrogen gemini-3.5-flash-lite"}
 while IFS='|' read -r MA KIEU; do
   [ -s "$RA/$MA.json" ] && continue
   NOI=$(tr ',' '\n' < "$D/noi.txt" | sed 's/^ *//' | grep . | shuf -n 14 | paste -sd, | sed 's/,/, /g')

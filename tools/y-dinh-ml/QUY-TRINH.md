@@ -152,7 +152,7 @@ Lỗi còn nhiều nhất ở nửa kiểm: câu ngoài phạm vi (app chưa nh�
 
 ## Vòng tự học theo lịch
 
-Chạy theo lịch 2 lần/ngày, dồn vào một PR cuộn; các bước và cổng ở `VONG-TU-DONG.md`. Phiên theo lịch không tự gộp.
+Chạy theo lịch 2 lần/ngày; mỗi lần mở PR, đủ cổng và CI xanh thì tự gộp. Các bước và cổng ở `VONG-TU-DONG.md`.
 
 ## Theo dõi sau khi đưa lên
 
