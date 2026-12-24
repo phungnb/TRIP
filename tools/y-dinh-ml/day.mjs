@@ -8,11 +8,11 @@ import path from "node:path";
 import { pipeline, env } from "@huggingface/transformers";
 import { boCau, DIR } from "./du-lieu.mjs";
 import { quyTac } from "./quy-tac.mjs";
-/* mặc định: đúng mô hình app đang dùng (app/ai/ml/v1/y-dinh). Thử mô hình khác: node day.mjs <thư mục chứa mô hình> (vd ./mo-hinh-gon) */
+/* mặc định: đúng mô hình app đang dùng (app/ai/ml/v1/y-dinh-2). Thử mô hình khác: node day.mjs <thư mục chứa mô hình> (vd ./mo-hinh-gon) */
 /* Cách gộp, đúng như app/ai/index.js: mô hình dùng khi quy tắc không ra ý định và mô hình tin ≥ NGUONG, hoặc khi tin ≥ NGUONG_DE (đè quy tắc).
    Đo 23/12: NGUONG 0 + không đè (NGUONG_DE > 1) cho câu thử 84,3% mà bộ thử trợ lý không tụt; cho đè ở 0,7 được 85,5% nhưng tụt 4 câu ngân hàng + 1 câu ngoài dữ liệu. */
-const PRE = "query: ", NGUONG = 0, NGUONG_DE = 1.01;
-const MH = process.argv[2] ? path.resolve(process.argv[2]) : path.join(DIR, "../../app/ai/ml/v1/y-dinh");
+const PRE = "query: ", NGUONG = 0, NGUONG_DE = 0.9; /* 24/12: thân SetFit, đè quy tắc khi tin ≥ 0,9 và quy tắc ra 1 trong 13 ý (xem QUY-TRINH.md, vòng 3) */
+const MH = process.argv[2] ? path.resolve(process.argv[2]) : path.join(DIR, "../../app/ai/ml/v1/y-dinh-2");
 env.localModelPath = path.dirname(MH) + "/"; env.allowRemoteModels = false;
 const f = await pipeline("feature-extraction", path.basename(MH), { dtype: "q8" });
 /* nhúng từng câu một như lúc chạy trên trình duyệt (gộp lô có đệm làm lệch kết quả của mô hình lượng tử) */

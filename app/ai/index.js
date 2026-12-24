@@ -194,8 +194,10 @@
        ý định, hoặc khi mô hình rất chắc (≥ nguong_de); không bao giờ đổi tên nơi, số liệu: phần trả lời vẫn lấy từ dữ liệu. */
     /* khẩn cấp do mô hình đoán phải tin ≥ 0,4: đoán sai ra thẻ số khẩn cấp cho câu "Hoi An floating lanterns" (p 0,17) là sai nặng */
     /* người dùng đã sửa ý định của cách hỏi này trên máy này (nút "Chưa đúng") thì theo người dùng, đè cả quy tắc */
+    /* mô hình chỉ được đè khi quy tắc ra 1 trong 13 ý nó biết; câu ngoài miền, so sánh, trú mưa... giữ nguyên quy tắc */
+    var Y_ML = ["diden", "dilai", "angi", "odau", "mua", "gia", "chiphi", "lichtrinh", "chatchem", "mang", "didau", "khancap", "thuoc_tinh"];
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
-    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de) && G.y !== I.intent) {
+    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && Y_ML.indexOf(I.intent) >= 0) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;

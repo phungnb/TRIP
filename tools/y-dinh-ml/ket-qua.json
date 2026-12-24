@@ -1,19 +1,15 @@
 {
  "ngay": "2026-12-24",
- "mo_hinh": "../../app/ai/ml/v1/y-dinh",
+ "mo_hinh": "../../app/ai/ml/v1/y-dinh-2",
  "nguong": 0,
  "nguong_de": 1.01,
- "so_mau": 1669,
+ "so_mau": 1787,
  "thu": {
   "n": 6445,
   "quy_tac": 87.4,
-  "mo_hinh": 79.2,
-  "ket_hop": 94.4,
+  "mo_hinh": 81.4,
+  "ket_hop": 95.4,
   "sai_nhieu_nhat": [
-   [
-    "diden→dilai",
-    87
-   ],
    [
     "lichtrinh→diden",
     82
@@ -27,11 +23,15 @@
     67
    ],
    [
-    "didau→diden",
+    "diden→dilai",
+    21
+   ],
+   [
+    "didau→angi",
     17
    ],
    [
-    "mua→chatchem",
+    "mua→diden",
     15
    ],
    [
@@ -42,10 +42,6 @@
   "cau_sai_nhieu": [
    [
     "đi X nên đi xe hay bay  [diden→so_sanh]",
-    67
-   ],
-   [
-    "X đi limousine được không  [diden→dilai]",
     67
    ],
    [
@@ -61,11 +57,11 @@
     20
    ],
    [
-    "X co cho nao cho tre con choi  [didau→diden]",
+    "X co cho nao cho tre con choi  [didau→angi]",
     17
    ],
    [
-    "X di dip tet co on khong  [mua→chatchem]",
+    "X di dip tet co on khong  [mua→diden]",
     15
    ],
    [
@@ -79,14 +75,18 @@
    [
     "di X nen di xe hay bay  [diden→so_sanh]",
     11
+   ],
+   [
+    "X di ninh X nao nhanh nhat  [diden→dilai]",
+    1
    ]
   ]
  },
  "cau_that": {
-  "n": 377,
-  "quy_tac": 88.3,
-  "mo_hinh": 90.5,
-  "ket_hop": 96.3,
+  "n": 507,
+  "quy_tac": 83.6,
+  "mo_hinh": 96.1,
+  "ket_hop": 94.7,
   "sai_nhieu_nhat": [
    [
     "odau→gia",
@@ -94,6 +94,18 @@
    ],
    [
     "gia→diden",
+    3
+   ],
+   [
+    "diden→dilai",
+    2
+   ],
+   [
+    "odau→so_sanh",
+    2
+   ],
+   [
+    "chatchem→dilai",
     2
    ],
    [
@@ -105,19 +117,7 @@
     1
    ],
    [
-    "diden→dilai",
-    1
-   ],
-   [
     "odau→dilai",
-    1
-   ],
-   [
-    "odau→so_sanh",
-    1
-   ],
-   [
-    "odau→diden",
     1
    ]
   ],
@@ -167,15 +167,59 @@
     1
    ],
    [
-    "đi X ở gần X có tiện không  [odau→diden]",
-    1
-   ],
-   [
     "giá vé tàu cao tốc sài gòn X  [gia→diden]",
     1
    ],
    [
     "X có chỗ nào chơi miễn phí  [didau→gia]",
+    1
+   ],
+   [
+    "X cách X bao nhiêu km  [diden→gia]",
+    1
+   ],
+   [
+    "đi xe máy từ X ra X theo đường nào  [diden→dilai]",
+    1
+   ],
+   [
+    "ở X nên chọn homestay hay khách sạn  [odau→so_sanh]",
+    1
+   ],
+   [
+    "giá vé xe buýt 109 ra sân bay nội bài  [gia→dilai]",
+    1
+   ],
+   [
+    "đi cáp treo yên tử mất bao nhiêu tiền vé  [gia→chiphi]",
+    1
+   ],
+   [
+    "vé xe khách sài gòn X bao nhiêu  [gia→diden]",
+    1
+   ],
+   [
+    "đi X 2 ngày cho 2 người cần bao nhiêu  [chiphi→lichtrinh]",
+    1
+   ],
+   [
+    "đi X 1 ngày nên đi thế nào  [lichtrinh→diden]",
+    1
+   ],
+   [
+    "ở X thuê xe máy có bị giữ cọc vô lý không  [chatchem→dilai]",
+    1
+   ],
+   [
+    "taxi ở X có bị đi vòng không  [chatchem→dilai]",
+    1
+   ],
+   [
+    "đi tour giá rẻ có bị bỏ rơi không  [chatchem→gia]",
+    1
+   ],
+   [
+    "đặt phòng qua mạng bị hủy sát ngày thì sao  [chatchem→odau]",
     1
    ]
   ]

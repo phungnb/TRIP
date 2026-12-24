@@ -1,10 +1,10 @@
 """Cắt từ vựng multilingual-e5-small: chỉ giữ token xuất hiện khi tách câu tiếng Việt của BuiTrip (dữ liệu app + bộ câu hỏi + câu dạy).
-Ra thư mục mo-hinh-gon/ (tokenizer.json + onnx/model_quantized.onnx) chạy được bằng transformers.js."""
+Chạy: python cat-tu-vung.py [mô hình nguồn] [thư mục ra]. Mặc định ra thư mục mo-hinh-gon/ (tokenizer.json + onnx/model_quantized.onnx) chạy được bằng transformers.js."""
 import sys, os as _o
 ROOT = _o.path.abspath(_o.path.join(_o.path.dirname(__file__), "..", ".."))
 import json, glob, re, os, copy, torch
 from transformers import AutoTokenizer, AutoModel
-SRC = "intfloat/multilingual-e5-small"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "intfloat/multilingual-e5-small"  # vd ra/setfit-than (thân đã tinh chỉnh bằng SetFit)
 tok = AutoTokenizer.from_pretrained(SRC); mdl = AutoModel.from_pretrained(SRC).eval()
 texts = []
 for f in glob.glob(ROOT + "/app/data/*.js") + glob.glob(ROOT + "/app/ai/*.js") + glob.glob(ROOT + "/tests/hypotheses/*.json") + glob.glob(ROOT + "/tests/*.json"):
@@ -38,7 +38,7 @@ def fix(o):
     elif isinstance(o, list):
         for v in o: fix(v)
 fix(pp)
-OUT = _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "mo-hinh-gon")
+OUT = _o.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "mo-hinh-gon")
 os.makedirs(OUT + "/onnx", exist_ok=True)
 json.dump(tj, open(OUT + "/tokenizer.json", "w"), ensure_ascii=False)
 for f in ["tokenizer_config.json", "special_tokens_map.json", "config.json"]:

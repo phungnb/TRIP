@@ -109,6 +109,26 @@ Chặn khẩn cấp: mô hình đoán "Hoi An floating lanterns" là khẩn cấ
 
 SetFit một mình (91,2%) hơn cả cách kết hợp app đang dùng (81,5% trên nửa kiểm vòng 2), vì phần lớn lỗi là quy tắc bắt nhầm. Chưa đưa vào app: cần xuất ONNX, cắt từ vựng, lượng tử q8 rồi đo lại cổng; và phải cho mô hình đè quy tắc khi chắc, việc này phải đo lại toàn bộ bộ thử.
 
+### Vòng 3 (24/12/2026): đưa SetFit vào app
+
+260 câu mới (`dot/2026-12-24-tu-hoc-3-{hoc,kiem}.json`). Vòng này **không sửa quy tắc**, chỉ dạy mô hình bằng SetFit để đo riêng cách học mới.
+
+| | Nửa học | Nửa kiểm vòng 3 | 390 câu nửa kiểm 3 vòng |
+|---|---|---|---|
+| Bản trước (thân e5 gốc) | 83,8% | 84,6% | 85,9% |
+| Thân SetFit, mô hình chỉ lấp chỗ trống | 86,9% | 86,9% | 87,9% |
+| Thêm: mô hình đè quy tắc khi tin ≥ 0,9, chỉ giữa 13 ý nó biết | 90,0% | 87,7% | 89,5% |
+
+Cho đè ở mọi ý (kể cả câu quy tắc xếp ngoài miền) được 90,5% nhưng làm câu ngoài dữ liệu tụt 20 -> 13 và diễn đàn ra 1 CHẶN, nên chỉ cho đè khi quy tắc đã ra 1 trong 13 ý (`Y_ML` trong `app/ai/index.js`).
+
+Mô hình mới ở `app/ai/ml/v1/y-dinh-2/` (thư mục mới để trình duyệt không dùng bản cũ trong bộ nhớ đệm), 30 MB như cũ.
+
+**Dạy lại thân mô hình (SetFit)** — làm khi đã thêm nhiều câu thật (vd ≥ 100 câu mới), không cần mỗi lần:
+1. `pip install setfit scikit-learn onnx onnxruntime` (torch từ PyPI chạy được trên CPU).
+2. `node xuat-du-lieu.mjs` rồi `python thu-setfit.py 48` (đo, ghi `ra/setfit-than`; khoảng 7 phút trên 4 nhân khi máy rảnh).
+3. `python cat-tu-vung.py ra/setfit-than ../../app/ai/ml/v1/y-dinh-<số mới>`, chép `tokenizer_config.json` và `special_tokens_map.json` từ thư mục mô hình cũ, đổi tên thư mục trong `app/ai/y-dinh-ml.js`, `cham-dot.mjs`, `day.mjs`, `doan-truoc.mjs`, `tests/y-dinh-ml.mjs`.
+4. `node day.mjs`, rồi `node dua-len.mjs` như thường lệ.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

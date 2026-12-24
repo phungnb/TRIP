@@ -11,7 +11,7 @@ const ROOT = path.join(DIR, "../.."), DAU = path.join(ROOT, "app/ai/ml/dau.json"
 const vao = process.argv[2] || "/tmp/cau.txt", ra = path.join(ROOT, "tests/hypotheses/goi-y-ml.json");
 const A = moi().W.BTAI, dau = JSON.parse(fs.readFileSync(DAU, "utf8"));
 env.localModelPath = MH + "/"; env.allowRemoteModels = false;
-const f = await pipeline("feature-extraction", "y-dinh", { dtype: "q8" });
+const f = await pipeline("feature-extraction", "y-dinh-2", { dtype: "q8" });
 const vd = JSON.parse(fs.readFileSync(path.join(ROOT, "tests/y-dinh-ml.json"), "utf8")).map(c => c.q);
 const Q = [...new Set(fs.readFileSync(vao, "utf8").split("\n").filter(Boolean).map(l => JSON.parse(l)).concat(vd))];
 const out = {};
