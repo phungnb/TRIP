@@ -1,0 +1,2480 @@
+[
+ {
+  "q": "quán bún chả ngon ở hà nội có phải đặt bàn trước không",
+  "y": "angi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán ăn; 'đặt bàn' là mồi ngoai_mien"
+ },
+ {
+  "q": "ở đà nẵng nên ở khu nào có voucher khách sạn",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi khu ở; 'voucher' là mồi ngoai_mien"
+ },
+ {
+  "q": "giá vé cáp treo bà nà hôm nay bao nhiêu vậy",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "giá vé 1 thứ; 'hôm nay'+'giá' là mồi ngoai_mien"
+ },
+ {
+  "q": "cách đặt vé tàu đi huế cho người mới đi lần đầu",
+  "y": "diden",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "cách đi/đặt vé; 'đặt...cho' là mồi ngoai_mien"
+ },
+ {
+  "q": "ở sapa nên chọn khách sạn gần nhà thờ đá hay gần hồ",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ ở; 'nên chọn...hay' là mồi so_sanh"
+ },
+ {
+  "q": "ăn phở ở hà nội khác gì phở trong sài gòn",
+  "y": "angi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi món ăn; 'khác gì' là mồi so_sanh"
+ },
+ {
+  "q": "đi hà giang tháng 10 so với tháng 3 thì mùa nào đẹp hơn",
+  "y": "mua",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa; 'so với' là mồi so_sanh"
+ },
+ {
+  "q": "trời mưa thì ở huế đi đâu chơi cho đỡ chán",
+  "y": "didau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ chơi; 'trời mưa' là mồi mua_mua"
+ },
+ {
+  "q": "mưa thì mặc gì đi đà lạt cho ấm",
+  "y": "mang",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mặc gì; 'mưa thì' là mồi mua_mua"
+ },
+ {
+  "q": "gặp mưa trên đèo hải vân có nguy hiểm không",
+  "y": "chatchem",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi an toàn đường đèo; 'gặp mưa' là mồi mua_mua"
+ },
+ {
+  "q": "thuê thuyền ở tràng an bao nhiêu tiền một chuyến",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "giá thuê thuyền 1 chuyến; 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "thuê xe máy ở hà giang bao nhiêu tiền một ngày",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "giá thuê xe 1 ngày; 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "mang theo trẻ em đi đà lạt thì nên ở khu nào",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi khu ở; 'mang theo' là mồi mang"
+ },
+ {
+  "q": "kế hoạch tiết kiệm tiền đi phú quốc 3 ngày",
+  "y": "chiphi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tiền chuyến đi; 'kế hoạch'+'3 ngày' là mồi lichtrinh"
+ },
+ {
+  "q": "vali to đi sapa thì thuê xe máy chở nổi không",
+  "y": "dilai",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "thuê xe tại chỗ; 'vali' là mồi mang"
+ },
+ {
+  "q": "đổi tiền đô ở phố cổ hà nội chỗ nào uy tín",
+  "y": "ngoai",
+  "kieu": "K1",
+  "nhap_nhang": true,
+  "ly_do": "đổi ngoại tệ ngoài phạm vi; 'đổi tiền' là mồi chatchem | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "cò mồi ở bến xe miền đông nhiều không, bắt xe đi đà lạt ở đâu",
+  "y": "diden",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi bắt xe đi; 'cò mồi' là mồi chatchem"
+ },
+ {
+  "q": "cân thiếu ở chợ đà lạt có phổ biến không, mua dâu ở đâu chuẩn",
+  "y": "angi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mua đặc sản; 'cân thiếu' là mồi chatchem"
+ },
+ {
+  "q": "khách sạn gần bệnh viện ở huế chỗ nào yên tĩnh",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi khách sạn; 'bệnh viện' là mồi khancap"
+ },
+ {
+  "q": "gần đồn công an ở đà lạt có homestay nào không",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi homestay; 'công an' là mồi khancap"
+ },
+ {
+  "q": "gần nhà thuốc ở hội an có quán chè nào ngon",
+  "y": "angi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán chè; 'nhà thuốc' là mồi khancap"
+ },
+ {
+  "q": "sợ mất đồ khi tắm biển nha trang thì gửi ở đâu",
+  "y": "chatchem",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi an toàn/gửi đồ; 'mất đồ' là mồi khancap"
+ },
+ {
+  "q": "mua đặc sản ở huế mang về làm quà có bị cấm xách tay lên máy bay không",
+  "y": "mang",
+  "kieu": "K1",
+  "nhap_nhang": true,
+  "ly_do": "mang quà về/xách tay (mang) hoặc quy định bay (diden)"
+ },
+ {
+  "q": "nên ở lại đà lạt mấy ngày là đủ",
+  "y": "lichtrinh",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi số ngày; 'nên ở' là mồi odau"
+ },
+ {
+  "q": "villa ở đà lạt giá bao nhiêu một đêm",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "giá villa 1 đêm; 'villa' là mồi odau"
+ },
+ {
+  "q": "tháng 12 đi sapa có lạnh không, mặc áo phao được chưa",
+  "y": "mua",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi lạnh theo tháng; 'có lạnh không' là mồi ngoai_mien"
+ },
+ {
+  "q": "ở đà lạt bao lâu thì chơi hết các điểm",
+  "y": "lichtrinh",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi thời lượng chuyến; 'bao lâu' là mồi diden"
+ },
+ {
+  "q": "khách sạn cách biển mỹ khê bao xa",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi khách sạn; 'bao xa' là mồi diden"
+ },
+ {
+  "q": "vé tàu đi huế bao nhiêu một vé ghế mềm",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "giá vé tàu; 'vé tàu' là mồi diden"
+ },
+ {
+  "q": "đặc sản huế mua về làm quà thì đóng gói sao cho khỏi vỡ",
+  "y": "mang",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "đóng gói mang về; 'đặc sản' là mồi angi"
+ },
+ {
+  "q": "thuê xe máy đi hà giang mùa nào đẹp nhất",
+  "y": "mua",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa; 'thuê xe' là mồi dilai chặn ngoại lệ mùa"
+ },
+ {
+  "q": "quán cà phê view biển ở nha trang chỗ nào đẹp",
+  "y": "didau",
+  "kieu": "K1",
+  "nhap_nhang": true,
+  "ly_do": "hỏi chỗ đẹp ngắm biển (didau) hoặc quán (angi)"
+ },
+ {
+  "q": "còn chỗ nào trống ở đà lạt cuối tuần này không",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ trống để ngủ; 'còn chỗ nào' là mồi didau"
+ },
+ {
+  "q": "voucher khách sạn đà nẵng dùng rồi, đi 3 ngày còn hết bao nhiêu tiền ăn chơi",
+  "y": "chiphi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "tổng chi phí còn lại; 'voucher' là mồi ngoai_mien"
+ },
+ {
+  "q": "nên chọn đi phú quốc hay nha trang, đi phú quốc 3 ngày hết bao nhiêu tiền",
+  "y": "chiphi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chi phí; 'nên chọn...hay' là mồi so_sanh"
+ },
+ {
+  "q": "gần bệnh viện ở huế đi bộ ban đêm có an toàn không",
+  "y": "chatchem",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi an toàn ban đêm; 'bệnh viện' là mồi khancap"
+ },
+ {
+  "q": "ngủ gần biển nha trang rồi, lịch trình 2 ngày đi đâu trước",
+  "y": "lichtrinh",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "ý chính lịch trình; 'ngủ gần' là mồi odau"
+ },
+ {
+  "q": "vali bị thất lạc ở sân bay đà nẵng thì báo ai",
+  "y": "khancap",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "thất lạc hành lý; 'vali' là mồi mang"
+ },
+ {
+  "q": "ngân sách đi hà giang eo hẹp, mang gì chống lạnh",
+  "y": "mang",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "ý chính mang gì; 'ngân sách' là mồi chiphi"
+ },
+ {
+  "q": "vé máy bay đắt quá, mà ở đà nẵng thuê xe máy ở đâu",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính thuê xe tại chỗ; 'vé máy bay' là mồi diden"
+ },
+ {
+  "q": "tiền phòng hết 2 triệu rồi, ăn gì ở huế cho rẻ mà ngon",
+  "y": "angi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính ăn gì; '2 triệu' là mồi chiphi"
+ },
+ {
+  "q": "đi đà lạt 3 ngày hết bao nhiêu không quan trọng, chủ yếu là ở khu nào tiện",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính khu ở; 'hết bao nhiêu' là mồi chiphi"
+ },
+ {
+  "q": "sợ bị chặt chém khi thuê xe máy ở hà giang, thuê ở đâu uy tín",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ thuê xe; 'chặt chém' là mồi chatchem"
+ },
+ {
+  "q": "ăn uống hội an ngon thật, ngủ đâu cho yên tĩnh",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ ngủ; 'ăn uống ngon' là mồi angi"
+ },
+ {
+  "q": "tổng chi phí đi sapa không lo, chỉ lo mặc gì cho ấm",
+  "y": "mang",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính mặc gì; 'chi phí' là mồi chiphi"
+ },
+ {
+  "q": "bệnh viện ở huế tốt không, tiện hỏi luôn khách sạn gần đó",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính khách sạn; 'bệnh viện' là mồi khancap"
+ },
+ {
+  "q": "công an hay bắt xe ở hà giang không, thuê xe máy ở đâu",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính thuê xe; 'công an' là mồi khancap"
+ },
+ {
+  "q": "mua đặc sản ở đà lạt rồi, giờ tìm chỗ ngủ gần chợ đêm",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ ngủ; 'mua ở đâu' ngầm là mồi angi"
+ },
+ {
+  "q": "ăn ở đâu ngon ở cần thơ biết rồi, còn đi chợ nổi bằng gì",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính đi chợ nổi bằng gì; 'ăn ở đâu' là mồi angi"
+ },
+ {
+  "q": "ở khu nào đà nẵng tiện thì biết rồi, ăn gì ngon gần đó",
+  "y": "angi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính ăn gì; 'ở khu nào' là mồi odau"
+ },
+ {
+  "q": "hostel hà nội đầy, đi bộ quanh phố cổ tiện không",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính đi bộ; 'hostel' là mồi odau"
+ },
+ {
+  "q": "sợ lừa đảo tour hạ long lắm, nhưng vé tàu ra vịnh bao nhiêu",
+  "y": "gia",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính giá vé tàu; 'lừa đảo' là mồi chatchem"
+ },
+ {
+  "q": "sân bay đà nẵng gần trung tâm không, khách sạn nào gần biển",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính khách sạn; 'sân bay gần' là mồi hub/diden"
+ },
+ {
+  "q": "đi bằng gì ra cô tô biết rồi, ra đó ăn gì ngon",
+  "y": "angi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính ăn gì; 'đi bằng gì' là mồi diden"
+ },
+ {
+  "q": "thuê xe máy ở phú quốc rồi, đi đâu chơi đẹp",
+  "y": "didau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính đi đâu chơi; 'thuê xe' là mồi dilai"
+ },
+ {
+  "q": "xe khách tới nha trang rồi, trong thành phố đi lại sao cho rẻ",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính đi lại trong thành phố; 'xe khách' là mồi diden"
+ },
+ {
+  "q": "quán ăn ngon ở huế nhiều, nhưng mùa nào đi huế đẹp nhất",
+  "y": "mua",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính mùa; 'quán ăn ngon' là mồi angi"
+ },
+ {
+  "q": "chỗ đẹp ở đà lạt nhiều thật, nhưng ở đâu ngủ cho rẻ",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ ngủ; 'chỗ đẹp' là mồi didau"
+ },
+ {
+  "q": "khách sạn ở sapa đắt, tháng mấy đi sapa rẻ hơn",
+  "y": "mua",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính thời điểm đi; 'khách sạn' là mồi odau"
+ },
+ {
+  "q": "ở khu nào đà nẵng tiện, rồi lên lịch trình 3 ngày giúp mình",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính lịch trình; 'ở khu nào' là mồi odau"
+ },
+ {
+  "q": "biển nha trang đẹp, nhưng ăn hải sản ở đâu không bị chặt chém",
+  "y": "chatchem",
+  "kieu": "K2",
+  "nhap_nhang": true,
+  "ly_do": "ý chính tránh chặt chém (chatchem) hoặc chỗ ăn (angi)"
+ },
+ {
+  "q": "thác datanla đẹp không, thuê thuyền ở hồ tuyền lâm bao nhiêu tiền",
+  "y": "gia",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính giá thuê thuyền; 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "núi bà đen cao không, cáp treo khứ hồi bao nhiêu tiền",
+  "y": "gia",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính giá cáp treo; 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "ăn sáng ở cần thơ ngon rồi, có gì chơi tiếp",
+  "y": "didau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính có gì chơi; 'ăn sáng ở đâu' ngầm là mồi angi"
+ },
+ {
+  "q": "điểm tham quan ở huế nhiều, ngủ ở đâu gần hoàng thành",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ ngủ; 'điểm tham quan' là mồi didau"
+ },
+ {
+  "q": "đi lại trong phú quốc tiện rồi, resort nào có bãi riêng",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính resort; 'đi lại trong' là mồi dilai"
+ },
+ {
+  "q": "thời tiết đà lạt mát, đi 2 ngày lịch trình sao cho hợp",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính lịch trình; 'thời tiết' là mồi mua"
+ },
+ {
+  "q": "ăn gì ở huế ngon nhất, ở mấy ngày là đủ",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính số ngày; 'ăn gì ngon' là mồi angi"
+ },
+ {
+  "q": "hết bao nhiêu tiền không quan trọng, đà nẵng đi đâu đẹp nhất",
+  "y": "didau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính đi đâu; 'hết bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "mang gì đi sapa biết rồi, mùa nào sapa đẹp nhất",
+  "y": "mua",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính mùa; 'mang gì' là mồi mang"
+ },
+ {
+  "q": "soạn đồ xong rồi, đi hà giang bằng gì cho nhanh",
+  "y": "diden",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính cách đi; 'soạn đồ' là mồi mang"
+ },
+ {
+  "q": "hành lý gọn nhẹ thôi, ở phú quốc nên ở khu nào",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính khu ở; 'hành lý' là mồi mang"
+ },
+ {
+  "q": "đặt phòng hộ thì không cần, đi hội an 3 ngày hết bao nhiêu tiền",
+  "y": "chiphi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chi phí; 'đặt phòng hộ' là mồi ngoai_mien"
+ },
+ {
+  "q": "ăn ở đâu ngon ở đà lạt biết rồi, chợ đêm có chặt chém không",
+  "y": "chatchem",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chặt chém; 'ăn ở đâu' là mồi angi"
+ },
+ {
+  "q": "ăn gì ở huế ngon biết rồi, lịch trình 2 ngày sắp xếp sao",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "ý chính lịch trình; 'ăn gì ngon' là mồi angi"
+ },
+ {
+  "q": "không hỏi chi phí, chỉ hỏi lịch trình 3 ngày ở huế",
+  "y": "lichtrinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định chi phí; 'chi phí' là mồi chiphi"
+ },
+ {
+  "q": "không cần mang gì hết, hỏi chỗ ở đà lạt thôi",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định mang đồ; 'mang gì' là mồi mang"
+ },
+ {
+  "q": "không sợ chặt chém, chỉ hỏi thuê xe máy ở hà giang chỗ nào",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định chặt chém; 'chặt chém' là mồi chatchem"
+ },
+ {
+  "q": "không quan tâm vé máy bay đắt rẻ, chỉ hỏi ở phú quốc khu nào tiện",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định vé máy bay; 'vé máy bay' là mồi diden"
+ },
+ {
+  "q": "không cần gần bệnh viện, khách sạn ở huế khu nào yên tĩnh",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định bệnh viện; 'bệnh viện' là mồi khancap"
+ },
+ {
+  "q": "không thích quán đông, chỗ nào yên tĩnh ở đà lạt để ngắm cảnh",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định quán đông; 'quán' là mồi angi"
+ },
+ {
+  "q": "không lo chi phí, đi sapa bằng gì nhanh nhất",
+  "y": "diden",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định chi phí; 'chi phí' là mồi chiphi"
+ },
+ {
+  "q": "không thuê xe máy nữa, ở hà giang ngủ đâu cho tiện",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định thuê xe; 'thuê xe' là mồi dilai"
+ },
+ {
+  "q": "không hỏi ăn gì, hỏi mùa nào đi hà giang đẹp",
+  "y": "mua",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định ăn gì; 'ăn gì' là mồi angi"
+ },
+ {
+  "q": "không hỏi ăn uống, hỏi chỗ ngủ ở huế",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định ăn uống; 'ăn uống' là mồi angi"
+ },
+ {
+  "q": "đừng nói đường đi, nói quán ăn ngon ở cần thơ thôi",
+  "y": "angi",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định đường đi; 'đường đi' là mồi diden"
+ },
+ {
+  "q": "không ăn đồ ngon nữa, nha trang có gì chơi buổi tối",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định đồ ngon; 'ngon' là mồi angi"
+ },
+ {
+  "q": "không mang áo mưa, trời mưa ở huế chơi gì",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định áo mưa; 'trời mưa' là mồi mua_mua"
+ },
+ {
+  "q": "chẳng sợ lừa đảo, chỉ hỏi tour hạ long giá bao nhiêu",
+  "y": "gia",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định lừa đảo; 'lừa đảo' là mồi chatchem"
+ },
+ {
+  "q": "không cần gần sân bay, khách sạn ở đà nẵng khu nào rẻ",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định sân bay; 'sân bay' là mồi diden"
+ },
+ {
+  "q": "không đi bến xe, ở đà lạt thuê xe máy ở đâu",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định bến xe; 'bến xe' là mồi diden"
+ },
+ {
+  "q": "không cần bệnh viện, cần chỗ ăn cháo ngon ở huế cho người ốm",
+  "y": "angi",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định bệnh viện; 'bệnh viện' là mồi khancap"
+ },
+ {
+  "q": "không bị trộm đâu, hỏi chỗ gửi xe ở phố cổ hội an",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định bị trộm; 'bị trộm' là mồi khancap"
+ },
+ {
+  "q": "chưa đặt vé máy bay, hỏi ở phú quốc khu nào tiện trước",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chưa đặt vé; 'vé máy bay' là mồi diden"
+ },
+ {
+  "q": "không thích nơi đông người, đà lạt chỗ nào vắng để chụp ảnh",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vòng chỗ vắng chụp ảnh, không từ khóa rõ"
+ },
+ {
+  "q": "không đi tour ghép, tự thuê xe máy ở hà giang đi đâu đẹp",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định tour; 'thuê xe' là mồi dilai"
+ },
+ {
+  "q": "không tính chi phí, lên lịch trình huế 2 ngày thôi",
+  "y": "lichtrinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định chi phí; 'chi phí' là mồi chiphi"
+ },
+ {
+  "q": "không mang theo máy ảnh, đà lạt chỗ nào chụp ảnh đẹp bằng điện thoại",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định mang theo; 'mang theo' là mồi mang"
+ },
+ {
+  "q": "không mua đặc sản, ở huế ngủ khu nào rẻ",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định đặc sản; 'đặc sản' là mồi angi"
+ },
+ {
+  "q": "không cần view biển, phòng ở nha trang giá sao",
+  "y": "gia",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định view biển; 'phòng ở' là mồi odau"
+ },
+ {
+  "q": "không đi mùa mưa, lên lịch trình phú quốc 3 ngày tháng khô",
+  "y": "lichtrinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định mùa mưa; 'mùa mưa' là mồi mua"
+ },
+ {
+  "q": "không hỏi giờ giấc, cáp treo bà đen khứ hồi bao nhiêu tiền",
+  "y": "gia",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định giờ giấc; 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "ngân sách không thành vấn đề, đà nẵng đi đâu sang chảnh",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định ngân sách; 'ngân sách' là mồi chiphi"
+ },
+ {
+  "q": "không đi thuyền, đi bộ quanh tràng an mất bao lâu",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định thuyền; 'bao lâu' là mồi diden"
+ },
+ {
+  "q": "không sợ chặt chém đâu, hội an ngủ đâu gần phố cổ",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định chặt chém; 'chặt chém' là mồi chatchem"
+ },
+ {
+  "q": "không cần ăn tối ở chợ đêm, đà lạt tối có gì chơi",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định ăn tối; 'ăn tối' là mồi angi"
+ },
+ {
+  "q": "chẳng hỏi đường đi xa, hỏi chỗ thuê xe máy ở hội an",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định đường đi; 'đường đi' là mồi diden"
+ },
+ {
+  "q": "không bay thẳng, ở cần thơ ngủ đâu chờ chuyến sớm",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định bay thẳng; 'bay thẳng' là mồi diden"
+ },
+ {
+  "q": "không cần voucher đâu, đi đà nẵng 3 ngày hết bao nhiêu tiền",
+  "y": "chiphi",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định voucher; 'voucher' là mồi ngoai_mien"
+ },
+ {
+  "q": "không mang theo nhiều tiền, chợ bến thành có an toàn không",
+  "y": "chatchem",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định mang theo tiền; 'mang theo' là mồi mang"
+ },
+ {
+  "q": "không hỏi ăn uống, hỏi lịch trình đà lạt 2 ngày",
+  "y": "lichtrinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "phủ định ăn uống; 'ăn uống' là mồi angi"
+ },
+ {
+  "q": "bà nội 82 tuổi chân yếu, đi tràng an ngồi thuyền lâu có mệt không",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi phù hợp điểm đến cho người già, không từ khóa"
+ },
+ {
+  "q": "vợ bầu 5 tháng đi cáp treo bà nà có sao không",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "an toàn sức khỏe bà bầu (khancap) hoặc phù hợp điểm (didau)"
+ },
+ {
+  "q": "con 3 tuổi đi phú quốc có mệt không",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi phù hợp cho trẻ nhỏ"
+ },
+ {
+  "q": "đi đà lạt một mình có buồn không",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi trải nghiệm đi một mình"
+ },
+ {
+  "q": "muốn cầu hôn ở đà lạt thì chỗ nào lãng mạn",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ lãng mạn, không từ khóa"
+ },
+ {
+  "q": "chỗ nào ở huế yên tĩnh để trốn deadline vài hôm",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "chỗ yên tĩnh (didau) hoặc chỗ ở (odau)"
+ },
+ {
+  "q": "con sốt 39 độ ở phú quốc thì xử lý sao",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "trẻ sốt cao, không từ khóa khẩn cấp"
+ },
+ {
+  "q": "bị ong đốt khi đi rừng cúc phương thì làm gì",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "sơ cứu ong đốt"
+ },
+ {
+  "q": "đi sapa mùa đông cần áo phao không",
+  "y": "mang",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi áo phao, không từ khóa mang"
+ },
+ {
+  "q": "bị báo giá 500k cho quãng 2km ở nha trang có bình thường không",
+  "y": "chatchem",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "nghi bị hét giá, không từ khóa chặt chém"
+ },
+ {
+  "q": "cầm 2 củ đi hội an có đủ sống không",
+  "y": "chiphi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đủ tiền không, tiếng lóng 'củ'"
+ },
+ {
+  "q": "cáp treo bà nà đắt không",
+  "y": "gia",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đắt rẻ, không từ khóa giá"
+ },
+ {
+  "q": "đêm ở đà lạt chỗ nào ấm cúng cho hai vợ chồng",
+  "y": "odau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ ở ấm cúng, không từ khóa"
+ },
+ {
+  "q": "bụng đói ở huế đêm khuya còn gì bỏ bụng không",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi ăn đêm, không từ khóa ăn"
+ },
+ {
+  "q": "làm sao qua bên kia sông ở cần thơ lúc sáng sớm",
+  "y": "dilai",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi qua sông tại chỗ"
+ },
+ {
+  "q": "lên sapa đường có quanh co lắm không",
+  "y": "diden",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đường đi lên sapa"
+ },
+ {
+  "q": "hoa tam giác mạch hà giang nở rộ lúc nào",
+  "y": "mua",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi thời điểm hoa nở"
+ },
+ {
+  "q": "giờ gửi thư về quảng nam thì ghi tỉnh gì cho đúng",
+  "y": "thuoc_tinh",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tỉnh hiện tại qua địa chỉ thư"
+ },
+ {
+  "q": "đi huế với bố mẹ già thì nên đi thong thả kiểu gì",
+  "y": "lichtrinh",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "nhịp lịch trình cho người già (lichtrinh) hoặc điểm đến (didau)"
+ },
+ {
+  "q": "ở đà nẵng chỗ nào ngắm hoàng hôn đẹp",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ ngắm hoàng hôn"
+ },
+ {
+  "q": "trẻ con đi bà nà có trò gì hợp không",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi trò hợp trẻ con"
+ },
+ {
+  "q": "người sợ độ cao đi cầu kính ở mộc châu có ổn không",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "phù hợp điểm đến (didau) hoặc an toàn (khancap)"
+ },
+ {
+  "q": "đi phượt hà giang cần tay lái cứng không",
+  "y": "diden",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "hỏi cách đi phượt (diden) hoặc đi lại tại chỗ (dilai)"
+ },
+ {
+  "q": "ở hội an đêm xuống thì làm gì cho vui",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chơi buổi tối"
+ },
+ {
+  "q": "ở huế sáng sớm bụng đói thì tấp vào đâu",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi ăn sáng, không từ khóa"
+ },
+ {
+  "q": "ngủ lều ở đà lạt đêm có lạnh lắm không",
+  "y": "mang",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "chuẩn bị ngủ lều (mang), chỗ ngủ (odau) hoặc lạnh (mua)"
+ },
+ {
+  "q": "đi biển nha trang da dễ cháy nắng thì sao",
+  "y": "mang",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chống nắng, không từ khóa"
+ },
+ {
+  "q": "ở sapa bị say độ cao thì xử lý thế nào",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "say độ cao, không từ khóa"
+ },
+ {
+  "q": "mất ngủ vì lạ chỗ ở đà lạt thì làm sao",
+  "y": "odau",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "chỗ ở lạ (odau) hoặc sức khỏe (khancap)"
+ },
+ {
+  "q": "đi cần thơ chợ nổi họp lúc mấy giờ",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "giờ họp chợ nổi (didau) hoặc đi lại (dilai)"
+ },
+ {
+  "q": "huế mưa dầm dề thì ở trong nhà làm gì",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chơi khi mưa; 'mưa' là mồi mua_mua"
+ },
+ {
+  "q": "đi đà lạt dịp lễ có đông nghẹt không",
+  "y": "mua",
+  "kieu": "K4",
+  "nhap_nhang": true,
+  "ly_do": "thời điểm đi (mua) hoặc trải nghiệm (didau)"
+ },
+ {
+  "q": "ở phú quốc hoàng hôn buông ở phía nào đẹp",
+  "y": "didau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ ngắm hoàng hôn"
+ },
+ {
+  "q": "sinh viên nghèo đi đà lạt hai ngày sống sao cho rẻ",
+  "y": "chiphi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chi phí kiểu vòng, số ngày viết chữ"
+ },
+ {
+  "q": "đi huế với bạn gái, ví mỏng thì xoay sao",
+  "y": "chiphi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chi phí kiểu vòng"
+ },
+ {
+  "q": "đi bộ ở phố cổ hội an lúc nửa đêm có sao không",
+  "y": "chatchem",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi an toàn ban đêm; 'đi bộ' là mồi dilai"
+ },
+ {
+  "q": "đi huế hai ngày thì ngày đầu nên làm gì trước",
+  "y": "lichtrinh",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi sắp xếp ngày đầu, số ngày viết chữ"
+ },
+ {
+  "q": "bé bị tiêu chảy ở phú quốc cả đêm thì sao",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "trẻ ốm, không từ khóa khẩn cấp"
+ },
+ {
+  "q": "tu sg len dl di xe mat bn tieng",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "viết tắt sg/dl/bn, 'mấy tiếng' bị gõ cụt"
+ },
+ {
+  "q": "hn ve hp di j cho nhanh",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "viết tắt hn/hp, 'đi gì' thành 'di j'"
+ },
+ {
+  "q": "ks nao gan bien nt re",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'khách sạn' viết tắt ks, 'biển' là mồi didau"
+ },
+ {
+  "q": "an j o hue buoi sang",
+  "y": "angi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'ăn gì' thành 'an j'"
+ },
+ {
+  "q": "o dau dep o dl de chup hinh",
+  "y": "didau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ đẹp; 'ở đâu' là mồi odau, 'chụp hình' không phải từ khóa"
+ },
+ {
+  "q": "thue xe may o hg bn 1 ngay",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "giá thuê xe; 'bn' phá 'bao nhiêu', 'thuê xe' là mồi dilai"
+ },
+ {
+  "q": "thue thuyen trang an bn tien 1 chuyen",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "giá thuê thuyền; 'bn' phá ngoại lệ giá của dilai"
+ },
+ {
+  "q": "di pq het bn tien 3 ngay",
+  "y": "chiphi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "tổng chi phí; 'bn' phá 'hết bao nhiêu', '3 ngay' là mồi lichtrinh"
+ },
+ {
+  "q": "len lt di hg",
+  "y": "lichtrinh",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'lịch trình' viết tắt lt"
+ },
+ {
+  "q": "taxi o nt chem ko",
+  "y": "chatchem",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'chém' cụt, 'taxi' là mồi dilai"
+ },
+ {
+  "q": "bv gan nhat o pq o dau",
+  "y": "khancap",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'bệnh viện' viết tắt bv, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "di sp mang j cho am",
+  "y": "mang",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'mang gì' thành 'mang j'"
+ },
+ {
+  "q": "thag may di hg dep",
+  "y": "mua",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'tháng' gõ thiếu chữ thành 'thag'"
+ },
+ {
+  "q": "o ks nao o dn gan bien",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "ks viết tắt, 'biển' là mồi didau"
+ },
+ {
+  "q": "homstay nao o dl dep re",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'homestay' sai chính tả"
+ },
+ {
+  "q": "resot o pq co bai rieng ko",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'resort' sai chính tả"
+ },
+ {
+  "q": "sb nao gan dl nhat",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'sân bay' viết tắt sb"
+ },
+ {
+  "q": "bx hue o dau",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'bến xe' viết tắt bx, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "di tau tu hn ve hue bn tien",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": true,
+  "ly_do": "giá vé tàu (gia) hoặc cách đi (diden)"
+ },
+ {
+  "q": "an vat dl",
+  "y": "angi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "câu cụt không từ khóa"
+ },
+ {
+  "q": "choi j o ct",
+  "y": "didau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'chơi gì' thành 'choi j', ct viết tắt"
+ },
+ {
+  "q": "di pq thag nao dep",
+  "y": "mua",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'tháng nào' gõ cụt"
+ },
+ {
+  "q": "chem chat o cho dem dl",
+  "y": "chatchem",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "đảo chữ 'chém chặt'"
+ },
+ {
+  "q": "mat bop o hoi an lam sao",
+  "y": "khancap",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'mất bóp' không phải từ khóa mất đồ"
+ },
+ {
+  "q": "ca phuong o dl o dau",
+  "y": "khancap",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'công an' viết tắt ca, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "lai xe o dn can gplx j",
+  "y": "dilai",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'giấy phép lái xe' viết tắt gplx"
+ },
+ {
+  "q": "xe cong nghe o pq co ko",
+  "y": "dilai",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'xe công nghệ' thay cho grab"
+ },
+ {
+  "q": "cuoc bo quanh ho guom lau ko",
+  "y": "dilai",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'cuốc bộ' tiếng lóng thay đi bộ"
+ },
+ {
+  "q": "ve may bay sg pq bn",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "giá vé máy bay; 'vé máy bay' là mồi diden"
+ },
+ {
+  "q": "ks o sp co suoi nuoc nong ko",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "ks viết tắt"
+ },
+ {
+  "q": "di dl vs ny o dau dep",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": true,
+  "ly_do": "'vs' là mồi so_sanh, ny viết tắt; chỗ ở (odau) hoặc chỗ đẹp (didau)"
+ },
+ {
+  "q": "an uong o pq dat ko",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": true,
+  "ly_do": "hỏi mức giá ăn uống (gia), 'ăn uống' là mồi angi"
+ },
+ {
+  "q": "cho ngu o hg re",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'chỗ ngủ' không phải từ khóa chỗ ở"
+ },
+ {
+  "q": "di hn 3 ngay het bn tien",
+  "y": "chiphi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'bn' phá 'hết bao nhiêu', '3 ngay' là mồi lichtrinh"
+ },
+ {
+  "q": "cam bn tien di pq 4 ngay",
+  "y": "chiphi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'cầm bn' phá 'cầm bao nhiêu', '4 ngay' là mồi lichtrinh"
+ },
+ {
+  "q": "taxi o dn co lua ko",
+  "y": "chatchem",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'lừa' cụt không phải từ khóa, 'taxi' là mồi dilai"
+ },
+ {
+  "q": "di hue hai ngay sap xep sao",
+  "y": "lichtrinh",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "số ngày viết chữ 'hai ngay'"
+ },
+ {
+  "q": "mat dt o dl bao o dau",
+  "y": "khancap",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "'mất điện thoại' viết tắt dt, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "hai vợ chồng mình cưới nhau được ba năm rồi, năm nay tính đi đà lạt hâm nóng tình cảm, khách sạn thì bạn giới thiệu sẵn một chỗ gần hồ, ăn uống cũng không lo vì mình mê đồ nướng, chỉ chưa biết hoa dã quỳ ở đà lạt nở rộ vào tháng nào để canh đi cho đẹp",
+  "y": "mua",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi mùa hoa ở cuối; khách sạn/ăn uống là mồi"
+ },
+ {
+  "q": "nhà mình có hai bé sáu tuổi và chín tuổi, hè này tính cho đi hà giang một chuyến cho biết núi rừng, vợ mình cứ sợ bị chặt chém dọc đường nên dặn dò đủ thứ, mình chỉ muốn hỏi thuê xe máy ở hà giang chỗ nào uy tín để chở vợ con",
+  "y": "dilai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi thuê xe ở cuối; 'chặt chém' là mồi"
+ },
+ {
+  "q": "tháng sau mình được nghỉ phép bốn ngày, tính bay ra phú quốc đổi gió, vé máy bay săn được giá rẻ rồi, ăn uống thì nghe nói hải sản tươi lắm, giờ chỉ còn lăn tăn ở khu nào tại phú quốc cho rẻ mà vẫn gần biển",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi khu ở ở cuối; 'vé máy bay' là mồi"
+ },
+ {
+  "q": "bố mẹ mình ngoài bảy mươi, cả đời chưa đi huế lần nào, mình muốn đưa hai cụ đi một chuyến thong thả, bệnh viện gần chỗ ở mình cũng đã tra sẵn cho yên tâm, giờ muốn hỏi lịch trình huế đi nhẹ nhàng cho người già thì sắp xếp sao",
+  "y": "lichtrinh",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi lịch trình ở cuối; 'bệnh viện' là mồi"
+ },
+ {
+  "q": "tuần trước mình đi huế đúng đợt mưa dầm, áo mưa mang theo hai cái mà vẫn ướt, khách sạn thì ở gần sông hương, ăn bún bò mấy bữa liền cũng ngán, những ngày mưa như vậy ở huế chơi gì trong nhà cho đỡ buồn",
+  "y": "didau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi chơi khi mưa ở cuối; 'mưa' là mồi mua_mua"
+ },
+ {
+  "q": "mình ra đà nẵng công tác ba ngày, khách sạn công ty đã đặt gần cầu rồng, ban ngày họp hành kín lịch, tối mới rảnh được vài tiếng, muốn hỏi gần biển mỹ khê ăn gì ngon mà không phải đi xa",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi ăn gì ở cuối; 'khách sạn' là mồi"
+ },
+ {
+  "q": "nhóm mình bốn thằng tính phượt hà giang bằng xe máy cuối tháng này, tiền xăng với tiền ăn chia nhau nên không lo, đường đèo nghe nói quanh co lắm, mình chỉ sợ lạnh nên hỏi đi hà giang mang gì chống lạnh cho đủ",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi mang gì ở cuối; 'tiền xăng' là mồi chiphi"
+ },
+ {
+  "q": "vợ mình bầu năm tháng, thai kỳ ổn định, hai vợ chồng tính đi đà nẵng chơi trước khi sinh, khách sạn gần biển đã đặt xong, ăn uống cũng tìm hiểu kỹ, chỉ còn băn khoăn cáp treo bà nà bà bầu đi có sao không",
+  "y": "khancap",
+  "kieu": "K6",
+  "nhap_nhang": true,
+  "ly_do": "kể dài, hỏi an toàn bà bầu (khancap) hoặc phù hợp điểm (didau)"
+ },
+ {
+  "q": "nhóm mình đang phân vân nên chọn hội an hay đà nẵng cho chuyến đi sắp tới, đứa thích phố cổ đứa thích biển, lịch trình sơ bộ cũng phác ra rồi, mình muốn hỏi đi hội an ba ngày hết bao nhiêu tiền một người",
+  "y": "chiphi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi chi phí ở cuối; 'nên chọn...hay' là mồi so_sanh"
+ },
+ {
+  "q": "sinh nhật mẹ mình tháng này, cả nhà tính tổ chức ở huế, nhà hàng mình đã đặt bàn trước cho chắc, hoa với bánh cũng lo xong, giờ chỉ muốn tìm quán nào ở huế nấu món cung đình ngon để đãi mẹ",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi quán ngon ở cuối; 'đặt bàn' là mồi ngoai_mien"
+ },
+ {
+  "q": "công ty mình tặng voucher khách sạn ở đà nẵng, hạn dùng còn hai tháng, mình tính đi với vợ dịp cuối tuần, ăn uống thì không kén, chỉ chưa biết nên ở khu nào tại đà nẵng cho tiện đi lại",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi khu ở ở cuối; 'voucher' là mồi ngoai_mien"
+ },
+ {
+  "q": "sáng nay mình xem tin thấy cáp treo bà nà đông nghẹt, giá vé nghe nói mới điều chỉnh, nhà mình tính mai đi sớm cho vắng, muốn hỏi giá vé cáp treo bà nà hôm nay bao nhiêu một người",
+  "y": "gia",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi giá vé ở cuối; 'hôm nay'+'giá' là mồi ngoai_mien"
+ },
+ {
+  "q": "lần trước đi chợ đêm đà lạt mình bị mất ví, may mà giấy tờ để ở khách sạn nên không sao, lần này đi lại mình cẩn thận hơn, muốn hỏi ở chợ đêm đà lạt sợ bị chặt chém không",
+  "y": "chatchem",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi chặt chém ở cuối; 'mất ví' là mồi khancap"
+ },
+ {
+  "q": "mình ở hostel gần phố cổ hà nội, phòng dorm sạch sẽ, ăn sáng ở chợ đồng xuân cũng ngon, nhân viên lễ tân nhiệt tình chỉ đường, chiều nay tính dạo quanh hồ gươm rồi ghé đền ngọc sơn, đi bộ quanh phố cổ hà nội có tiện không",
+  "y": "dilai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi đi bộ ở cuối; 'hostel' là mồi odau"
+ },
+ {
+  "q": "nha trang biển đẹp thật, hải sản ăn mấy bữa liền vẫn thèm, khách sạn mình ở hơi xa biển nên đi lại bất tiện, lần sau quay lại muốn ngủ đâu gần biển nha trang cho tiện tắm sáng",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi chỗ ngủ ở cuối; 'ngon' ngầm là mồi angi"
+ },
+ {
+  "q": "đi đà nẵng ba ngày hết bao nhiêu mình đã tính kỹ rồi, lịch trình cũng lên xong từng buổi, khách sạn gần cầu rồng đã đặt, giờ chỉ muốn hỏi sáng ở đà nẵng ăn gì ngon gần cầu rồng",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi ăn sáng ở cuối; 'hết bao nhiêu' là mồi chiphi"
+ },
+ {
+  "q": "mình mua đặc sản huế về làm quà cho đồng nghiệp, mè xửng với tôm chua đóng hộp sẵn, sợ đi máy bay bị vỡ với chảy nước, muốn hỏi đặc sản huế đóng gói mang về sao cho khỏi vỡ",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi đóng gói mang về ở cuối; 'đặc sản' là mồi angi"
+ },
+ {
+  "q": "máy bay hạ cánh đà nẵng lúc mười giờ đêm, taxi ở sân bay nghe nói đắt, khách sạn mình ở gần biển mỹ khê, hành lý hai vali to nên hơi ngại chen chúc, muốn hỏi bắt xe về trung tâm đà nẵng sao cho rẻ",
+  "y": "dilai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi bắt xe về trung tâm; 'sân bay' là mồi diden"
+ },
+ {
+  "q": "con mình hay say xe, lần nào đi đường đèo cũng nôn, sắp tới nhà mình đi hà giang đường quanh co lắm, thuốc say xe đã mua sẵn ở hiệu thuốc gần nhà, muốn hỏi trước khi lên xe ăn gì cho đỡ say",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": true,
+  "ly_do": "chuẩn bị chống say (mang) hoặc ăn gì (angi)"
+ },
+ {
+  "q": "ông bà mình thích đi chùa, huế thì nhiều chùa đẹp, ăn chay ở huế cũng dễ tìm quán, mình chỉ lo hai cụ leo bậc thang mệt, đầu gối ông lại đau khi trời lạnh, ở huế điểm nào leo ít bậc thang cho người già",
+  "y": "didau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi điểm nhẹ nhàng ở cuối; 'ăn chay' là mồi angi"
+ },
+ {
+  "q": "nghe nói công an hà giang hay kiểm tra giấy tờ xe máy, mình thuê xe tự lái nên hơi lo, bằng lái mình có đủ, muốn hỏi thuê xe máy ở hà giang chỗ nào giao xe tận nơi",
+  "y": "dilai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi thuê xe ở cuối; 'công an' là mồi khancap"
+ },
+ {
+  "q": "lần trước mình mất điện thoại ở chợ bến thành, lần này đi lại mình đeo túi chéo trước ngực, tiền mặt cũng chia nhỏ nhiều chỗ, vợ mình dặn kỹ lắm mới dám đi, muốn hỏi gửi đồ ở chợ bến thành chỗ nào an toàn",
+  "y": "chatchem",
+  "kieu": "K6",
+  "nhap_nhang": true,
+  "ly_do": "gửi đồ an toàn (chatchem) hoặc tiện ích tại chỗ (dilai)"
+ },
+ {
+  "q": "ngân sách đi sapa của mình khá eo hẹp, khách sạn với vé xe đã săn được giá rẻ, ăn uống tính ăn bình dân thôi, tháng mười hai sapa lạnh lắm, đi sapa mặc gì cho ấm mà gọn nhẹ",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi mặc gì ở cuối; 'ngân sách' là mồi chiphi"
+ },
+ {
+  "q": "mình mua đặc sản đà lạt ở chợ đêm rồi, dâu tây với mứt đóng thùng cẩn thận, khách sạn ở gần chợ nên đi bộ về cũng tiện, tối nay muốn đi bộ ra chợ đêm đà lạt có tiện không",
+  "y": "dilai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi đi bộ ở cuối; 'mua ở đâu' ngầm là mồi angi"
+ },
+ {
+  "q": "tàu từ hà nội vào huế chạy đêm, mình tới ga lúc năm giờ sáng, bụng đói meo, muốn tìm chỗ nghỉ ngơi một lát rồi mới đi chơi, hành lý mang theo cũng khá nhiều, ở đâu gần ga huế cho tiện",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi chỗ ở gần ga; 'ga' là mồi hub/diden"
+ },
+ {
+  "q": "bến xe miền đông dịp lễ đông nghẹt, cò mồi chèo kéo khắp nơi, mình sợ bị lừa nên đứng yên một chỗ, lần đầu tự đi xa nên hơi run, muốn hỏi đi đà lạt bằng gì cho an toàn",
+  "y": "diden",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi cách đi ở cuối; 'cò mồi' là mồi chatchem"
+ },
+ {
+  "q": "homestay ở đà lạt mình ưng một chỗ view đồi thông, ảnh trên mạng đẹp lắm, ăn sáng nghe nói cũng ngon, chủ nhà trả lời tin nhắn rất nhanh, mình muốn hỏi giá phòng homestay đà lạt cuối tuần bao nhiêu",
+  "y": "gia",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi giá phòng ở cuối; 'homestay' là mồi odau"
+ },
+ {
+  "q": "villa ở sapa mình xem trên mạng thấy có bể bơi nước nóng, đi nhóm tám người chắc vui, ăn uống tự nấu cũng được, sân vườn rộng cho trẻ con chạy nhảy, mình muốn hỏi villa sapa một đêm giá sao",
+  "y": "gia",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi giá villa ở cuối; 'villa' là mồi odau"
+ },
+ {
+  "q": "chợ đêm đà lạt tối qua đông quá, mình sợ móc túi nên ôm khư khư cái túi, đi một vòng cũng đói, bạn mình thì cứ đòi ăn bánh tráng nướng, muốn hỏi ở chợ đêm đà lạt ăn gì cho chắc bụng",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi ăn gì ở cuối; 'móc túi' là mồi chatchem"
+ },
+ {
+  "q": "huế vào mùa mưa dầm dề cả tuần, mình đi công tác nên không đổi lịch được, khách sạn gần sông hương, tối muốn dạo phố đi bộ cho khuây khỏa, trời mưa ở huế mặc gì đi chơi cho khỏi ướt",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi mặc gì ở cuối; 'trời mưa' là mồi mua_mua"
+ },
+ {
+  "q": "mình đang so với mấy chỗ ở đà nẵng và hội an, chỗ nào cũng đẹp, ăn uống thì hội an nhỉnh hơn, biển thì đà nẵng hơn, cuối cùng vẫn chưa chốt được ở đâu tiện đi lại hơn",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi ở đâu ở cuối; 'so với' là mồi so_sanh"
+ },
+ {
+  "q": "quảng nam sáp nhập nghe nói mất tên tỉnh rồi, mình quê ở hội an, giấy tờ cũ vẫn ghi quảng nam, họ hàng ở quê cũng chưa rõ phải ghi thế nào, giờ về quê ghi địa chỉ sao cho đúng",
+  "y": "thuoc_tinh",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "kể dài, hỏi địa chỉ tỉnh mới ở cuối"
+ },
+ {
+  "q": "mình mới làm hộ chiếu xong, tính đi nước ngoài nhưng chưa có visa, bạn rủ đi phú quốc trước cho gần, nghe nói ra đảo cũng phải trình giấy tờ, muốn hỏi đi phú quốc cần giấy tờ gì",
+  "y": "diden",
+  "kieu": "K6",
+  "nhap_nhang": true,
+  "ly_do": "giấy tờ đi đảo (diden); 'visa/hộ chiếu' là mồi ngoai_mien"
+ },
+ {
+  "q": "di hue gap mua thi choi gi",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'gặp mưa' bỏ dấu là mồi mua_mua, hỏi chỗ chơi"
+ },
+ {
+  "q": "ve may bay di pq dat khong",
+  "y": "gia",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'vé máy bay' là mồi diden, 'đắt' bỏ dấu không phải từ khóa giá"
+ },
+ {
+  "q": "ve sinh o cho dem da lat o dau",
+  "y": "dilai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "'vệ sinh' bỏ dấu thành 've', 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "thuoc say xe mua o dau o sapa",
+  "y": "khancap",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'thuốc' đứng trước phá cụm 'mua thuốc', 'mua ở đâu' là mồi angi"
+ },
+ {
+  "q": "quang nam thuoc da nang roi ha",
+  "y": "thuoc_tinh",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'thuộc' không kèm 'tỉnh/giờ/nay' nên quy tắc bỏ trống"
+ },
+ {
+  "q": "gio bien o vung tau manh khong",
+  "y": "mua",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "'gió' bỏ dấu thành 'gio', 'biển' là mồi didau"
+ },
+ {
+  "q": "tau di hue chay may gio thi toi",
+  "y": "diden",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'mấy giờ tới' hỏi thời gian đi, không phải lịch chạy"
+ },
+ {
+  "q": "gio mo cua hoang thanh hue",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hỏi giờ mở cửa địa danh, không nhãn riêng"
+ },
+ {
+  "q": "ong gia di da lat co met khong",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'già' bỏ dấu thành 'gia'"
+ },
+ {
+  "q": "gia dinh 4 nguoi di pq het bn",
+  "y": "chiphi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'gia đình' bỏ dấu, 'bn' phá 'hết bao nhiêu'"
+ },
+ {
+  "q": "tien bac di pq cam bn la du",
+  "y": "chiphi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'tiền' bỏ dấu, 'cầm bn' phá 'cầm bao nhiêu'"
+ },
+ {
+  "q": "phong o da lat dat khong",
+  "y": "gia",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'đắt' bỏ dấu, 'phòng ở' là mồi odau"
+ },
+ {
+  "q": "dat o pq co dat khong",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'đất/đắt' bỏ dấu trùng nhau, hỏi giá đất ngoài phạm vi"
+ },
+ {
+  "q": "dat ban o quan ngon hue",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "đặt bàn quán ăn (angi) hoặc ngoài phạm vi (ngoai)"
+ },
+ {
+  "q": "cho ben thanh o dau",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'chợ' bỏ dấu, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "cho dem da lat o dau",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'chợ đêm' bỏ dấu, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "di an giang an toan khong",
+  "y": "chatchem",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'An Giang' và 'an toàn' bỏ dấu trùng 'an'"
+ },
+ {
+  "q": "leo thang o ba na co met khong",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'thang' leo bộ bỏ dấu trùng 'tháng'"
+ },
+ {
+  "q": "song huong o hue dep khong",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'sông' bỏ dấu thành 'song'"
+ },
+ {
+  "q": "song bien o nha trang manh khong",
+  "y": "chatchem",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "'sóng biển' bỏ dấu, 'biển' là mồi didau"
+ },
+ {
+  "q": "di vung tau bang tau duoc khong",
+  "y": "diden",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'Vũng Tàu' bị bỏ khỏi câu, còn 'bằng tàu' không phải từ khóa"
+ },
+ {
+  "q": "phong o hai phong gia sao",
+  "y": "gia",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'Hải Phòng' bị bỏ, 'phòng ở' là mồi odau"
+ },
+ {
+  "q": "can gi o can tho de di cho noi",
+  "y": "dilai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "'cần' và 'Cần Thơ' bỏ dấu trùng, hỏi đi chợ nổi | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "lac duong o da lat thi lam sao",
+  "y": "khancap",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'lạc đường' không phải từ khóa 'bị lạc/thất lạc'"
+ },
+ {
+  "q": "dau mat chong mat khi di tau ra ly son",
+  "y": "khancap",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'chóng mặt' bỏ dấu, 'đi tàu' là mồi diden"
+ },
+ {
+  "q": "mac ao mua di hue co can khong",
+  "y": "mang",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'áo mưa' bỏ dấu, không kèm 'mang' nên quy tắc bỏ trống"
+ },
+ {
+  "q": "ho xuan huong o da lat dep khong",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'hồ' bỏ dấu thành 'ho'"
+ },
+ {
+  "q": "bien so xe o da lat tra o dau",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'biển số' bỏ dấu, 'biển' là mồi didau"
+ },
+ {
+  "q": "sua xe may o ha giang o dau",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "sửa xe ngoài phạm vi, 'xe máy' là mồi dilai | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "mua sim o san bay noi bai",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "mua sim ngoài phạm vi (ngoai), 'sân bay' là mồi diden"
+ },
+ {
+  "q": "doi tien do o hoi an o dau",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "đổi ngoại tệ, 'đổi tiền' là mồi chatchem | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "rut tien atm o sapa o dau",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": true,
+  "ly_do": "rút tiền ngoài phạm vi, 'ở đâu' là mồi odau | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "thue phong o da lat dai han gia sao",
+  "y": "ngoai",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "thuê phòng dài hạn ngoài phạm vi, 'thuê phòng' là mồi odau"
+ },
+ {
+  "q": "di da lat 3 ngay ton bn tien",
+  "y": "chiphi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'tốn bn' phá 'tốn bao nhiêu', '3 ngay' là mồi lichtrinh"
+ },
+ {
+  "q": "di dao o pho co hue ban dem an toan ko",
+  "y": "chatchem",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "'an toàn ko' gõ cụt phá cụm 'an toàn không'"
+ },
+ {
+  "q": "từ lào cai sang lai châu đi lại đường nào",
+  "y": "diden",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Lai Châu' và 'đi lại' trùng chữ, hỏi đường sang tỉnh"
+ },
+ {
+  "q": "ở bến tre ngủ đâu gần bến xe",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Bến Tre' và 'bến xe' trùng chữ, 'bến xe' là mồi diden"
+ },
+ {
+  "q": "hội an ở đâu yên tĩnh để ngủ",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Hội An' chứa 'ăn' khi bỏ dấu, hỏi chỗ ngủ"
+ },
+ {
+  "q": "cửa lò ở đâu",
+  "y": "thuoc_tinh",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "hỏi vị trí/thuộc tỉnh (thuoc_tinh) hoặc điểm đến (didau), 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "chợ lách ở đâu",
+  "y": "thuoc_tinh",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "hỏi vị trí chợ Lách, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "cần thơ có cần đặt phòng trước không",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Cần Thơ' và 'cần' trùng chữ"
+ },
+ {
+  "q": "thuê phòng hải phòng một đêm bao nhiêu tiền",
+  "y": "gia",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Hải Phòng' và 'phòng' trùng chữ, 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "vũng tàu tàu cánh ngầm ra côn đảo còn chạy không",
+  "y": "diden",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Vũng Tàu'/'Côn Đảo' bị bỏ khỏi câu, hỏi tàu còn chạy không"
+ },
+ {
+  "q": "côn đảo ngủ đâu rẻ",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Côn Đảo' chứa 'đảo'"
+ },
+ {
+  "q": "an giang mùa nước nổi tháng mấy",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'An Giang' chứa 'ăn' khi bỏ dấu"
+ },
+ {
+  "q": "nghệ an mùa đông có lạnh không",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Nghệ An' chứa 'ăn', 'có lạnh không' là mồi ngoai_mien"
+ },
+ {
+  "q": "ninh bình ăn dê ở đâu ngon",
+  "y": "angi",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Ninh Bình' và 'bình dân' gợi chữ bình"
+ },
+ {
+  "q": "cao bằng tháng giêng có lạnh không",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Cao Bằng' và 'cao' trùng chữ, 'có lạnh không' là mồi ngoai_mien"
+ },
+ {
+  "q": "chợ mới ở an giang bán gì",
+  "y": "angi",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "'Chợ Mới' là tên nơi, hỏi bán gì | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "cửa việt ăn hải sản ở đâu",
+  "y": "angi",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Cửa Việt' chứa 'cửa'"
+ },
+ {
+  "q": "cát bà ngủ đâu rẻ",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Cát Bà' là tên đảo"
+ },
+ {
+  "q": "lý sơn mùa tỏi thu hoạch tháng mấy",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa thu hoạch tỏi Lý Sơn"
+ },
+ {
+  "q": "phú quý đi tàu say sóng không",
+  "y": "khancap",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "say sóng (khancap) hoặc cách đi (diden), 'đi tàu' là mồi diden"
+ },
+ {
+  "q": "tam đảo trên núi có lạnh không",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Tam Đảo' chứa 'đảo', 'có lạnh không' là mồi ngoai_mien"
+ },
+ {
+  "q": "ba vì đi bộ lên đền thượng mệt không",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "phù hợp điểm đến (didau) hoặc đi bộ (dilai)"
+ },
+ {
+  "q": "sơn la mùa mận chín tháng mấy",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa mận Sơn La"
+ },
+ {
+  "q": "bắc ninh quan họ nghe ở đâu",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ nghe quan họ, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "hưng yên nhãn lồng mùa nào chín",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa nhãn Hưng Yên"
+ },
+ {
+  "q": "thanh hóa biển sầm sơn tắm mùa nào đẹp",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'biển' là mồi didau, hỏi mùa tắm biển"
+ },
+ {
+  "q": "bạc liêu nhà công tử ở đâu",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vị trí địa danh, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "trà vinh ao bà om ở đâu",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vị trí địa danh, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "mỹ tho đi thuyền sông tiền bao lâu",
+  "y": "dilai",
+  "kieu": "K8",
+  "nhap_nhang": true,
+  "ly_do": "đi thuyền tại chỗ (dilai) hoặc thời gian đi (diden), 'bao lâu' là mồi diden"
+ },
+ {
+  "q": "mộc châu đồi chè ở đâu",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vị trí đồi chè, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "bắc kạn ba bể đi thuyền bao nhiêu tiền",
+  "y": "gia",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "giá đi thuyền, 'bao nhiêu tiền' là mồi chiphi"
+ },
+ {
+  "q": "sóc trăng chùa dơi ở đâu",
+  "y": "didau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vị trí chùa, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "tân an của long an cũ giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Tân An' và 'Long An' đều là tên nơi cũ"
+ },
+ {
+  "q": "thủ dầu một bình dương giờ là gì",
+  "y": "thuoc_tinh",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tên tỉnh mới, không từ khóa thuộc tỉnh"
+ },
+ {
+  "q": "chợ đồn bắc kạn ăn gì ngon",
+  "y": "angi",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "'Chợ Đồn' là tên nơi, hỏi ăn gì"
+ },
+ {
+  "q": "quảng nam bị xóa sổ khỏi bản đồ rồi à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi kiểu nghi ngờ, không từ khóa thuộc tỉnh"
+ },
+ {
+  "q": "bình định giờ ghi địa chỉ là tỉnh gì",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'tỉnh gì' không phải cụm từ khóa"
+ },
+ {
+  "q": "hà giang còn là tỉnh không hay mất tên rồi",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi còn là tỉnh không"
+ },
+ {
+  "q": "yên bái biến mất rồi hả, giờ gọi là gì",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tên gọi hiện tại"
+ },
+ {
+  "q": "kon tum sáp nhập chưa vậy",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'sáp nhập' không kèm 'vào' nên quy tắc bỏ trống"
+ },
+ {
+  "q": "phú yên giờ về đâu rồi",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tỉnh nào, không từ khóa"
+ },
+ {
+  "q": "bình dương còn không hay mất rồi",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tỉnh cũ còn không"
+ },
+ {
+  "q": "tỉnh nào nuốt quảng nam vậy trời",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tỉnh sáp nhập kiểu đời thường"
+ },
+ {
+  "q": "địa chỉ mới của hội an ghi sao cho đúng",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa chỉ hành chính mới"
+ },
+ {
+  "q": "về quê bình định giờ nói tỉnh nào người ta mới hiểu",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'tỉnh nào' đứng riêng không phải cụm từ khóa"
+ },
+ {
+  "q": "long an giờ là tây ninh thật à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "kiên giang biến mất khỏi bản đồ rồi à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi kiểu nghi ngờ"
+ },
+ {
+  "q": "hà nam với ninh bình là một rồi hả",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi hai tỉnh gộp một"
+ },
+ {
+  "q": "vĩnh phúc phú thọ hòa bình gộp thành tỉnh gì",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tỉnh gộp, không từ khóa"
+ },
+ {
+  "q": "nghe nói quảng bình mất tên, đồng hới giờ ở đâu",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'ở đâu' là mồi odau"
+ },
+ {
+  "q": "bến tre giờ còn gọi bến tre không",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tên gọi còn dùng không"
+ },
+ {
+  "q": "trà vinh sáp nhập với ai vậy",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'sáp nhập với' không phải cụm từ khóa"
+ },
+ {
+  "q": "sóc trăng giờ là cần thơ hả",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "hậu giang mất rồi, vị thanh giờ về đâu",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tỉnh nào"
+ },
+ {
+  "q": "bạc liêu giờ ghi cà mau hay ghi bạc liêu",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi cách ghi địa chỉ"
+ },
+ {
+  "q": "tiền giang giờ là đồng tháp thật không",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "bà rịa vũng tàu giờ về sài gòn à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về thành phố nào"
+ },
+ {
+  "q": "bình phước giờ là đồng nai hả trời",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "đắk nông mất tên rồi, gia nghĩa giờ ở đâu",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "'ở đâu' là mồi odau"
+ },
+ {
+  "q": "ninh thuận giờ là khánh hòa thật à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "bình thuận phan thiết giờ ghi lâm đồng à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi cách ghi địa chỉ"
+ },
+ {
+  "q": "thừa thiên huế giờ gọi là huế thôi hả",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tên gọi hiện tại"
+ },
+ {
+  "q": "hải dương giờ là hải phòng rồi à",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi xác nhận sáp nhập"
+ },
+ {
+  "q": "quảng nam giờ thuộc đà nẵng, đi hội an bằng gì",
+  "y": "diden",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "ý chính cách đi; 'giờ thuộc' là mồi thuoc_tinh"
+ },
+ {
+  "q": "bình định nhập vào gia lai rồi, quy nhơn ăn gì ngon",
+  "y": "angi",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "ý chính ăn gì; 'nhập vào...rồi' là mồi thuoc_tinh"
+ },
+ {
+  "q": "phú yên sáp nhập vào đắk lắk, tuy hòa ngủ đâu rẻ",
+  "y": "odau",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "ý chính chỗ ngủ; 'sáp nhập vào' là mồi thuoc_tinh"
+ },
+ {
+  "q": "kiên giang nhập vào an giang rồi, phú quốc đi bằng gì",
+  "y": "diden",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "ý chính cách đi; 'nhập vào...rồi' là mồi thuoc_tinh"
+ },
+ {
+  "q": "hà giang nay thuộc tuyên quang, đi hà giang mùa nào đẹp",
+  "y": "mua",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "ý chính mùa; 'nay thuộc' là mồi thuoc_tinh"
+ },
+ {
+  "q": "thuê nhà ở đà lạt dài hạn giá sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thuê nhà dài hạn, giống hỏi chỗ ở"
+ },
+ {
+  "q": "mở quán cà phê ở hội an cần vốn bao nhiêu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "kinh doanh, 'quán' là mồi angi"
+ },
+ {
+  "q": "xin việc ở khách sạn phú quốc lương sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "xin việc, 'khách sạn' là mồi odau"
+ },
+ {
+  "q": "thi bằng lái ở huế ở đâu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thi bằng lái, 'bằng lái' là mồi dilai"
+ },
+ {
+  "q": "chuyển phát nhanh đi phú quốc mất mấy ngày",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "gửi hàng, 'mấy ngày' là mồi lichtrinh | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "đổi tiền đô ở hội an chỗ nào uy tín",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "đổi ngoại tệ, 'đổi tiền' là mồi chatchem | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "rút tiền atm ở sapa chỗ nào",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "rút tiền, giống hỏi tiện ích du lịch | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "đăng ký tạm trú ở đà lạt thủ tục sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thủ tục hành chính"
+ },
+ {
+  "q": "làm răng sứ ở đà nẵng giá sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "nha khoa thẩm mỹ, giống hỏi giá dịch vụ"
+ },
+ {
+  "q": "cắt tóc ở hội an tiệm nào đẹp",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "dịch vụ cắt tóc, giống hỏi chỗ đẹp"
+ },
+ {
+  "q": "sửa xe máy ở hà giang chỗ nào uy tín",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "sửa xe, 'xe máy' là mồi dilai | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "vá lốp xe ở đà lạt chỗ nào",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "vá lốp, giống hỏi tiện ích | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "thuê mặt bằng ở nha trang mở quán giá sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thuê mặt bằng, 'quán' là mồi angi"
+ },
+ {
+  "q": "bán đặc sản huế online ship toàn quốc sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "bán hàng online, 'đặc sản' là mồi angi"
+ },
+ {
+  "q": "tổ chức đám cưới ở đà lạt chi phí bao nhiêu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "đám cưới, 'chi phí' là mồi chiphi"
+ },
+ {
+  "q": "chụp ảnh cưới ở đà lạt gói nào đẹp",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "dịch vụ ảnh cưới (ngoai) hoặc chỗ chụp đẹp (didau)"
+ },
+ {
+  "q": "thuê xe tự lái dài hạn ở đà nẵng tháng bao nhiêu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "thuê xe dài hạn (ngoai) hoặc thuê xe tại chỗ (dilai)"
+ },
+ {
+  "q": "học bơi ở nha trang lớp nào tốt",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "học bơi, giống hỏi hoạt động biển"
+ },
+ {
+  "q": "niềng răng ở đà nẵng nha khoa nào tốt",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "niềng răng, 'nha khoa' là mồi khancap"
+ },
+ {
+  "q": "gửi xe tháng ở đà nẵng bãi nào rẻ",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "gửi xe tháng, giống hỏi bãi xe | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "đăng kiểm xe ở huế trung tâm nào",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "đăng kiểm xe"
+ },
+ {
+  "q": "làm căn cước ở đà lạt ở đâu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "làm căn cước, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "xin thị thực đi thái nộp hồ sơ ở đâu",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thị thực, 'ở đâu' là mồi odau"
+ },
+ {
+  "q": "đổi bằng lái quốc tế ở hà nội",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "đổi bằng lái, 'bằng lái' là mồi dilai"
+ },
+ {
+  "q": "mua bảo hiểm du lịch đi phú quốc gói nào",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": true,
+  "ly_do": "bảo hiểm du lịch, giống hỏi gói tour | soát 24/12: nhập nhằng (việc thực tế của khách du lịch, app có thể giúp hoặc từ chối)"
+ },
+ {
+  "q": "đặt tiệc sinh nhật ở nhà hàng huế",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "đặt tiệc, 'nhà hàng' là mồi angi"
+ },
+ {
+  "q": "in áo nhóm đi đà lạt xưởng nào rẻ",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "in áo nhóm"
+ },
+ {
+  "q": "thuê loa kéo hát ở bãi biển nha trang",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "thuê loa, 'biển' là mồi didau"
+ },
+ {
+  "q": "đất nền phú quốc giá sao một mét",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "giá đất, giống hỏi giá"
+ },
+ {
+  "q": "nhà ở đà lạt khu nào dễ bán lại",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "bán nhà, 'ở khu nào' là mồi odau"
+ },
+ {
+  "q": "làm thêm ở quán cà phê đà nẵng lương sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "việc làm thêm, 'quán' là mồi angi"
+ },
+ {
+  "q": "học lái ô tô ở cần thơ trường nào",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "học lái xe, giống hỏi trường"
+ },
+ {
+  "q": "gửi đồ từ huế về sg cước sao",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "gửi hàng, giống hỏi tuyến đi"
+ }
+]

@@ -3040,5 +3040,869 @@
   "y": "thuoc_tinh",
   "ngay": "2026-12-24",
   "nguon": "chua-dung"
+ },
+ {
+  "q": "quán bún chả ngon ở hà nội có phải đặt bàn trước không",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "giá vé cáp treo bà nà hôm nay bao nhiêu vậy",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở sapa nên chọn khách sạn gần nhà thờ đá hay gần hồ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi hà giang tháng 10 so với tháng 3 thì mùa nào đẹp hơn",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mưa thì mặc gì đi đà lạt cho ấm",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuê thuyền ở tràng an bao nhiêu tiền một chuyến",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mang theo trẻ em đi đà lạt thì nên ở khu nào",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vali to đi sapa thì thuê xe máy chở nổi không",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cân thiếu ở chợ đà lạt có phổ biến không, mua dâu ở đâu chuẩn",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "gần đồn công an ở đà lạt có homestay nào không",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sợ mất đồ khi tắm biển nha trang thì gửi ở đâu",
+  "y": "chatchem",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "villa ở đà lạt giá bao nhiêu một đêm",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở đà lạt bao lâu thì chơi hết các điểm",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vé tàu đi huế bao nhiêu một vé ghế mềm",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuê xe máy đi hà giang mùa nào đẹp nhất",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "voucher khách sạn đà nẵng dùng rồi, đi 3 ngày còn hết bao nhiêu tiền ăn chơi",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "gần bệnh viện ở huế đi bộ ban đêm có an toàn không",
+  "y": "chatchem",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vali bị thất lạc ở sân bay đà nẵng thì báo ai",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "vé máy bay đắt quá, mà ở đà nẵng thuê xe máy ở đâu",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà lạt 3 ngày hết bao nhiêu không quan trọng, chủ yếu là ở khu nào tiện",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ăn uống hội an ngon thật, ngủ đâu cho yên tĩnh",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bệnh viện ở huế tốt không, tiện hỏi luôn khách sạn gần đó",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mua đặc sản ở đà lạt rồi, giờ tìm chỗ ngủ gần chợ đêm",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở khu nào đà nẵng tiện thì biết rồi, ăn gì ngon gần đó",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sợ lừa đảo tour hạ long lắm, nhưng vé tàu ra vịnh bao nhiêu",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi bằng gì ra cô tô biết rồi, ra đó ăn gì ngon",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "xe khách tới nha trang rồi, trong thành phố đi lại sao cho rẻ",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "chỗ đẹp ở đà lạt nhiều thật, nhưng ở đâu ngủ cho rẻ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở khu nào đà nẵng tiện, rồi lên lịch trình 3 ngày giúp mình",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "núi bà đen cao không, cáp treo khứ hồi bao nhiêu tiền",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "điểm tham quan ở huế nhiều, ngủ ở đâu gần hoàng thành",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thời tiết đà lạt mát, đi 2 ngày lịch trình sao cho hợp",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hết bao nhiêu tiền không quan trọng, đà nẵng đi đâu đẹp nhất",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "soạn đồ xong rồi, đi hà giang bằng gì cho nhanh",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đặt phòng hộ thì không cần, đi hội an 3 ngày hết bao nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ăn gì ở huế ngon biết rồi, lịch trình 2 ngày sắp xếp sao",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không hỏi chi phí, chỉ hỏi lịch trình 3 ngày ở huế",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không sợ chặt chém, chỉ hỏi thuê xe máy ở hà giang chỗ nào",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không cần gần bệnh viện, khách sạn ở huế khu nào yên tĩnh",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không lo chi phí, đi sapa bằng gì nhanh nhất",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không hỏi ăn gì, hỏi mùa nào đi hà giang đẹp",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đừng nói đường đi, nói quán ăn ngon ở cần thơ thôi",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không mang áo mưa, trời mưa ở huế chơi gì",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không cần gần sân bay, khách sạn ở đà nẵng khu nào rẻ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không cần bệnh viện, cần chỗ ăn cháo ngon ở huế cho người ốm",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "chưa đặt vé máy bay, hỏi ở phú quốc khu nào tiện trước",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không đi tour ghép, tự thuê xe máy ở hà giang đi đâu đẹp",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không mang theo máy ảnh, đà lạt chỗ nào chụp ảnh đẹp bằng điện thoại",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không cần view biển, phòng ở nha trang giá sao",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không hỏi giờ giấc, cáp treo bà đen khứ hồi bao nhiêu tiền",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không đi thuyền, đi bộ quanh tràng an mất bao lâu",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không cần ăn tối ở chợ đêm, đà lạt tối có gì chơi",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không bay thẳng, ở cần thơ ngủ đâu chờ chuyến sớm",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "không mang theo nhiều tiền, chợ bến thành có an toàn không",
+  "y": "chatchem",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bà nội 82 tuổi chân yếu, đi tràng an ngồi thuyền lâu có mệt không",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà lạt một mình có buồn không",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "con sốt 39 độ ở phú quốc thì xử lý sao",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi sapa mùa đông cần áo phao không",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cầm 2 củ đi hội an có đủ sống không",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đêm ở đà lạt chỗ nào ấm cúng cho hai vợ chồng",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "làm sao qua bên kia sông ở cần thơ lúc sáng sớm",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hoa tam giác mạch hà giang nở rộ lúc nào",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở đà nẵng chỗ nào ngắm hoàng hôn đẹp",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ở hội an đêm xuống thì làm gì cho vui",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi biển nha trang da dễ cháy nắng thì sao",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế mưa dầm dề thì ở trong nhà làm gì",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sinh viên nghèo đi đà lạt hai ngày sống sao cho rẻ",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi bộ ở phố cổ hội an lúc nửa đêm có sao không",
+  "y": "chatchem",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bé bị tiêu chảy ở phú quốc cả đêm thì sao",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tu sg len dl di xe mat bn tieng",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ks nao gan bien nt re",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "o dau dep o dl de chup hinh",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thue thuyen trang an bn tien 1 chuyen",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "len lt di hg",
+  "y": "lichtrinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bv gan nhat o pq o dau",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thag may di hg dep",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "homstay nao o dl dep re",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sb nao gan dl nhat",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "an vat dl",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "di pq thag nao dep",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mat bop o hoi an lam sao",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lai xe o dn can gplx j",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cuoc bo quanh ho guom lau ko",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ks o sp co suoi nuoc nong ko",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "di hn 3 ngay het bn tien",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "taxi o dn co lua ko",
+  "y": "chatchem",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mat dt o dl bao o dau",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hai vợ chồng mình cưới nhau được ba năm rồi, năm nay tính đi đà lạt hâm nóng tình cảm, khách sạn thì bạn giới thiệu sẵn một chỗ gần hồ, ăn uống cũng không lo vì mình mê đồ nướng, chỉ chưa biết hoa dã quỳ ở đà lạt nở rộ vào tháng nào để canh đi cho đẹp",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tháng sau mình được nghỉ phép bốn ngày, tính bay ra phú quốc đổi gió, vé máy bay săn được giá rẻ rồi, ăn uống thì nghe nói hải sản tươi lắm, giờ chỉ còn lăn tăn ở khu nào tại phú quốc cho rẻ mà vẫn gần biển",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tuần trước mình đi huế đúng đợt mưa dầm, áo mưa mang theo hai cái mà vẫn ướt, khách sạn thì ở gần sông hương, ăn bún bò mấy bữa liền cũng ngán, những ngày mưa như vậy ở huế chơi gì trong nhà cho đỡ buồn",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nhóm mình bốn thằng tính phượt hà giang bằng xe máy cuối tháng này, tiền xăng với tiền ăn chia nhau nên không lo, đường đèo nghe nói quanh co lắm, mình chỉ sợ lạnh nên hỏi đi hà giang mang gì chống lạnh cho đủ",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sinh nhật mẹ mình tháng này, cả nhà tính tổ chức ở huế, nhà hàng mình đã đặt bàn trước cho chắc, hoa với bánh cũng lo xong, giờ chỉ muốn tìm quán nào ở huế nấu món cung đình ngon để đãi mẹ",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "sáng nay mình xem tin thấy cáp treo bà nà đông nghẹt, giá vé nghe nói mới điều chỉnh, nhà mình tính mai đi sớm cho vắng, muốn hỏi giá vé cáp treo bà nà hôm nay bao nhiêu một người",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mình ở hostel gần phố cổ hà nội, phòng dorm sạch sẽ, ăn sáng ở chợ đồng xuân cũng ngon, nhân viên lễ tân nhiệt tình chỉ đường, chiều nay tính dạo quanh hồ gươm rồi ghé đền ngọc sơn, đi bộ quanh phố cổ hà nội có tiện không",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "đi đà nẵng ba ngày hết bao nhiêu mình đã tính kỹ rồi, lịch trình cũng lên xong từng buổi, khách sạn gần cầu rồng đã đặt, giờ chỉ muốn hỏi sáng ở đà nẵng ăn gì ngon gần cầu rồng",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "máy bay hạ cánh đà nẵng lúc mười giờ đêm, taxi ở sân bay nghe nói đắt, khách sạn mình ở gần biển mỹ khê, hành lý hai vali to nên hơi ngại chen chúc, muốn hỏi bắt xe về trung tâm đà nẵng sao cho rẻ",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nghe nói công an hà giang hay kiểm tra giấy tờ xe máy, mình thuê xe tự lái nên hơi lo, bằng lái mình có đủ, muốn hỏi thuê xe máy ở hà giang chỗ nào giao xe tận nơi",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mình mua đặc sản đà lạt ở chợ đêm rồi, dâu tây với mứt đóng thùng cẩn thận, khách sạn ở gần chợ nên đi bộ về cũng tiện, tối nay muốn đi bộ ra chợ đêm đà lạt có tiện không",
+  "y": "dilai",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bến xe miền đông dịp lễ đông nghẹt, cò mồi chèo kéo khắp nơi, mình sợ bị lừa nên đứng yên một chỗ, lần đầu tự đi xa nên hơi run, muốn hỏi đi đà lạt bằng gì cho an toàn",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "villa ở sapa mình xem trên mạng thấy có bể bơi nước nóng, đi nhóm tám người chắc vui, ăn uống tự nấu cũng được, sân vườn rộng cho trẻ con chạy nhảy, mình muốn hỏi villa sapa một đêm giá sao",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "huế vào mùa mưa dầm dề cả tuần, mình đi công tác nên không đổi lịch được, khách sạn gần sông hương, tối muốn dạo phố đi bộ cho khuây khỏa, trời mưa ở huế mặc gì đi chơi cho khỏi ướt",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "quảng nam sáp nhập nghe nói mất tên tỉnh rồi, mình quê ở hội an, giấy tờ cũ vẫn ghi quảng nam, họ hàng ở quê cũng chưa rõ phải ghi thế nào, giờ về quê ghi địa chỉ sao cho đúng",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "di hue gap mua thi choi gi",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuoc say xe mua o dau o sapa",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tau di hue chay may gio thi toi",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ong gia di da lat co met khong",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tien bac di pq cam bn la du",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cho dem da lat o dau",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "leo thang o ba na co met khong",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "di vung tau bang tau duoc khong",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "lac duong o da lat thi lam sao",
+  "y": "khancap",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "mac ao mua di hue co can khong",
+  "y": "mang",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "di da lat 3 ngay ton bn tien",
+  "y": "chiphi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "từ lào cai sang lai châu đi lại đường nào",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hội an ở đâu yên tĩnh để ngủ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thuê phòng hải phòng một đêm bao nhiêu tiền",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "côn đảo ngủ đâu rẻ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nghệ an mùa đông có lạnh không",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cao bằng tháng giêng có lạnh không",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "cát bà ngủ đâu rẻ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tam đảo trên núi có lạnh không",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bắc ninh quan họ nghe ở đâu",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thanh hóa biển sầm sơn tắm mùa nào đẹp",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "trà vinh ao bà om ở đâu",
+  "y": "didau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bắc kạn ba bể đi thuyền bao nhiêu tiền",
+  "y": "gia",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tân an của long an cũ giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "chợ đồn bắc kạn ăn gì ngon",
+  "y": "angi",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "quảng nam bị xóa sổ khỏi bản đồ rồi à",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà giang còn là tỉnh không hay mất tên rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "kon tum sáp nhập chưa vậy",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bình dương còn không hay mất rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "địa chỉ mới của hội an ghi sao cho đúng",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "long an giờ là tây ninh thật à",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà nam với ninh bình là một rồi hả",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "nghe nói quảng bình mất tên, đồng hới giờ ở đâu",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "trà vinh sáp nhập với ai vậy",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hậu giang mất rồi, vị thanh giờ về đâu",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "tiền giang giờ là đồng tháp thật không",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "bình phước giờ là đồng nai hả trời",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "ninh thuận giờ là khánh hòa thật à",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "thừa thiên huế giờ gọi là huế thôi hả",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "quảng nam giờ thuộc đà nẵng, đi hội an bằng gì",
+  "y": "diden",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "phú yên sáp nhập vào đắk lắk, tuy hòa ngủ đâu rẻ",
+  "y": "odau",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
+ },
+ {
+  "q": "hà giang nay thuộc tuyên quang, đi hà giang mùa nào đẹp",
+  "y": "mua",
+  "ngay": "2026-12-24",
+  "nguon": "chua-dung"
  }
 ]

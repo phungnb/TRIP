@@ -1,14 +1,14 @@
 {
  "ngay": "2026-12-24",
- "mo_hinh": "../../app/ai/ml/v1/y-dinh-2",
+ "mo_hinh": "../../app/ai/ml/v1/y-dinh-3",
  "nguong": 0,
- "nguong_de": 1.01,
- "so_mau": 1787,
+ "nguong_de": 0.9,
+ "so_mau": 1996,
  "thu": {
   "n": 6445,
-  "quy_tac": 87.4,
-  "mo_hinh": 81.4,
-  "ket_hop": 95.4,
+  "quy_tac": 88.4,
+  "mo_hinh": 79.8,
+  "ket_hop": 96.2,
   "sai_nhieu_nhat": [
    [
     "lichtrinh→diden",
@@ -19,33 +19,33 @@
     78
    ],
    [
-    "mua→ngoai_mien",
-    67
-   ],
-   [
     "diden→dilai",
     21
+   ],
+   [
+    "dilai→chatchem",
+    20
    ],
    [
     "didau→angi",
     17
    ],
    [
-    "mua→diden",
+    "mua→khancap",
     15
    ],
    [
-    "mang→angi",
-    14
+    "angi→odau",
+    9
+   ],
+   [
+    "khancap→odau",
+    2
    ]
   ],
   "cau_sai_nhieu": [
    [
     "đi X nên đi xe hay bay  [diden→so_sanh]",
-    67
-   ],
-   [
-    "X có lạnh không  [mua→ngoai_mien]",
     67
    ],
    [
@@ -57,11 +57,15 @@
     20
    ],
    [
+    "X di bo duoc khong  [dilai→chatchem]",
+    20
+   ],
+   [
     "X co cho nao cho tre con choi  [didau→angi]",
     17
    ],
    [
-    "X di dip tet co on khong  [mua→diden]",
+    "X di dip tet co on khong  [mua→khancap]",
     15
    ],
    [
@@ -69,69 +73,77 @@
     15
    ],
    [
-    "di X co can ao am khong  [mang→angi]",
-    14
-   ],
-   [
     "di X nen di xe hay bay  [diden→so_sanh]",
     11
    ],
    [
+    "X hai san an o dau  [angi→odau]",
+    9
+   ],
+   [
     "X di ninh X nao nhanh nhat  [diden→dilai]",
+    1
+   ],
+   [
+    "thuê thuyền ở X một giờ bao nhiêu tiền  [gia→dilai]",
+    1
+   ],
+   [
+    "mất đồ ở X báo ở đâu  [khancap→odau]",
+    1
+   ],
+   [
+    "mat do o X bao o dau  [khancap→odau]",
     1
    ]
   ]
  },
  "cau_that": {
-  "n": 507,
-  "quy_tac": 83.6,
-  "mo_hinh": 96.1,
-  "ket_hop": 94.7,
+  "n": 651,
+  "quy_tac": 76.8,
+  "mo_hinh": 95.2,
+  "ket_hop": 91.9,
   "sai_nhieu_nhat": [
    [
+    "chatchem→dilai",
+    4
+   ],
+   [
+    "didau→odau",
+    4
+   ],
+   [
+    "khancap→odau",
+    3
+   ],
+   [
     "odau→gia",
-    5
+    3
+   ],
+   [
+    "odau→didau",
+    3
    ],
    [
     "gia→diden",
     3
    ],
    [
-    "diden→dilai",
-    2
+    "gia→odau",
+    3
    ],
    [
-    "odau→so_sanh",
-    2
-   ],
-   [
-    "chatchem→dilai",
-    2
-   ],
-   [
-    "didau→odau",
-    1
-   ],
-   [
-    "odau→didau",
-    1
-   ],
-   [
-    "odau→dilai",
-    1
+    "didau→mua",
+    3
    ]
   ],
   "cau_sai_nhieu": [
    [
-    "X phun lửa tối thứ mấy đứng xem ở đâu  [didau→odau]",
+    "trẻ lạc ở chợ đêm X báo ai loa phát thanh ở đâu  [khancap→odau]",
     1
    ],
    [
     "X ks gần biển giá mềm cho gia đình 4 người  [odau→gia]",
-    1
-   ],
-   [
-    "X ở gần sông hương ks nào sạch giá vừa  [odau→gia]",
     1
    ],
    [
@@ -143,10 +155,6 @@
     1
    ],
    [
-    "X ks gần biển giá học sinh sinh viên  [odau→gia]",
-    1
-   ],
-   [
     "X ks trung tâm giá rẻ đi công tác  [odau→gia]",
     1
    ],
@@ -155,11 +163,11 @@
     1
    ],
    [
-    "đi X ở đâu tiện ra sân bay  [odau→dilai]",
+    "X đi metro số 1 được chưa  [dilai→diden]",
     1
    ],
    [
-    "vé xe điện X  [gia→diden]",
+    "đi X ở đâu tiện ra sân bay  [odau→dilai]",
     1
    ],
    [
@@ -171,11 +179,7 @@
     1
    ],
    [
-    "X có chỗ nào chơi miễn phí  [didau→gia]",
-    1
-   ],
-   [
-    "X cách X bao nhiêu km  [diden→gia]",
+    "đi X hai ngày một đêm cả nhà hết bao nhiêu  [chiphi→gia]",
     1
    ],
    [
@@ -183,27 +187,11 @@
     1
    ],
    [
-    "ở X nên chọn homestay hay khách sạn  [odau→so_sanh]",
-    1
-   ],
-   [
     "giá vé xe buýt 109 ra sân bay nội bài  [gia→dilai]",
     1
    ],
    [
-    "đi cáp treo yên tử mất bao nhiêu tiền vé  [gia→chiphi]",
-    1
-   ],
-   [
     "vé xe khách sài gòn X bao nhiêu  [gia→diden]",
-    1
-   ],
-   [
-    "đi X 2 ngày cho 2 người cần bao nhiêu  [chiphi→lichtrinh]",
-    1
-   ],
-   [
-    "đi X 1 ngày nên đi thế nào  [lichtrinh→diden]",
     1
    ],
    [
@@ -215,11 +203,39 @@
     1
    ],
    [
-    "đi tour giá rẻ có bị bỏ rơi không  [chatchem→gia]",
+    "đặt phòng qua mạng bị hủy sát ngày thì sao  [chatchem→odau]",
     1
    ],
    [
-    "đặt phòng qua mạng bị hủy sát ngày thì sao  [chatchem→odau]",
+    "cò vé ở ga tàu có đáng tin không  [chatchem→diden]",
+    1
+   ],
+   [
+    "X có chỗ nào tắm bùn  [didau→odau]",
+    1
+   ],
+   [
+    "giá vé cáp treo bà nà hôm nay bao nhiêu vậy  [gia→ngoai_mien]",
+    1
+   ],
+   [
+    "cân thiếu ở chợ X có phổ biến không mua dâu ở đâu chuẩn  [angi→chatchem]",
+    1
+   ],
+   [
+    "sợ mất đồ khi tắm biển X thì gửi ở đâu  [chatchem→khancap]",
+    1
+   ],
+   [
+    "villa ở X giá bao nhiêu một đêm  [gia→odau]",
+    1
+   ],
+   [
+    "ở X bao lâu thì chơi hết các điểm  [lichtrinh→diden]",
+    1
+   ],
+   [
+    "vé tàu đi X bao nhiêu một vé ghế mềm  [gia→diden]",
     1
    ]
   ]
