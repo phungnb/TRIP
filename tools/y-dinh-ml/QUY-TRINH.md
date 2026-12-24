@@ -150,6 +150,10 @@ Sửa quy tắc chính:
 
 Lỗi còn nhiều nhất ở nửa kiểm: câu ngoài phạm vi (app chưa nhận ra), hỏi giá 1 thứ bị coi là tổng chi phí, câu hỏi vòng không có từ khóa (K4).
 
+## Vòng tự học theo lịch
+
+Chạy theo lịch 2 lần/ngày; mỗi lần mở PR, đủ cổng và CI xanh thì tự gộp. Các bước và cổng ở `VONG-TU-DONG.md`.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
