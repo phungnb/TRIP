@@ -150,9 +150,9 @@ Sửa quy tắc chính:
 
 Lỗi còn nhiều nhất ở nửa kiểm: câu ngoài phạm vi (app chưa nhận ra), hỏi giá 1 thứ bị coi là tổng chi phí, câu hỏi vòng không có từ khóa (K4).
 
-## Vòng tự học hằng tuần
+## Vòng tự học theo lịch
 
-Chạy theo lịch, các bước và cổng ở `VONG-TU-DONG.md`. Phiên theo lịch chỉ mở PR, không tự gộp.
+Chạy theo lịch 2 lần/ngày, dồn vào một PR cuộn; các bước và cổng ở `VONG-TU-DONG.md`. Phiên theo lịch không tự gộp.
 
 ## Theo dõi sau khi đưa lên
 
