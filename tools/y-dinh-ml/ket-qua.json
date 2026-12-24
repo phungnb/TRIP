@@ -3,7 +3,7 @@
  "mo_hinh": "../../app/ai/ml/v1/y-dinh-3",
  "nguong": 0,
  "nguong_de": 0.9,
- "so_mau": 1996,
+ "so_mau": 2165,
  "thu": {
   "n": 6445,
   "quy_tac": 88.4,
@@ -99,29 +99,29 @@
   ]
  },
  "cau_that": {
-  "n": 651,
-  "quy_tac": 76.8,
-  "mo_hinh": 95.2,
-  "ket_hop": 91.9,
+  "n": 777,
+  "quy_tac": 79.3,
+  "mo_hinh": 92.4,
+  "ket_hop": 92.1,
   "sai_nhieu_nhat": [
+   [
+    "didau→odau",
+    5
+   ],
+   [
+    "odau→didau",
+    5
+   ],
    [
     "chatchem→dilai",
     4
    ],
    [
-    "didau→odau",
+    "gia→odau",
     4
    ],
    [
-    "khancap→odau",
-    3
-   ],
-   [
     "odau→gia",
-    3
-   ],
-   [
-    "odau→didau",
     3
    ],
    [
@@ -129,15 +129,19 @@
     3
    ],
    [
-    "gia→odau",
+    "didau→mua",
     3
    ],
    [
-    "didau→mua",
-    3
+    "khancap→odau",
+    2
    ]
   ],
   "cau_sai_nhieu": [
+   [
+    "X phun lửa tối thứ mấy đứng xem ở đâu  [didau→odau]",
+    1
+   ],
    [
     "trẻ lạc ở chợ đêm X báo ai loa phát thanh ở đâu  [khancap→odau]",
     1
@@ -171,15 +175,15 @@
     1
    ],
    [
+    "bị trật chân khi trekking ở X  [khancap→chatchem]",
+    1
+   ],
+   [
     "đi gia đình ở X nên chọn khu nào  [odau→so_sanh]",
     1
    ],
    [
     "giá vé tàu cao tốc sài gòn X  [gia→diden]",
-    1
-   ],
-   [
-    "đi X hai ngày một đêm cả nhà hết bao nhiêu  [chiphi→gia]",
     1
    ],
    [
@@ -232,10 +236,6 @@
    ],
    [
     "ở X bao lâu thì chơi hết các điểm  [lichtrinh→diden]",
-    1
-   ],
-   [
-    "vé tàu đi X bao nhiêu một vé ghế mềm  [gia→diden]",
     1
    ]
   ]

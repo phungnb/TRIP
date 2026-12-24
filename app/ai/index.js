@@ -20,13 +20,19 @@
     /* "tour ... khởi hành từ Sài Gòn": nơi hỏi là phần trước */
     m = q.match(/^(.*?)[\s,]+(?:khởi hành|xuất phát|khoi hanh|xuat phat)\s+(?:từ|tu)\s+(.{2,40}?)(?:\s+(?:ngày|ngay|lúc|luc)\b.*)?$/i);
     if (m && isFrom(m[2])) return m[1].trim();
+    /* "mình ở Bình Dương, muốn lên Đà Lạt nên đi xe gì": nơi cần trả lời là Đà Lạt */
+    m = q.match(/(?:^|\s)(?:ở|o|tại|tai)\s+([^,]{2,30}?)[\s,]+(?:muốn|muon|định|dinh|tính|tinh)\s+((?:đi|di|tới|toi|đến|den|ra|vào|vao|lên|len|xuống|xuong|về|ve|qua)\s+.+)$/i);
+    if (m && isFrom(m[1]) && isFrom(m[2])) return m[2].trim();
     return q;
   }
   function outOfDomain(I, q) {
     var f = A.fold(q);
+    /* "mua vé số", "visa mất bao lâu": "mua" không phải "mưa", "bao" không phải "bão" */
+    var ft = f.replace(/\bbao (nhieu|lau|xa|gio)\b/g, " ").replace(/\bmua (ve|dat|nha|lo|manh|can|may)\b/g, " ");
+    if (A.marked(q) && !/(^|\s)mưa(\s|$|[?.,!])/i.test(q)) ft = ft.replace(/\bmua\b/g, " ");
     var E = entOf(q), ar = E.area, pv = E.prov && E.prov.prov;
-    var topic = /\b(tim viec|viec lam|ban nha|mua nha|mua dat|ban dat|hoc lai xe|sua dien thoai|ship hang|gui hang|lam ho chieu)\b/.test(f) ? "offtopic" : /\b(so dien thoai|sdt|so dt|hotline)\b/.test(f) ? "phone" : /\b(may gio chay|lich chay|gio xe chay)\b/.test(f) ? "xe" : /\bphao hoa\b/.test(f) ? "event" :
-      /\b(thoi tiet|troi|du bao|mua|suong mu|nang|lanh|ret|nong|bao)\b/.test(f) && !/\bgia\b/.test(f) ? "weather" : /\b(dat|book)\b/.test(f) && !/\b(ma giam gia|voucher)\b/.test(f) ? "booking" :
+    var topic = /\b(tim viec|viec lam|ban nha|mua nha|mua dat|ban dat|hoc lai xe|sua dien thoai|ship hang|gui hang|lam ho chieu|visa|dai han|dat nen|ve so (kien thiet|trung|vietlott|o dau)|thue nha (nguyen can|theo thang)|nha tro|thue tro|tuyen (dung|nhan vien|cong nhan)|(di|ra|du lich) nuoc ngoai)\b/.test(f) ? "offtopic" : /\b(so dien thoai|sdt|so dt|hotline)\b/.test(f) ? "phone" : /\b(may gio chay|lich chay|gio xe chay)\b/.test(f) ? "xe" : /\bphao hoa\b/.test(f) ? "event" :
+      /\b(thoi tiet|troi|du bao|mua|suong mu|nang|lanh|ret|nong|bao)\b/.test(ft) && !/\bgia\b/.test(f) ? "weather" : /\b(dat|book)\b/.test(f) && !/\b(ma giam gia|voucher)\b/.test(f) ? "booking" :
       /\b(hom nay|bay gio|luc nay)\b/.test(f) && /\bgia\b/.test(f) ? "pricenow" : "offtopic";
     var WHAT = { weather: "thời tiết theo ngày", booking: "đặt chỗ hộ", phone: "số điện thoại của từng cơ sở (app không ghi số để tránh sai)", xe: "giờ chạy của từng nhà xe", event: "lịch sự kiện, pháo hoa theo năm", pricenow: "giá theo thời điểm hiện tại", offtopic: "câu hỏi ngoài du lịch trong nước" };
     if (topic === "offtopic") ar = pv = null;
@@ -37,7 +43,7 @@
     if (I.intent === "ngoai_mien") return outOfDomain(I, q);
     var E = ctxEnt || entOf(q);
     /* vé máy bay theo ngày cụ thể: không có trong dữ liệu */
-    if (/\b(ngay \d{1,2}|\d{1,2} \d{1,2}|thang \d{1,2} nam)\b/.test(f) && I.mode === "bay" && /\b(gia|ve|bao nhieu)\b/.test(f))
+    if (/\b(ngay \d{1,2}|\d{1,2} \d{1,2}|thang \d{1,2} nam)\b/.test(f) && I.mode === "bay" && I.intent !== "lichtrinh" && /\b(gia|ve|bao nhieu)\b/.test(f))
       return { kind: "fallback", html: A.fallback({ area: E.area, prov: E.prov && E.prov.prov, topic: "flightdate", what: "giá vé máy bay theo ngày cụ thể", asked: q }) };
     if (I.intent === "thuoc_tinh") {
       /* địa danh, món có tên chứa tên tỉnh khác (Viện Hải dương học, Phố đi bộ Nguyễn Huệ): trả tỉnh của mục đó */
@@ -243,6 +249,8 @@
         }
       }
     }
+    /* "resort nào có bãi biển riêng ở Phú Yên": hỏi chỗ ngủ ở 1 nơi đã nêu, không phải hỏi bãi biển nào đẹp */
+    if (gy && I.intent === "odau" && /\b(khach san|homestay|resort|villa) nao\b/.test(f) && gy.trong) gy = null;
     if (!res && gy) { var gyh = A.answerGoiY(q, gy); if (gyh) res = { kind: "goiy", html: gyh, ent: gy.trong ? (gy.trong.a ? { area: gy.trong.a.id, prov: gy.trong.a.prov } : { prov: gy.trong.p.id }) : null }; }
     /* câu nêu đích danh 1 quán, chỗ ở, điểm nhỏ mà app chưa có trang, nhưng kho học có (ai/kho-them.js) */
     if (!res) { var kt = A.khoThem(qd), tq = I.mode || I.intent === "diden" ? null : A.tuyenOf(qd);

@@ -154,6 +154,28 @@ Lỗi còn nhiều nhất ở nửa kiểm: câu ngoài phạm vi (app chưa nh�
 
 Chạy theo lịch 2 lần/ngày; mỗi lần mở PR, đủ cổng và CI xanh thì tự gộp. Các bước và cổng ở `VONG-TU-DONG.md`.
 
+### Vòng tự học 2026-12-24 (07h UTC)
+
+350 câu mới do Gemini đặt (gemini-3.5-flash-lite; gemini-pro-latest và gemini-4-hydrogen không trả được câu nào). Soát từng câu: bỏ cờ nhập nhằng 48 câu chỉ có 1 ý rõ, sửa nhãn 6 câu, thêm cờ nhập nhằng 12 câu. Còn 316 câu: `dot/2026-12-24-07-tu-hoc-hoc.json` 162, `-kiem.json` 154.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (154) | 73,4% | 78,6% |
+| Nửa học mới (162) | 77,2% | 91,4% |
+| Bộ Gemini, cả 350 câu | 70,0% | 74,3% |
+| kho-kiem (152) | 55,3% | 56,6% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 93,1 / 87,7 / 86,9% | 93,8 / 87,7 / 88,5% |
+
+Phần tăng ở nửa kiểm đến từ quy tắc; dạy lại lớp đầu ra không thêm điểm nào (78,6% cả hai).
+
+Quy tắc:
+- Câu nhiều vế: vế cuối mở đầu bằng "mà", "với lại", "tới nơi", "lên đó"... thì lấy ý vế cuối; kể dài (từ 25 chữ) rồi hỏi thì lấy câu cuối; vế phủ định nhận thêm "ko", "k", "bỏ qua", "dẹp vụ/chuyện".
+- Ngoài phạm vi: vé số, đi nước ngoài, tuyển dụng, nhà trọ sinh viên, thuê nhà nguyên căn/theo tháng.
+- "từ trung tâm ra ..." là đi lại; "đi xe gì về/lên ..." là đi đến; "khách sạn/homestay/resort nào" là chỗ ngủ; "tháng mấy ... không bị mưa" là mùa; "chống say sóng" là mang đồ; "tốn mấy củ" là chi phí; "X giờ ở đâu" (gõ có dấu) là tỉnh mới.
+- Câu trả lời (`app/ai/index.js`): "mua vé số", "visa mất bao lâu" không còn bị trả lời như hỏi thời tiết; "ở A, muốn lên B" trả lời theo B; hỏi lịch trình có nhắc sân bay không còn rơi vào "giá vé máy bay theo ngày".
+
+Biết mà không sửa: hỏi giá thuê xe máy, giá vé máy bay/tàu bị chấm sai nhãn (`dilai`, `diden` thay vì `gia`), nhưng câu trả lời hiện tại có đúng bảng giá; ép về nhãn `gia` thì mất bảng giá đó. Nên sửa cách chấm trong `cham-dot.mjs`, không sửa app.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
