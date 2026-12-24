@@ -44,10 +44,16 @@ Từ gốc repo, nhánh mới `tro-ly-tu-hoc-<yyyy-mm-dd>-<hh>` tạo từ `main
     - Trước khi commit: `git checkout tests/hypotheses/ket-qua-bank.csv`; xoá `tools/buitrip-ai/__pycache__`, `tools/hoi-gemini/ra` và `tools/y-dinh-ml/checkpoints`.
     - Nếu sửa `app/` thì tăng `VER` trong `app/sw.js`.
     - Mở PR vào `main`. Đầu PR là bảng trước/sau: nửa kiểm mới, bộ Gemini, các bộ kiểm cũ, npm test; rồi các câu đã sửa nhãn; rồi rủi ro lớn nhất.
-12. **Tự gộp.** Đợi check-runs của commit đầu PR (`gh api repos/phungnb/TRIP/commits/<sha>/check-runs`, hỏi lại mỗi 60 giây, tối đa 30 phút).
+12. **Tự duyệt như người duyệt PR** (bắt buộc trước khi gộp; ghi kết quả vào một mục "Tự duyệt" trong mô tả PR):
+    - Đọc toàn bộ `git diff origin/main` của `app/`. Mỗi regex thêm vào `y-dinh.js` phải thử ngược: tìm trong `tests/hypotheses` và `dot/` 5 câu có chứa từ đó mà nhãn khác, chấm lại. Regex làm sai câu nào thì bỏ hoặc thu hẹp.
+    - Lấy ngẫu nhiên 30 câu đã gán nhãn của vòng này, tự đọc lại từng câu như người lạ: nhãn có đúng ý người hỏi không. Sai từ 3 câu trở lên thì soát lại cả đợt.
+    - Kiểm không có giá, giờ, số điện thoại, tọa độ, Bình Ba, Bình Hưng, khóa hay chuỗi kết nối trong diff (`git diff origin/main | grep -niE "binh ba|binh hung|bình ba|bình hưng|AIza|postgres://"`).
+    - Đọc lại câu trả lời thật của trợ lý cho 10 câu nửa kiểm vừa chuyển từ sai sang đúng: câu trả lời phải dùng được, không chỉ đúng nhãn.
+    - Có điểm nào chưa ổn thì sửa rồi chạy lại bước 9–10. Sửa không được thì không gộp.
+13. **Tự gộp.** Đợi check-runs của commit đầu PR (`gh api repos/phungnb/TRIP/commits/<sha>/check-runs`, hỏi lại mỗi 60 giây, tối đa 30 phút).
     - `kiem-tra` và `sinh-gon` đều success: `gh api -X PUT repos/phungnb/TRIP/pulls/<n>/merge -f sha=<sha> -f merge_method=squash`.
     - Một check failure: đọc log, sửa nếu là lỗi của vòng này rồi push (tối đa 2 lần). Không sửa được thì để PR mở, ghi lý do, không gộp.
     - Không bao giờ tắt, bỏ qua test để cho xanh; không force-push.
-13. **Sau khi gộp.** Đợi 3 phút, `curl -s https://buitrip.com/sw.js | head -3` phải thấy `VER` mới (nếu vòng này sửa app). Không thấy thì ghi vào PR đã gộp; không tự hoàn tác.
+14. **Sau khi gộp.** Đợi 3 phút, `curl -s https://buitrip.com/sw.js | head -3` phải thấy `VER` mới (nếu vòng này sửa app). Không thấy thì ghi vào PR đã gộp; không tự hoàn tác.
 
 Ghi chú: mục bank 2 trong bộ thử phụ thuộc tốc độ máy (>100 ms là SAI), thỉnh thoảng 955/956 dao động; đó không phải tụt.
