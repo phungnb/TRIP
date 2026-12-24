@@ -9,7 +9,7 @@ import { DIR } from "./du-lieu.mjs";
 const L = JSON.parse(fs.readFileSync(path.resolve(process.argv[2]), "utf8")), inSai = process.argv.includes("--sai");
 const W = moi().W, A = W.BTAI, dau = JSON.parse(fs.readFileSync(path.join(DIR, "../../app/ai/ml/dau.json"), "utf8"));
 env.localModelPath = path.join(DIR, "../../app/ai/ml/v1/"); env.allowRemoteModels = false;
-const f = await pipeline("feature-extraction", "y-dinh-2", { dtype: "q8" });
+const f = await pipeline("feature-extraction", process.env.BT_MH || "y-dinh-3", { dtype: "q8" });
 const DOI = { hub: "diden", ngoai_mien: "ngoai" }; /* mua_mua (trú mưa) khác mua (mùa đẹp); thẻ đảo (kind isle) chỉ trả cách ra đảo = diden */
 const tk = {}; let dung = 0; const sai = [];
 for (const x of L) {

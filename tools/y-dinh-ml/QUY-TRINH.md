@@ -121,13 +121,34 @@ SetFit một mình (91,2%) hơn cả cách kết hợp app đang dùng (81,5% tr
 
 Cho đè ở mọi ý (kể cả câu quy tắc xếp ngoài miền) được 90,5% nhưng làm câu ngoài dữ liệu tụt 20 -> 13 và diễn đàn ra 1 CHẶN, nên chỉ cho đè khi quy tắc đã ra 1 trong 13 ý (`Y_ML` trong `app/ai/index.js`).
 
-Mô hình mới ở `app/ai/ml/v1/y-dinh-2/` (thư mục mới để trình duyệt không dùng bản cũ trong bộ nhớ đệm), 30 MB như cũ.
+Mô hình vòng 3 ở `app/ai/ml/v1/y-dinh-2/` (vòng 4 thay bằng `y-dinh-3`) (thư mục mới để trình duyệt không dùng bản cũ trong bộ nhớ đệm), 30 MB như cũ.
 
 **Dạy lại thân mô hình (SetFit)** — làm khi đã thêm nhiều câu thật (vd ≥ 100 câu mới), không cần mỗi lần:
 1. `pip install setfit scikit-learn onnx onnxruntime` (torch từ PyPI chạy được trên CPU).
 2. `node xuat-du-lieu.mjs` rồi `python thu-setfit.py 48` (đo, ghi `ra/setfit-than`; khoảng 7 phút trên 4 nhân khi máy rảnh).
 3. `python cat-tu-vung.py ra/setfit-than ../../app/ai/ml/v1/y-dinh-<số mới>`, chép `tokenizer_config.json` và `special_tokens_map.json` từ thư mục mô hình cũ, đổi tên thư mục trong `app/ai/y-dinh-ml.js`, `cham-dot.mjs`, `day.mjs`, `doan-truoc.mjs`, `tests/y-dinh-ml.mjs`.
 4. `node day.mjs`, rồi `node dua-len.mjs` như thường lệ.
+
+### Vòng 4 (24/12/2026): câu hóc búa do AI khác đặt
+
+- Bộ chính: 354 câu theo đề `/mnt/project-files/nhiem-vu/hoi-hoc-bua-tro-ly.md` (10 kiểu gài K1–K10), tệp `dot/2026-12-24-kho-goc.json`, báo cáo `dot/2026-12-24-kho-bao-cao.md`. Soát nhãn: bỏ 44 câu nhập nhằng (31 người đặt tự đánh dấu + 13 câu việc thực tế như đổi tiền, ATM, sửa xe). Còn 310 câu, chia đôi theo kiểu: `kho-hoc.json` 158, `kho-kiem.json` 152.
+- Bộ kiểm độc lập: 350 câu do Gemini CLI đặt cùng đề (`dot/2026-12-24-gemini-kiem.json`; gemini-4-hydrogen hết hạn mức ngày sau 3 kiểu, 7 kiểu còn lại do gemini-3.5-flash-lite). Chỉ chấm 240 câu không nhập nhằng; nhãn Gemini chưa soát từng câu.
+
+| | Nửa học | Nửa kiểm | Bộ Gemini (240) | 390 câu kiểm 3 vòng trước |
+|---|---|---|---|---|
+| Bản đang chạy | 23,4% | 25,0% | 68,8% | 89,5% |
+| Sửa quy tắc từ nửa học | 69,6% | 49,3% | 73,8% | |
+| Thêm dạy lại lớp đầu ra | 71,5% | 52,0% | | 89,7% |
+| Thêm dạy lại thân SetFit (`v1/y-dinh-3`) | | 55,3% | 75,0% | 89,2% |
+
+Sửa quy tắc chính:
+- Câu nhiều vế (`A.cacVe`): tách theo dấu câu và "nhưng"; bỏ vế phủ định (`VE_BO`: không hỏi, không cần, không lo, biết rồi, đừng nói…); lấy ý của vế còn lại gần cuối nhất. Khi có từ 2 vế là câu hỏi ("ăn gì, chơi ở đâu") thì giữ cách cũ (ý đứng trước).
+- Viết tắt: thag, sb, bv, lt, homstay, gplx, "j" (gì).
+- Ngoài phạm vi: thuê dài hạn, xin việc, tạm trú, cắt tóc, bán online, học bơi, đăng kiểm, thị thực, đặt tiệc, bán lại, học lái, đất nền, biển số. Bỏ "đặt bàn" (hỏi quán ăn).
+- Tỉnh cũ: mất tên, xóa sổ, giờ gọi là, giờ về đâu, địa chỉ mới, "giờ là X thật/hả".
+- "X có lạnh không" không còn bị coi là hỏi thời tiết hôm nay. "Mưa thì mặc gì" là mang đồ.
+
+Lỗi còn nhiều nhất ở nửa kiểm: câu ngoài phạm vi (app chưa nhận ra), hỏi giá 1 thứ bị coi là tổng chi phí, câu hỏi vòng không có từ khóa (K4).
 
 ## Theo dõi sau khi đưa lên
 

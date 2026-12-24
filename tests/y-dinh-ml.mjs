@@ -11,7 +11,7 @@ import { APP } from "./nap-du-lieu.mjs";
 import { napAI, napTimKiem, chu } from "./nap-ai.mjs";
 let loi = 0; const sai = m => { loi++; console.log("  SAI " + m); };
 const ML = path.join(APP, "ai/ml");
-for (const f of ["dau.json", "v1/transformers.min.js", "v1/ort-wasm-simd-threaded.jsep.mjs", "v1/ort-wasm-simd-threaded.jsep.wasm", "v1/y-dinh-2/tokenizer.json", "v1/y-dinh-2/config.json", "v1/y-dinh-2/onnx/model_quantized.onnx"])
+for (const f of ["dau.json", "v1/transformers.min.js", "v1/ort-wasm-simd-threaded.jsep.mjs", "v1/ort-wasm-simd-threaded.jsep.wasm", "v1/y-dinh-3/tokenizer.json", "v1/y-dinh-3/config.json", "v1/y-dinh-3/onnx/model_quantized.onnx"])
   if (!fs.existsSync(path.join(ML, f))) sai("thiếu ai/ml/" + f);
 const dau = JSON.parse(fs.readFileSync(path.join(ML, "dau.json"), "utf8"));
 if (!Array.isArray(dau.nhan) || dau.W.length !== dau.nhan.length || dau.W[0].length !== 385) sai("dau.json sai dạng");

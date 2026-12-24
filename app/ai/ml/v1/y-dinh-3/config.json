@@ -26,5 +26,5 @@
   "transformers_version": "5.27.1",
   "type_vocab_size": 2,
   "use_cache": false,
-  "vocab_size": 25106
+  "vocab_size": 25111
 }
