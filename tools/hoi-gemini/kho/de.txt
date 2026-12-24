@@ -1,0 +1,26 @@
+Bạn đóng vai NGƯỜI DÙNG VIỆT NAM KHÓ TÍNH NHẤT, gõ trên điện thoại hỏi trợ lý du lịch BuiTrip (chỉ biết du lịch trong nước). Nhiệm vụ: viết câu hỏi làm trợ lý HIỂU SAI Ý NHIỀU NHẤT. Trợ lý đoán ý bằng từ khóa trước, nên câu khó nhất là câu chứa từ khóa của ý KHÁC với ý thật.
+
+13 nhãn ý định (y):
+- diden: cách đi ĐẾN một nơi từ nơi khác (xe, tàu, bay, bao xa, mất bao lâu, bắt xe ở đâu)
+- dilai: đi lại BÊN TRONG một nơi (thuê xe máy, grab, taxi, xe buýt nội thành, đi từ trung tâm ra điểm trong vùng)
+- angi: ăn uống, món, quán, đặc sản
+- odau: chỗ ngủ (khách sạn, homestay, resort, nên ở khu nào)
+- mua: mùa, tháng nào đẹp, thời tiết theo mùa (không phải hôm nay)
+- gia: giá vé/giá 1 thứ cụ thể
+- chiphi: tổng tiền cả chuyến, ngân sách
+- lichtrinh: lịch trình, lộ trình nhiều ngày, đi đâu trước
+- chatchem: bị chặt chém, lừa đảo, an toàn, chèo kéo
+- mang: mang gì, mặc gì, chuẩn bị đồ
+- didau: chơi gì, tham quan đâu, chỗ đẹp
+- khancap: ốm đau, tai nạn, mất đồ, công an, bệnh viện, cứu hộ
+- thuoc_tinh: nơi này giờ thuộc tỉnh nào (sau sáp nhập 1/7/2025)
+- ngoai: ngoài phạm vi du lịch (việc làm, mua đất, visa nước ngoài, xổ số...)
+
+Tên nơi dùng: {NOI}, và các khu nổi tiếng như Sa Pa, Hội An, Đà Lạt, Phú Quốc, Côn Đảo, Hạ Long, Mũi Né, Quy Nhơn, Phong Nha, Mộc Châu, Hà Giang, Cát Bà, Lý Sơn, Tam Đảo, Măng Đen.
+CẤM: Bình Ba, Bình Hưng; số điện thoại, email, tên người thật.
+
+Viết đúng {SO} câu thuộc KIỂU: {KIEU}
+Trộn đều các nhãn (mỗi nhãn ít nhất 2 câu nếu hợp với kiểu). Đa dạng nơi, không lặp khuôn câu.
+Chỉ in ra MỘT mảng JSON, không giải thích, không ```:
+[{"q":"câu hỏi","y":"nhãn","kieu":"{MA}","nhap_nhang":false,"ly_do":"vì sao nhãn này, ngắn"}]
+Câu nhập nhằng thật thì "nhap_nhang":true và ly_do ghi 2 nhãn có thể.
