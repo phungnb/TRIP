@@ -87,6 +87,28 @@ Cách làm để biết học có thật hay chỉ thuộc bài: đặt câu h�
 
 Kết luận: dạy mô hình gần như không đổi gì vì mô hình chỉ lấp chỗ quy tắc bỏ trống; phần tăng thật đến từ sửa quy tắc, và trên câu chưa thấy chỉ tăng 2,3 điểm (3 câu). Nửa học tăng nhiều hơn hẳn nửa kiểm nghĩa là phần lớn là thuộc câu, chưa phải hiểu cách hỏi. Lỗi lặp lại nhiều nhất ở nửa kiểm (dành cho vòng sau): "ở X đi tới Y trong vùng bằng gì" bị hiểu là đi đến X (4 câu), "X giờ thuộc đâu/là Y hả" (3 câu).
 
+### Vòng 2 (24/12/2026)
+
+260 câu mới (`dot/2026-12-24-tu-hoc-2-{hoc,kiem}.json`), dồn nhiều vào 2 lỗi lặp của vòng 1 ("ở X đi Y bằng gì", "X giờ thuộc đâu").
+
+| | Nửa học | Nửa kiểm |
+|---|---|---|
+| Trước | 80,0% | 73,8% |
+| Sửa quy tắc từ nửa học | 96,9% | 80,8% |
+| Thêm dạy mô hình | 96,9% | 82,3% |
+| Chặn mô hình đoán "khẩn cấp" khi tin < 0,4 | 96,9% | 81,5% |
+
+Chặn khẩn cấp: mô hình đoán "Hoi An floating lanterns" là khẩn cấp (tin 0,17) làm câu diễn đàn ra thẻ số khẩn cấp. Đổi 1 câu nửa kiểm lấy an toàn.
+
+**Thử SetFit** (huggingface/setfit: tinh chỉnh cả thân e5 bằng cặp câu, 48 mẫu câu mỗi ý + câu thật, 1 lượt, 35 phút trên 4 nhân CPU). Chỉ mô hình, không quy tắc, trên 260 câu nửa kiểm của 2 vòng:
+
+| | Nửa kiểm 2 vòng | Câu thử mẫu (6445) |
+|---|---|---|
+| Thân đóng băng + đầu phân loại (như app) | 84,6% | 81,2% |
+| SetFit | 91,2% | 82,9% |
+
+SetFit một mình (91,2%) hơn cả cách kết hợp app đang dùng (81,5% trên nửa kiểm vòng 2), vì phần lớn lỗi là quy tắc bắt nhầm. Chưa đưa vào app: cần xuất ONNX, cắt từ vựng, lượng tử q8 rồi đo lại cổng; và phải cho mô hình đè quy tắc khi chắc, việc này phải đo lại toàn bộ bộ thử.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

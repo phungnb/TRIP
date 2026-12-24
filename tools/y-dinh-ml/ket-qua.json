@@ -1,13 +1,13 @@
 {
- "ngay": "2026-12-23",
+ "ngay": "2026-12-24",
  "mo_hinh": "../../app/ai/ml/v1/y-dinh",
  "nguong": 0,
  "nguong_de": 1.01,
- "so_mau": 1487,
+ "so_mau": 1669,
  "thu": {
   "n": 6445,
   "quy_tac": 87.4,
-  "mo_hinh": 76.8,
+  "mo_hinh": 79.2,
   "ket_hop": 94.4,
   "sai_nhieu_nhat": [
    [
@@ -83,14 +83,18 @@
   ]
  },
  "cau_that": {
-  "n": 247,
-  "quy_tac": 89.9,
-  "mo_hinh": 89.9,
-  "ket_hop": 96,
+  "n": 377,
+  "quy_tac": 88.3,
+  "mo_hinh": 90.5,
+  "ket_hop": 96.3,
   "sai_nhieu_nhat": [
    [
     "odau→gia",
     5
+   ],
+   [
+    "gia→diden",
+    2
    ],
    [
     "didau→odau",
@@ -109,7 +113,11 @@
     1
    ],
    [
-    "gia→diden",
+    "odau→so_sanh",
+    1
+   ],
+   [
+    "odau→diden",
     1
    ]
   ],
@@ -152,6 +160,22 @@
    ],
    [
     "vé xe điện X  [gia→diden]",
+    1
+   ],
+   [
+    "đi gia đình ở X nên chọn khu nào  [odau→so_sanh]",
+    1
+   ],
+   [
+    "đi X ở gần X có tiện không  [odau→diden]",
+    1
+   ],
+   [
+    "giá vé tàu cao tốc sài gòn X  [gia→diden]",
+    1
+   ],
+   [
+    "X có chỗ nào chơi miễn phí  [didau→gia]",
     1
    ]
   ]
