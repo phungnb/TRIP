@@ -195,15 +195,20 @@
       var tail = q.slice(hm.end), ti = A.findItem(A.rest(tail), { kinds: ["place", "dish"] });
       if (ti && ti.s >= 80 && !ti.ambiguous) q = tail;
     }
+    /* cùng cách đó cho câu kể dài hoặc có vế "không hỏi": vế cần hỏi có nêu đích danh 1 địa danh, món ("..., rồi cái vé cáp treo Fansipan
+       bao nhiêu") thì chỉ trả lời vế đó, không để tháng, nơi nhắc ở phần kể kéo sang nhánh gợi ý */
+    var tt = A.trongTam(q), tach = tt !== q;
+    if (tach) { var tv = A.findItem(A.rest(tt), { kinds: ["place", "dish"] }); if (tv && tv.s >= 80 && !tv.ambiguous && A.has(A.fold(tt), A.fold(tv.best.x.name.split(" (")[0].split(" — ")[0]))) q = tt; }
     var I = { q: q, intent: A.intentOf(q), want: A.wantOf(q), mode: A.modeOf(q), from: A.fromOf(q), days: A.daysOf(q), budget: A.budgetOf(q) };
     /* Ý định do mô hình học máy đoán (ai/y-dinh-ml.js, chỉ có khi mô hình đã tải xong trên máy). Chỉ dùng khi quy tắc không ra
        ý định, hoặc khi mô hình rất chắc (≥ nguong_de); không bao giờ đổi tên nơi, số liệu: phần trả lời vẫn lấy từ dữ liệu. */
     /* khẩn cấp do mô hình đoán phải tin ≥ 0,4: đoán sai ra thẻ số khẩn cấp cho câu "Hoi An floating lanterns" (p 0,17) là sai nặng */
     /* người dùng đã sửa ý định của cách hỏi này trên máy này (nút "Chưa đúng") thì theo người dùng, đè cả quy tắc */
     /* mô hình chỉ được đè khi quy tắc ra 1 trong 13 ý nó biết; câu ngoài miền, so sánh, trú mưa... giữ nguyên quy tắc */
+    /* quy tắc đã tách được vế cần hỏi thì giữ quy tắc: mô hình đọc cả câu, dễ theo vế kể hoặc vế "không hỏi" */
     var Y_ML = ["diden", "dilai", "angi", "odau", "mua", "gia", "chiphi", "lichtrinh", "chatchem", "mang", "didau", "khancap", "thuoc_tinh"];
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
-    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && Y_ML.indexOf(I.intent) >= 0) && G.y !== I.intent) {
+    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;
@@ -251,6 +256,8 @@
     }
     /* "resort nào có bãi biển riêng ở Phú Yên": hỏi chỗ ngủ ở 1 nơi đã nêu, không phải hỏi bãi biển nào đẹp */
     if (gy && I.intent === "odau" && /\b(khach san|homestay|resort|villa) nao\b/.test(f) && gy.trong) gy = null;
+    /* vế cần hỏi là giá 1 thứ: phần kể có nhắc tháng, tuyết, hoa cũng không trả gợi ý nơi đi */
+    if (gy && tach && !I.intent && I.want.indexOf("price") >= 0) gy = null;
     if (!res && gy) { var gyh = A.answerGoiY(q, gy); if (gyh) res = { kind: "goiy", html: gyh, ent: gy.trong ? (gy.trong.a ? { area: gy.trong.a.id, prov: gy.trong.a.prov } : { prov: gy.trong.p.id }) : null }; }
     /* câu nêu đích danh 1 quán, chỗ ở, điểm nhỏ mà app chưa có trang, nhưng kho học có (ai/kho-them.js) */
     if (!res) { var kt = A.khoThem(qd), tq = I.mode || I.intent === "diden" ? null : A.tuyenOf(qd);
