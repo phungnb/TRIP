@@ -232,6 +232,35 @@ Biết mà chưa sửa:
 - `cham-dot.mjs` tính mọi thẻ đảo là `diden`, nên câu hỏi mùa ở Lý Sơn luôn bị chấm sai dù ý đã đúng (`mua`). "Ngoài lý sơn tháng nào biển êm nhất" có ý đúng nhưng thẻ đảo không in dòng "Mùa"; cần sửa ở `answerIsle` (`tra-loi.js`).
 - Hỏi giá vé xe, vé máy bay, phòng, thuê xe bị chấm sai nhãn `gia`, nhưng trợ lý trả đúng bảng giá ở nơi có dữ liệu (như vòng 24/12 07h).
 
+### Vòng tự học 2026-12-26 (02h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt: K10 (35 câu) bằng gemini-4-hydrogen, 9 kiểu còn lại bằng gemini-3.5-flash-lite; gemini-pro-latest hết hạn mức, gemini-4-hydrogen quá giờ chờ ở các kiểu khác. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 4, bỏ cờ nhập nhằng 86, thêm cờ 12. Còn 310 câu: `dot/2026-12-26-02-tu-hoc-hoc.json` 156, `-kiem.json` 154.
+
+Đã sửa thử quy tắc từ nửa học. Bản sửa **không** được đưa vào app, lưu ở `dot/2026-12-26-02-de-xuat-quy-tac.patch`.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (154) | 84,4% | 84,4% (không tăng: trượt cổng) |
+| Nửa học mới (156) | 78,8% (*) | 92,9% |
+| Bộ Gemini (350) | 76,3% | 77,1% |
+| kho-kiem (152) | 58,6% | 59,9% |
+| tu-hoc-07-kiem 24/12 (154) | 81,8% | 83,1% |
+| tu-hoc-19-kiem 24/12 (149) | 84,6% | 85,2% |
+| tu-hoc-07-kiem 25/12 (147) | 80,3% | 81,6% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,0 / 90,0% | 95,4 / 90,8 / 90,0% |
+
+(*) đo trước khi sửa nhãn của 1 câu nửa học ("thời tiết tháng mấy lạnh nhất để đặt homestay", `odau` thành `mua`).
+
+Vì sao trượt cổng: có lúc nửa kiểm lên 85,1% (thêm 1 câu), nhưng câu đó đúng nhờ từ "danh thắng", từ chỉ có ở nửa kiểm mà không có ở nửa học nào. Người soát nhãn đọc cả 350 câu trước khi viết quy tắc nên từ này đã lộ. Bỏ quy tắc đó thì nửa kiểm đứng yên.
+
+Bài học: soát nhãn xong mới chia đôi thì người sửa quy tắc đã thấy nửa kiểm. Trước khi thêm một từ, phải tìm thấy nó trong một tệp `*-hoc.json`.
+
+Các bộ kiểm cũ cộng lại thêm 11 câu đúng, không câu nào từ đúng thành sai, nhưng bước thử ngược đã đọc các bộ này nên không phải phép đo độc lập. Vòng sau có thể áp bản vá (`git apply`) rồi đo trên nửa kiểm mới của vòng đó; đủ cổng thì đưa lên.
+
+Dạy lại lớp đầu ra: nửa kiểm mới không đổi, hai bộ cũ mỗi bộ thêm 1 câu, câu thử mẫu 96,2% xuống 95,9%. Không dùng. Câu nửa học chưa thêm vào `cau-that.json`.
+
+Biết mà chưa sửa: câu ngoài phạm vi bị từ chối đúng nhưng nêu sai lý do ("mở cửa hàng kinh doanh ... cần thủ tục gì" trả "chưa có thời tiết theo ngày"; hỏi giá đất rẫy trả "chưa có đặt chỗ hộ"). Hỏi giá thuê hướng dẫn viên: app không có dữ liệu, bản vá trả bảng giá vé, vẫn chưa đúng điều cần hỏi.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
