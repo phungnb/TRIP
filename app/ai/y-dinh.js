@@ -2,24 +2,35 @@
    Thêm 1 loại câu hỏi: thêm 1 dòng vào INTENTS (thứ tự là độ ưu tiên) + 1 nhánh trả lời trong tra-loi.js + câu thử trong tests. */
 (function (A) {
   var INTENTS = [
-    ["thuoc_tinh", /\b(nay thuoc|thuoc tinh nao|thuoc tinh gi|thuoc ve tinh|sap nhap vao|nhap vao tinh nao|gio la tinh nao|bay gio la tinh|tinh moi la|tinh moi cua|cua tinh nao|nhap vao dau|truc thuoc|gio thuoc|mat ten|xoa so|gio goi la|gio ve dau|ve dau roi|con khong hay mat|dia chi moi|ghi dia chi|ghi tinh|gio ai quan ly|sap nhap ve tinh nao|sap nhap ve dau|gio gop (voi|vao)|la cua tinh|chia nam xe bay|gio .{2,30} con thuoc|sap nhap doi ten|doi ten (huyen |tinh )+(gi|nao|chua)|(nhap|gop) (ve|sang|vao|voi) tinh (nao|gi)|dia gioi tinh nao|thuoc (khu vuc|vung|dia phuong) nao .{0,10}sap nhap|(gom|nhap|gop|sap nhap) (chung )?(voi|vao|sang|ve) (tinh nao|dau|ai (chua|roi|vay))|gom ve dau|gio doi ten thanh gi|con nguyen (ten )?(khong )?hay (bi )?(chia|xoa|sap nhap)|doi chu (ve|sang) tinh nao|nam (nham )?vao tinh nao|(ve|sang) tinh nao quan ly)\b|\bgio la ([a-z ]{2,25} )?(that|ha|a|that khong)\b|\bnhap vao( [a-z ]{1,30})? (roi|dung khong|chua|phai khong)\b/],
+    ["thuoc_tinh", /\b(nay thuoc|thuoc tinh nao|thuoc tinh gi|thuoc ve tinh|sap nhap vao|nhap vao tinh nao|gio la tinh nao|bay gio la tinh|tinh moi la|tinh moi cua|cua tinh nao|nhap vao dau|truc thuoc|gio thuoc|mat ten|xoa so|gio goi la|gio ve dau|ve dau roi|con khong hay mat|dia chi moi|ghi dia chi|ghi tinh|gio ai quan ly|sap nhap ve tinh nao|sap nhap ve dau|gio gop (voi|vao)|la cua tinh|chia nam xe bay|gio .{2,30} con thuoc|sap nhap doi ten|doi ten (huyen |tinh )+(gi|nao|chua)|(nhap|gop) (ve|sang|vao|voi) tinh (nao|gi)|dia gioi tinh nao|thuoc (khu vuc|vung|dia phuong) nao .{0,10}sap nhap|(gom|nhap|gop|sap nhap) (chung )?(voi|vao|sang|ve) (tinh nao|dau|ai (chua|roi|vay))|gom ve dau|gio doi ten thanh gi|con nguyen (ten )?(khong )?hay (bi )?(chia|xoa|sap nhap)|doi chu (ve|sang) tinh nao|nam (nham )?vao tinh nao|(ve|sang) tinh nao quan ly|gio (no )?(nam )?o (cum )?tinh nao(?! (co|dep|ngon|la))|gio bi chia ve (dau|tinh nao)|sap nhap .{0,60}\bo (cum )?tinh nao)\b|\bgio la ([a-z ]{2,25} )?(that|ha|a|that khong)\b|\bnhap vao( [a-z ]{1,30})? (roi|dung khong|chua|phai khong)\b/],
     ["ngoai_mien", /\b(tim viec|viec lam|ban nha|mua nha|mua dat|ban dat|hoc lai xe|sua dien thoai|ship hang|gui hang|lam ho chieu|dai han|xin viec|tam tru|cat toc|ban online|ship toan quoc|hoc boi|dang kiem|thi thuc|dat tiec|thue loa|ban lai|hoc lai|dat nen|bien so|di nuoc ngoai|ra nuoc ngoai|du lich nuoc ngoai|tuyen dung|tuyen nhan vien|dang tuyen|nha tro (sinh vien|cong nhan)|du hoc(?! sinh)|hoc bong|dang ky ket hon|giay phep (xay dung|kinh doanh)|tuyen (huong dan vien|nhan su|lao dong|le tan|pha che)|sim .{0,20}(han quoc|nhat ban|thai lan|trung quoc|nuoc ngoai)|(kiem|trang trai) .{0,12}hoc phi|thue tro|thue nha (nguyen can|theo thang)|thoi tiet hom nay|hom nay troi|troi hom nay|du bao thoi tiet|ngay mai troi|ty gia (do|usd|ngoai te|hom nay|euro|yen|won|bao nhieu)|ty gia$|chung khoan|bong da|xo so|dat phong giup|dat phong ho|dat ve giup|dat ve ho|book giup|dat giup|viet code|lap trinh|lam bai tho|viet bai tho|giai toan|gia vang|lai suat|ma giam gia|voucher|cach nau|cong thuc nau|ke chuyen|chuyen cuoi|visa|ho chieu nuoc ngoai|may gio chay|lich chay|gio xe chay|lich ban phao hoa|phao hoa nam nay|hotline)\b|\b(hom nay|bay gio|luc nay)\b.*\bgia\b|\bgia\b.*\b(hom nay|bay gio|luc nay)\b|\b(dat|book)\b.*\b(cho minh|cho toi|cho em|giup|ho)\b|\b(so dien thoai|sdt|so dt)\b.*\b(khach san|nha nghi|homestay|resort|nha hang|quan|nha xe|hang xe|hang bay|tour)\b/],
     /* mua bán đất, sang nhượng, đổi ngoại tệ, đi làm nước ngoài, mở quán kinh doanh */
     ["ngoai_mien", /\b(dat (ray|tho cu)|sang nhuong|di lam .{0,10}nuoc ngoai|doi (tien )?(euro|usd|ngoai te|do la|do uc|do my)|doi tien .{2,12} (sang|ra) tien viet)\b|\bmo (quan|nha hang|homestay|khach san|cua hang|tiem)\b.*\b(thu tuc|giay phep)\b/],
+    /* bảo hiểm xã hội, thẻ tín dụng, sang tên sổ đỏ: việc hành chính, ngân hàng */
+    ["ngoai_mien", /\b(bao hiem xa hoi|mua bao hiem y te|mo the tin dung|so do nha dat)\b/],
     /* làm căn cước là việc hành chính; mất căn cước khi đang đi là khẩn cấp */
     ["ngoai_mien", /\b(lam|cap|doi) (the )?(can cuoc|cccd)\b/, /\b(mat (vi|bop|the|do|giay to|can cuoc|cccd)|bi mat|roi|trom|mang)\b/],
     /* "nên chọn khu nào", "nên chọn homestay hay khách sạn": hỏi chỗ ngủ; "tháng 10 so với tháng 3": hỏi mùa; đều không phải so sánh 2 nơi */
     ["odau", /\bnen chon (khu nao|khach san|homestay|resort|nha nghi|cho o)\b/, /\b(an|choi|nhau|chup|lan|ngam|cam trai|tham quan)\b/],
     ["mua", /\bthang \d+ (so voi|hay) thang \d+\b/, /\b(gia|ve|bao nhieu|chi phi|mang|mac|an)\b/],
+    /* "tổng chi phí trọn gói cho chuyến 2 ngày 1 đêm": tổng cả chuyến, dù có "1 đêm" */
+    ["chiphi", /\btong (chi phi|ngan sach|thiet hai)\b/, /\b(ve vao|ve tham quan|cap treo|gia ve)\b/],
+    /* "2 ngày thì chia cung đường, chia thời gian tham quan thế nào": lịch trình */
+    ["lichtrinh", /\bchia (cung duong|thoi gian)\b/],
     ["so_sanh", /\b(so sanh|so voi|khac gi|khac nhau|nen chon|chon .{2,30} hay|nen di .{2,30} hay|khac .{2,40} (nhu )?the nao)\b|\bvs\b(?!.*\b(cheo keo|chat chem|lua dao)\b)/],
     /* "thuê thuyền một giờ bao nhiêu tiền", "vé thuyền bao nhiêu một người": giá 1 thứ, không phải chi phí chuyến (đợt hỏi thử 23/12) */
     /* "giá phòng khách sạn hết bao nhiêu tiền": để dưới cùng nhánh chỗ ở trả giá từng nơi, trừ khi hỏi tổng cả chuyến */
     ["chiphi", /\b(chiphi|bao nhieu tien|chi phi|het bao nhieu|ton bao nhieu|ngan sach|het may|tong tien|du tien|(cu|trieu) co du|\d+ ?trieu|trieu dong|het khoang|het nhieu|moi nguoi (cam|gop|khoang|tam|het|bao nhieu)|moi dua gop|gop bao nhieu|cam bao nhieu|thiet hai|may trieu|tien xang|ton tam|ton khoang|tam bao nhieu|(ton|het|khoang|tam|mat|cam|ngan sach) (may|\d+|mot|hai|ba|bon|sau|bay|tam|chin|muoi) cu|(ton|khoang|tam|cam) nam cu)\b/, /\b(mot gio|mot luot|ve thuyen|ve cap treo|cap treo .{0,25}ve|bao nhieu mot nguoi|cay so|km|ve pha|tour .{0,30}gia(?! dinh)|ve vao|gia ve|ve tham quan|mot chuyen|1 chuyen|mot dem|1 dem|mot ngay|1 ngay|khu hoi|mot ve|(1|mot) chieu)\b|^(?!.*\b(tong|ca chuyen|chi phi|an uong|tien an)\b).*\bgia (phong|khach san|homestay|resort)\b/],
     /* "ăn gì để chống say sóng": hỏi cách phòng say, không phải hỏi món (hỏi mua thuốc say xe vẫn là khẩn cấp, y tế) */
     ["mang", /\b(chong|khong|khoi|do|tranh|bot) (bi )?say (xe|song|tau)\b/, /\b(thuoc|di bang gi|di xe gi|di duong nao)\b/],
-    ["mang", /\b(mang gi|mang theo|chuan bi gi|chuan bi nhung gi|can chuan bi|do dac|hanh ly|soan do|mac gi|mac do gi|mang giay|mang dep|giay gi|mac mau gi|mac do mau|mau gi len hinh|vali|va li|tui ngu|kem chong nang|mang chan|mang ao mua|mang mu|ao mua loai|mang do|can mang|doi non|doi mu|ao phao|chay nang|mang quan ao|mang ao|quan (cai )?gi len nguoi|trang phuc (gi|nao|sao|the nao)|hanh trang|mac (sao|the nao))\b/, /\b(that lac|bi mat|lam qua)\b/],
+    /* "ăn gì trước khi leo Fansipan để không bị tụt huyết áp": chuẩn bị sức khỏe, không phải hỏi món */
+    ["mang", /\b(khong|khoi|tranh|do) (bi )?(tut huyet ap|soc do cao)\b/, /\b(dang|thuoc|vua)\b/],
+    /* "đồ đạc nhiều nên cần tìm homestay nào": hỏi chỗ ngủ, đồ đạc là hoàn cảnh */
+    ["odau", /\bcan tim (homestay|khach san|resort|nha nghi)\b/],
+    ["odau", /\b(mua|dat|thue) phong (resort|khach san|homestay)\b.*\bkhu nao\b/],
+    ["mang", /\b(mac trang phuc|mang (them )?thuoc(?! say)|mang gi|mang theo|chuan bi gi|chuan bi nhung gi|can chuan bi|do dac|hanh ly|soan do|mac gi|mac do gi|mang giay|mang dep|giay gi|mac mau gi|mac do mau|mau gi len hinh|vali|va li|tui ngu|kem chong nang|mang chan|mang ao mua|mang mu|ao mua loai|mang do|can mang|doi non|doi mu|ao phao|chay nang|mang quan ao|mang ao|quan (cai )?gi len nguoi|trang phuc (gi|nao|sao|the nao)|hanh trang|mac (sao|the nao))\b/, /\b(that lac|bi mat|lam qua)\b/],
     /* "ăn hải sản quán nào không bị chặt chém": hỏi quán, chặt chém chỉ là điều kiện chọn */
-    ["angi", /\b(an gi|quan( [a-z]+){0,3} nao)\b.*\b(khong|ko|k) (bi |so |lo )*(chat chem|chem|lua|hot gia)|\bchat chem\b.*\bnen (vao|an|ghe|chon) .{0,20}quan .{0,20}nao\b/],
+    ["angi", /\b(an gi|mon gi|quan( [a-z]+){0,3} nao)\b.*\b(khong|ko|k) (bi |so |lo )*(chat chem|chem|lua|hot gia)|\bchat chem\b.*\bnen (vao|an|ghe|chon) .{0,20}quan .{0,20}nao\b/],
     /* "thuê xe máy đi ăn quán nào ngon": hỏi quán, xe chỉ là cách đi */
     ["angi", /\bdi an (o )?quan nao\b/],
     /* bị móc túi mất giấy tờ, cần báo công an: khẩn cấp, xét trước chặt chém */
@@ -33,6 +44,10 @@
     ["dilai", /\btu ben xe .{0,15}\bdi (cac|may) (?!(tinh|huyen)\b)|\bxe buyt noi thanh\b/, /\b(bao xa|may km|may tieng|bao nhieu)\b/],
     /* "từ sân bay về trung tâm bắt xe gì": đi trong vùng */
     ["dilai", /\b(san bay|ben xe)\b.{0,30}\bve (thang )?trung tam\b/, /\b(bao xa|may km|bao nhieu|gia|noi bai)\b/],
+    /* "đứng ở bến xe muốn ra hồ thì bắt xe ôm nào": đi trong vùng */
+    ["dilai", /\bbat (con )?xe om\b/, /\b(chat chem|bi chem|lua|gia|bao nhieu)\b/],
+    /* "đi từ Hà Nội mất mấy tiếng", "bắt xe ở bến nào": đi đến, dù câu có nhắc khách sạn */
+    ["diden", /\bdi tu .{0,30}\bmat (may|bao nhieu) (tieng|gio)\b|\b(bat|don) (xe|tau|pha) o ben nao\b/, /\btrung tam\b/],
     /* đi lại tại chỗ, cụm rõ: xét trước khẩn cấp ("thuê xe cần bằng lái không, công an hay bắt không") và trước đi đến ("xe buýt ra sân bay") */
     ["dilai", /^o (?:[a-z ]{1,30} )?di [a-z ]{2,40}\b(bang gi|bang xe|bang thuyen)\b/, /\b(tu|di (sai gon|sg|hcm|tp hcm|tphcm|ha noi|da nang|hue|vung tau|da lat|nha trang|phu quoc|sa pa|sapa|hoi an|ha long|con dao|mien tay))\b/],
     /* "từ trung tâm ra bãi biển bằng gì": đi trong vùng; "từ trung tâm Hà Nội đến Sa Pa" (tên tỉnh, khu đã bị bỏ, sau "đến" không còn nơi) là đi đến */
@@ -44,7 +59,7 @@
     ["dilai", /\b(thue cano|thue ca no|thue thuyen)\b/, /\b(bao nhieu|gia sao|gia bao)\b/],
     ["khancap", /\b(khan cap|cap cuu|cong an|benh vien|duong day nong|so dien thoai|mat do|mat vi|mat giay to|mat (the )?(can cuoc|cccd)|bi trom|tram y te|co so y te|y te gan|cuu ho|tai nan|bi thuong|te xe|nga xe|ngo doc|cho can|phong dai|tiem phong|tre lac|bi lac|mat ho chieu|mat dien thoai|mat dt|mat the|mat balo|mat may anh|mat tui|that lac|bi ngat|ngat xiu|say nang|chuot rut|lat thuyen|duoi nuoc|roi xuong nuoc|dau rang|nha khoa|goi 115|ran can|bi ran|om nang|kham o dau|gap bao(?! (bien|lu|khong|ko|k)\b)|mat bop|lac duong|bi sot|thuoc say xe|mua thuoc|hieu thuoc|nha thuoc|trinh bao|cuop giat|bi cuop|thuoc (nao|gi) (tri|chua)|thung lop|(hong|hu) doc duong|goi ai cuu|moc sach|bi moc vi|trat (chan|khop|co chan)|bong gan|gay (tay|chan|xuong)|sot cao|kho tho|dot quy|bi om|om dau|gap nan|keu cuu)\b/],
     /* hỏi chỗ ăn, chỗ mua đặc sản: "cao lầu ăn ở đâu", "bánh tráng mua ở đâu" không phải hỏi chỗ ngủ */
-    ["angi", /\b(an o dau|ban o dau|mua o dau|an dau ngon|con ban khong)\b|(^| )an (?!choi)[a-z ]{1,25} o dau\b/, /\b(ve|sim|the|an toan)\b/],
+    ["angi", /\b(an o dau|ban o dau|mua o dau|an dau ngon|con ban khong|cho nao chuan vi)\b|(^| )an (?!choi)[a-z ]{1,25} o dau\b/, /\b(ve|sim|the|an toan)\b/],
     /* hỏi chỗ ngủ, cụm rõ: xét trước đi đến, đi lại ("ở khu nào đi bộ ra chợ đêm tiện") */
     ["didau", /\b(co met khong|co buon khong|lam gi cho vui|nghe o dau|ngam hoang hon|ngam binh minh)\b|\bdi choi .{0,25}o dau dep\b/, /\b(khach san|homestay|resort|ngu)\b/],
     ["odau", /\b(khach san|homestay|resort|villa) nao\b/, /\b(an gi|quan nao|mon gi|gan (khach san|homestay|resort) nao)\b/],
@@ -63,7 +78,7 @@
     ["dilai", /\b(thue xe|xe may|taxi|grab|di lai|xe buyt|xe dien|di bo|di chuyen giua|di chuyen trong|xe om)\b/],
     ["angi", /\b(an gi|an vat|an chay|mon chay|do chay|quan chay|mon|quan an|quan nao|quan (binh dan|nhau)|quan( (?!(mua|thang|luc|khi|gio|duong|huyen|tinh|dao|cho|khu|diem|noi|khach|homestay|bai|canh|co|ao)\b)[a-z]+){1,3} nao|quan ngon|dac san|an sang|an toi|nha hang|an uong|ngon)\b/, /\btham quan\b/],
     /* "chụp ảnh ở đâu đẹp", "chỗ đẹp ở X": hỏi chỗ chơi, không phải chỗ ngủ (lộ ra khi đo mô hình ý định 23/12) */
-    ["didau", /\b(chup (anh|hinh) (o dau|dep)|o dau dep .{0,15}chup (anh|hinh)|cho nao dep|cho dep|canh dep|song ao o dau|check in o dau|choi o dau|cho nao choi|ghe dau(?! (truoc|an|ngu|nghi|mua))|di dao (bo )?(bien|pho|ho) .{0,15}o dau|con cho nao|con dau|ngoi chua|(la|vieng|tham) chua nao|diem tham quan)\b/],
+    ["didau", /\b(chup (anh|hinh) (o dau|dep)|o dau dep .{0,15}chup (anh|hinh)|cho nao dep|cho dep|canh dep|song ao o dau|check in o dau|choi o dau|cho nao (di )?choi|ghe dau(?! (truoc|an|ngu|nghi|mua))|di dao (bo )?(bien|pho|ho) .{0,15}o dau|con cho nao|con dau|ngoi chua|(la|vieng|tham) chua nao|diem tham quan)\b/],
     ["odau", /\b(o dau|khach san|homestay|dat phong|thue phong|phong o|nha nghi|cho o|ngu o|ngu dau|luu tru)\b/],
     ["mua", /\b(hay gap bao|gap bao bien|mua nuoc|vao luc nao|no ro|no luc nao|thoi diem|mua hoa|no khi nao|mua mua|may thang|it mua|mua nhieu|thu hoach|mua nao|thang nao|thang may|thoi tiet|lanh khong|nong khong|thang \d+|mua dep|khi nao dep|luc nao dep|di luc nao|di khi nao)\b/],
     ["lichtrinh", /\b(lo trinh|plan|hanh trinh|lich trinh|may ngay|ngay dem|\dn\dd|\d ngay|(di|ghe) dau truoc|ke hoach|lichtrinh|suon thoi gian|(lich|thoi gian|diem|phai) .{0,25}sap xep (the nao|sao|kieu gi)|phai sap xep the nao)\b/, /\bgia (cong )?thue\b|\bgia .{0,20}huong dan vien\b/],
@@ -75,7 +90,7 @@
   /* "mưa" và "mùa" bỏ dấu đều thành "mua": xét mưa trên chữ có dấu, gõ không dấu thì cần cụm rõ nghĩa */
   /* "áo mưa", "mùa mưa", "tháng 8 mưa nhiều không", "ít mưa": hỏi đồ mang, hỏi mùa, không phải đang mưa đi đâu */
   /* "tháng mấy đi săn mây mà không bị mưa": hỏi mùa, không phải đang mưa */
-  function rainy(q, f) { return !/\b(thang may|thang nao|mua nao|thang \d+ .*co mua|khong bi mua)\b/.test(f) && (/(^|\s)mưa(\s|$)/.test(A.low(q).replace(/áo mưa|mùa mưa|ít mưa|mưa nhiều|mưa kéo dài|lượng mưa/g, "")) && !/\b(mua mua|it mua|mua nhieu)\b/.test(f) || /\b(troi mua|khi mua|mua thi|neu mua|gap mua)\b/.test(f)); }
+  function rainy(q, f) { return !/\b(thang may|thang nao|mua nao|thang \d+ .*co mua|khong bi mua)\b/.test(f) && (/(^|\s)mưa(\s|$)/.test(A.low(q).replace(/áo mưa|mùa mưa|ít mưa|mưa nhiều|mưa kéo dài|lượng mưa/g, "")) && !/\b(mua mua|it mua|mua nhieu)\b/.test(f) || (!A.marked(q) || /mưa/.test(A.low(q)) || !/\bkhi mua (?!(di|thi|o|nen|lam|choi)\b)/.test(f)) && /\b(troi mua|khi mua|mua thi|neu mua|gap mua)\b/.test(f)); }
   /* bỏ tên tỉnh, khu khỏi câu trước khi đoán ý: "Lai Châu" không thành "đi lại", "Bến Tre" không thành "bến xe" */
   var NAMES = null;
   function noNames(f, q) {
@@ -94,7 +109,7 @@
   }
   /* Câu nhiều vế ("đà lạt lạnh nhỉ, mà ở đó thuê xe máy ở đâu", "không hỏi chi phí, chỉ hỏi lịch trình", kể hoàn cảnh dài rồi hỏi ở cuối):
      ý chính thường ở vế cuối; vế phủ định ("không hỏi X", "X biết rồi", "X không quan trọng") không phải điều cần hỏi. */
-  var VE_BO = /\b((khong|ko|k|hong|hok) (hoi|can|lo|quan tam|quan trong|tinh|so)|bo qua|dep (vu|chuyen)|chang hoi|chang so|dung noi|biet roi|tinh ky roi|xong roi|da dat|dat xong|lo xong|da tra)\b/;
+  var VE_BO = /\b((khong|ko|k|hong|hok) (hoi|can|lo|quan tam|quan trong|tinh|so)|bo qua|dep (vu|chuyen)|chang hoi|chang so|dung noi|biet roi|tinh ky roi|xong roi(?! gio)|da dat|dat xong|lo xong|da tra)\b/;
   function cacVe(q) { return String(q).split(/[,;.!?…]+|\s(?:nhưng|nhung)\s/i).map(function (s) { return s.trim(); }).filter(function (s) { return A.fold(s).split(" ").length >= 2; }); }
   /* vế có từ hỏi */
   var HOI = /\b(gi|dau|nao|sao|bao nhieu|khong|ko|chua|may|the nao|lam sao|bao lau|ha|hong|a)\s*$|\b(gi|dau|nao|bao nhieu|the nao|lam sao|bao lau|thang may|hay la)\b/;
@@ -180,14 +195,18 @@
     return A.wantCua(c && A.intentOf(c) ? c : t);
   };
   A.wantCua = function (q) {
-    var f = noNames(A.fold(q), q).replace(/\bbang gia\b/g, " "), w = []; /* "băng giá" không phải hỏi giá */
+    var f = noNames(A.fold(q), q).replace(/\bbang gia\b|\bkhong mat tien ve\b/g, " "), w = []; /* "băng giá", "miễn phí không mất tiền vé" không phải hỏi giá */
     /* gõ có dấu: "về" không phải "vé", "tiện" không phải "tiền", "già" không phải "giá" ("bắt xe gì về Đà Lạt", "ở khu nào tiện" không hỏi giá) */
     var fg = f;
     if (A.marked(q)) String(q).toLowerCase().split(/[\s,.?!;:]+/).forEach(function (t) {
       var ft = A.fold(t);
       if (/^(ve|tien|gia|phi)$/.test(ft) && !/^(vé|ve|tiền|tien|giá|gia|phí|phi)$/.test(t)) fg = (" " + fg + " ").replace(" " + ft + " ", " ").trim();
     });
-    else fg = fg.replace(/\bdi chuyen ve\b/g, " "); /* "di chuyen ve vung tau": "về", không phải "vé" */
+    else {
+      fg = fg.replace(/\bdi chuyen ve\b/g, " ");
+      /* gõ không dấu "ve Thai Binh mua he choi dau": "về" + tên nơi ở đầu câu, không có chữ nào khác về tiền */
+      if (/^ve /.test(A.fold(q)) && noNames(A.fold(q).slice(3)) !== A.fold(q).slice(3) && !/\b(ve .*\bve|gia|tien|bao nhieu|het may|may (tram|chuc|k|nghin|ngan))\b/.test(fg)) fg = fg.replace(/^ve\b/, " ");
+    }
     if (/\b(gia|ve|bao nhieu(?! (km|cay|phut|tieng|gio|ngay|nguoi))|tien|phi|chi phi)\b/.test(fg) && !/\b(ve may bay|ve tau|ve xe)\b/.test(f)) w.push("price");
     if (/\b(gio|mo cua|dong cua)\b/.test(f) && !/\bmay gio bay\b/.test(f)) w.push("hours");
     if (/\b(thang may|thang nao|mua nao|khi nao|luc nao|mua dep|thoi diem)\b/.test(f) && !rainy(q, f)) w.push("season");
