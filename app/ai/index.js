@@ -43,7 +43,7 @@
     if (I.intent === "ngoai_mien") return outOfDomain(I, q);
     var E = ctxEnt || entOf(q);
     /* vé máy bay theo ngày cụ thể: không có trong dữ liệu */
-    if (/\b(ngay \d{1,2}|\d{1,2} \d{1,2}|thang \d{1,2} nam)\b/.test(f) && I.mode === "bay" && I.intent !== "lichtrinh" && /\b(gia|ve|bao nhieu)\b/.test(f))
+    if (/\b(ngay \d{1,2}(?! dem\b)|\d{1,2} \d{1,2}|thang \d{1,2} nam)\b/.test(f) && I.mode === "bay" && I.intent !== "lichtrinh" && /\b(gia|ve|bao nhieu)\b/.test(f))
       return { kind: "fallback", html: A.fallback({ area: E.area, prov: E.prov && E.prov.prov, topic: "flightdate", what: "giá vé máy bay theo ngày cụ thể", asked: q }) };
     if (I.intent === "thuoc_tinh") {
       /* địa danh, món có tên chứa tên tỉnh khác (Viện Hải dương học, Phố đi bộ Nguyễn Huệ): trả tỉnh của mục đó */
