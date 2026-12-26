@@ -294,7 +294,7 @@ Quy tắc thêm ở vòng này:
 
 **Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 226 câu nửa học của hai vòng 26/12 vào `cau-that.json`): nửa kiểm mới thêm 1 câu, bộ cũ thêm 3 câu, nhưng mẫu "X đi hướng nào nhanh" đổi sai từ đi đến sang đi lại. Đó là câu người dùng thật đã báo sai trước đây. Câu thử mẫu 96,2% xuống 95,9%. `dau.json` giữ bản cũ.
 
-Biết mà chưa sửa: hỏi giá vé tàu, vé xe, thuê xe máy vẫn bị chấm sai nhãn `gia` (như các vòng trước). "từ sg đi đl máy bay hết bao nhiêu" gõ không dấu trả bảng chi phí của TP.HCM, sai nơi; có từ trước. Bộ sinh thêm có 25 câu CHẶN kiểu "đi Đồng Tháp bằng gì" ra Tháp Bằng An (Hội An); bản đang chạy cũng vậy, cần sửa ở `thuc-the.js`.
+Biết mà chưa sửa: hỏi giá vé tàu, vé xe, thuê xe máy vẫn bị chấm sai nhãn `gia` (như các vòng trước). "từ sg đi đl máy bay hết bao nhiêu" gõ không dấu trả bảng chi phí của TP.HCM, sai nơi; có từ trước. Bộ sinh thêm có 25 câu CHẶN, bản đang chạy cũng 25: hay gặp nhất là "đi Đồng Tháp bằng gì" ra Tháp Bằng An (Hội An) và không nhận ra Cổng Trời Quản Bạ; cần xem ở `thuc-the.js`.
 
 ## Theo dõi sau khi đưa lên
 
