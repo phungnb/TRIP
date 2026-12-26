@@ -296,6 +296,41 @@ Quy tắc thêm ở vòng này:
 
 Biết mà chưa sửa: hỏi giá vé tàu, vé xe, thuê xe máy vẫn bị chấm sai nhãn `gia` (như các vòng trước). "từ sg đi đl máy bay hết bao nhiêu" gõ không dấu trả bảng chi phí của TP.HCM, sai nơi; có từ trước. Bộ sinh thêm có 25 câu CHẶN, bản đang chạy cũng 25: hay gặp nhất là "đi Đồng Tháp bằng gì" ra Tháp Bằng An (Hội An) và không nhận ra Cổng Trời Quản Bạ; cần xem ở `thuc-the.js`.
 
+### Vòng tự học 2026-12-27 (02h, giờ Việt Nam)
+
+349 câu mới do Gemini đặt: K1, K3, K5, K7 (140 câu) bằng gemini-4-hydrogen, 6 kiểu còn lại (209 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen có lúc quá giờ chờ hoặc 503. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 4, bỏ cờ nhập nhằng 89, thêm cờ 2. Còn 315 câu: `dot/2026-12-27-02-tu-hoc-hoc.json` 155, `-kiem.json` 160.
+
+Chia đôi trước khi soát. Quy tắc được commit chốt trước khi mở nửa kiểm; sau đó chỉ sửa 3 chỗ, đều không lấy từ nửa kiểm mới và không đổi điểm của nó: "miễn phí không mất tiền vé" (nửa học), "3 ngày 2 đêm" (thử ngược), bỏ quy tắc "tụt huyết áp".
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (160) | 77,5% (124) | 78,1% (125) |
+| Nửa học mới (155) | 81,3% | 96,8% |
+| Bộ Gemini (350) | 77,7% | 78,0% |
+| kho-kiem (152) | 59,9% | 59,9% |
+| tu-hoc-07-kiem 24/12 (154) | 83,1% | 83,1% |
+| tu-hoc-19-kiem 24/12 (149) | 85,9% | 87,2% |
+| tu-hoc-07-kiem 25/12 (147) | 82,3% | 83,0% |
+| tu-hoc-02-kiem 26/12 (154) | 85,1% | 85,7% |
+| tu-hoc-14-kiem 26/12 (132) | 77,3% | 77,3% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+
+**Nửa kiểm mới chỉ thêm đúng 1 câu: không phân biệt được với may rủi.** Nửa học tăng 15 điểm mà nửa kiểm gần như đứng yên, tức là quy tắc thêm tay đang khớp câu đã thấy, ít giúp câu mới. Các bộ kiểm cũ thêm 5 câu đúng, không câu nào từ đúng thành sai, nhưng đã dùng để thử ngược nên không phải phép đo độc lập.
+
+Quy tắc:
+- "khi mua hải sản / tranh / vé" gõ có dấu không còn bị hiểu là "khi mưa".
+- Gõ không dấu "ve <tên tỉnh, khu> ... choi dau": "về", không phải hỏi giá vé (trừ khi câu có chữ về tiền).
+- "Tổng chi phí / ngân sách / thiệt hại" là chi phí cả chuyến dù có "1 đêm", vé máy bay hay nhà nghỉ; trừ vé vào, cáp treo.
+- `index.js`: "3 ngày 2 đêm" bị đọc thành "ngày 2" nên trợ lý từ chối vì tưởng hỏi vé máy bay theo ngày; đã sửa.
+- Tỉnh mới: "giờ ở tỉnh nào", "giờ bị chia về đâu". Ngoài phạm vi: bảo hiểm xã hội, mua bảo hiểm y tế, mở thẻ tín dụng, sổ đỏ nhà đất.
+- Đi đến: "đi từ X mất mấy tiếng", "bắt xe / đón tàu ở bến nào" dù có nhắc khách sạn. Đi lại: "bắt xe ôm".
+- Chỗ ngủ: "cần tìm homestay", "đặt phòng ... khu nào". Lịch trình: "chia cung đường, chia thời gian". Mang đồ: "mặc trang phục", "mang thuốc". Món: "chỗ nào chuẩn vị", "món gì ... không bị chặt chém".
+- Viết tắt: tgian, tieg.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng**: câu thử mẫu 95,6% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` giữ bản cũ; 128 câu nửa học vào `cau-that.json` cho lần dạy sau.
+
+Biết mà chưa sửa: "ăn gì để không bị tụt huyết áp khi leo Fansipan" vẫn trả danh sách món (đã thử chuyển sang mang đồ nhưng câu trả lời cũng không đúng điều cần hỏi, nên bỏ). Câu hỏi mùa ở Lý Sơn vẫn bị chấm sai vì thẻ đảo, như các vòng trước.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
