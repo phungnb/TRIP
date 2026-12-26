@@ -265,7 +265,7 @@ Biết mà chưa sửa: câu ngoài phạm vi bị từ chối đúng nhưng nê
 
 350 câu mới do Gemini đặt: K3 (35 câu) bằng gemini-4-hydrogen, 9 kiểu còn lại bằng gemini-3.5-flash-lite; gemini-pro-latest hết hạn mức ngay, gemini-4-hydrogen quá tải (503) rồi hết hạn mức. Soát từng câu: sửa nhãn 32, bỏ cờ nhập nhằng 84, thêm cờ 15. Còn 270 câu: `dot/2026-12-26-14-tu-hoc-hoc.json` 138, `-kiem.json` 132.
 
-Cách làm mới, để tránh lộ nửa kiểm như vòng trước: **chia đôi trước khi soát nhãn** (trường `nua`, `chia-dot.mjs` giữ đúng nửa đã chia). Soát nửa học, sửa quy tắc, commit chốt, rồi mới đọc và gán nhãn nửa kiểm. Sau khi mở nửa kiểm chỉ thu hẹp 4 quy tắc theo câu thử ngược tự đặt; điểm nửa kiểm không đổi.
+Cách làm mới, để tránh lộ nửa kiểm như vòng trước: **chia đôi trước khi soát nhãn** (trường `nua`, `chia-dot.mjs` giữ đúng nửa đã chia). Soát nửa học, sửa quy tắc, commit chốt, rồi mới đọc và gán nhãn nửa kiểm. Sau khi mở nửa kiểm chỉ thu hẹp 5 quy tắc theo câu thử ngược tự đặt; điểm nửa kiểm không đổi.
 
 Đưa vào app bản vá `dot/2026-12-26-02-de-xuat-quy-tac.patch` của vòng trước cộng quy tắc mới từ nửa học vòng này.
 
