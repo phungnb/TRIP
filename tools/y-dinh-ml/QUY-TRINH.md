@@ -261,6 +261,41 @@ Dạy lại lớp đầu ra: nửa kiểm mới không đổi, hai bộ cũ mỗ
 
 Biết mà chưa sửa: câu ngoài phạm vi bị từ chối đúng nhưng nêu sai lý do ("mở cửa hàng kinh doanh ... cần thủ tục gì" trả "chưa có thời tiết theo ngày"; hỏi giá đất rẫy trả "chưa có đặt chỗ hộ"). Hỏi giá thuê hướng dẫn viên: app không có dữ liệu, bản vá trả bảng giá vé, vẫn chưa đúng điều cần hỏi.
 
+### Vòng tự học 2026-12-26 (14h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt: K3 (35 câu) bằng gemini-4-hydrogen, 9 kiểu còn lại bằng gemini-3.5-flash-lite; gemini-pro-latest hết hạn mức ngay, gemini-4-hydrogen quá tải (503) rồi hết hạn mức. Soát từng câu: sửa nhãn 32, bỏ cờ nhập nhằng 84, thêm cờ 15. Còn 270 câu: `dot/2026-12-26-14-tu-hoc-hoc.json` 138, `-kiem.json` 132.
+
+Cách làm mới, để tránh lộ nửa kiểm như vòng trước: **chia đôi trước khi soát nhãn** (trường `nua`, `chia-dot.mjs` giữ đúng nửa đã chia). Soát nửa học, sửa quy tắc, commit chốt, rồi mới đọc và gán nhãn nửa kiểm. Sau khi mở nửa kiểm chỉ thu hẹp 5 quy tắc theo câu thử ngược tự đặt; điểm nửa kiểm không đổi.
+
+Đưa vào app bản vá `dot/2026-12-26-02-de-xuat-quy-tac.patch` của vòng trước cộng quy tắc mới từ nửa học vòng này.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (132) | 74,2% (98) | 77,3% (102) |
+| Nửa học mới (138) | 79,0% | 92,8% |
+| Bộ Gemini (350) | 76,3% | 77,7% |
+| kho-kiem (152) | 58,6% | 59,9% |
+| tu-hoc-07-kiem 24/12 (154) | 81,8% | 83,1% |
+| tu-hoc-19-kiem 24/12 (149) | 84,6% | 85,9% |
+| tu-hoc-07-kiem 25/12 (147) | 80,3% | 82,3% |
+| tu-hoc-02-kiem 26/12 (154) | 84,4% | 85,1% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,0 / 90,0% | 95,4 / 90,8 / 90,0% |
+
+Mức tăng nhỏ, đừng coi là chắc chắn: 4 câu, trong đó 3 câu cùng một kiểu "đổi ngoại tệ". Hai trong 3 câu đó do Gemini đánh dấu nhập nhằng, người soát đổi sang `ngoai` sau khi quy tắc đã có; bỏ hai câu này thì nửa kiểm là 98/130 lên 100/130. Mọi bộ kiểm: không câu nào từ đúng thành sai. Các bộ cũ đã dùng để thử ngược nên không phải phép đo độc lập.
+
+Quy tắc thêm ở vòng này:
+- Tỉnh mới: gom/nhập/gộp chung với tỉnh nào, với ai chưa; giờ đổi tên thành gì; còn nguyên hay bị chia, xoá; về tỉnh nào quản lý.
+- "X giờ thuộc tỉnh nào, <câu hỏi khác>": tỉnh mới chỉ là câu mở đầu, trả lời theo câu hỏi sau (nhờ vậy "bạc liêu mất tên rồi hả, lỡ cấp cứu bệnh viện ở đâu" ra khẩn cấp).
+- Khẩn cấp: bị móc túi mất giấy tờ hoặc cần báo công an, bị ốm, gặp nạn, kêu cứu.
+- Đi lại: từ bến xe đi các điểm trong vùng, xe buýt nội thành. Quán: "đi ăn quán nào".
+- Kể dài rồi hỏi ở câu cuối: giá, giờ, mùa cũng chỉ đọc ở câu cuối. "Băng giá" không phải hỏi giá.
+- "Mưa thì mặc quần áo gì, mang giày gì" là mang đồ; "tháng nào ... không bị mưa bão" là mùa.
+- Mô hình không được đổi "ăn gì để không say sóng" thành hỏi món.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 226 câu nửa học của hai vòng 26/12 vào `cau-that.json`): nửa kiểm mới thêm 1 câu, bộ cũ thêm 3 câu, nhưng mẫu "X đi hướng nào nhanh" đổi sai từ đi đến sang đi lại. Đó là câu người dùng thật đã báo sai trước đây. Câu thử mẫu 96,2% xuống 95,9%. `dau.json` giữ bản cũ.
+
+Biết mà chưa sửa: hỏi giá vé tàu, vé xe, thuê xe máy vẫn bị chấm sai nhãn `gia` (như các vòng trước). "từ sg đi đl máy bay hết bao nhiêu" gõ không dấu trả bảng chi phí của TP.HCM, sai nơi; có từ trước. Bộ sinh thêm có 25 câu CHẶN, bản đang chạy cũng 25: hay gặp nhất là "đi Đồng Tháp bằng gì" ra Tháp Bằng An (Hội An) và không nhận ra Cổng Trời Quản Bạ; cần xem ở `thuc-the.js`.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

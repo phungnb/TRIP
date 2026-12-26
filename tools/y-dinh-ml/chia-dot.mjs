@@ -1,7 +1,8 @@
 /* Chia 1 đợt câu có nhãn ({q,y,kieu,nhap_nhang,...}) thành nửa học / nửa kiểm.
    node chia-dot.mjs <vào.json> <tiền tố ra, vd dot/2027-01-02-tu-hoc>
    Bỏ câu nhập nhằng, câu thiếu nhãn hợp lệ, câu đã có trong cau-that.json hoặc bất kỳ dot/*.json nào.
-   Chia xen kẽ trong từng kiểu để hai nửa cùng độ khó. Ghi <tiền tố>-goc.json, -hoc.json, -kiem.json. */
+   Chia xen kẽ trong từng kiểu để hai nửa cùng độ khó. Câu có sẵn "nua": "hoc"/"kiem" (chia trước khi soát nhãn) thì giữ đúng nửa đó.
+   Ghi <tiền tố>-goc.json, -hoc.json, -kiem.json. */
 import fs from "node:fs";
 import path from "node:path";
 import { DIR } from "./du-lieu.mjs";
@@ -22,7 +23,7 @@ for (const x of goc) {
   (theoKieu[x.kieu || "?"] ||= []).push(x);
 }
 const hoc = [], kiem = [];
-for (const L of Object.values(theoKieu)) L.forEach((x, i) => (i % 2 ? kiem : hoc).push(x));
+for (const L of Object.values(theoKieu)) L.forEach((x, i) => ((x.nua ? x.nua === "kiem" : i % 2) ? kiem : hoc).push(x));
 const p = path.resolve(DIR, ra);
 fs.writeFileSync(p + "-goc.json", JSON.stringify(goc, null, 1) + "\n");
 fs.writeFileSync(p + "-hoc.json", JSON.stringify(hoc, null, 1) + "\n");
