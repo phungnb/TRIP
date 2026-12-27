@@ -331,6 +331,34 @@ Quy tắc:
 
 Biết mà chưa sửa: "ăn gì để không bị tụt huyết áp khi leo Fansipan" vẫn trả danh sách món (đã thử chuyển sang mang đồ nhưng câu trả lời cũng không đúng điều cần hỏi, nên bỏ). Câu hỏi mùa ở Lý Sơn vẫn bị chấm sai vì thẻ đảo, như các vòng trước.
 
+### Vòng tự học 2026-12-27 (14h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt, cả 10 kiểu bằng gemini-3.5-flash-lite (gemini-pro-latest hết hạn mức; gemini-4-hydrogen quá giờ chờ rồi hết hạn mức). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 5, bỏ cờ nhập nhằng 111, thêm cờ 16. Còn 294 câu: `dot/2026-12-27-14-tu-hoc-hoc.json` 152, `-kiem.json` 142.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm và không sửa gì sau đó. Bản sửa **không** được đưa vào app, lưu ở `dot/2026-12-27-14-de-xuat-quy-tac.patch`.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (142) | 80,3% (114) | 80,3% (114) (không tăng: trượt cổng) |
+| Nửa học mới (152) | 83,6% | 92,8% |
+| Bộ Gemini (350) | 78,0% | 78,3% |
+| kho-kiem (152) | 59,9% | 59,9% |
+| tu-hoc-07-kiem 24/12 (154) | 83,1% | 83,8% |
+| tu-hoc-19-kiem 24/12 (149) | 87,2% | 87,2% |
+| tu-hoc-07-kiem 25/12 (147) | 83,0% | 83,7% |
+| tu-hoc-02-kiem 26/12 (154) | 85,7% | 85,7% |
+| tu-hoc-14-kiem 26/12 (132) | 77,3% | 77,3% |
+| tu-hoc-02-kiem 27/12 (160) | 78,1% | 79,4% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+
+Nửa kiểm: 1 câu sai thành đúng ("chỗ ngủ nào ..."), 1 câu đúng thành sai ("không biết mặc váy gì ..., đói quá thì ăn món gì": từ "mặc váy gì" mới thêm kéo sang mang đồ). Nửa học tăng 9,2 điểm mà nửa kiểm đứng yên: phần tăng là thuộc câu, chưa phải hiểu cách hỏi.
+
+Đáng giữ trong bản vá: lỗi thật ở `A.vietTat` (`goi-y.js`), câu có "TP.HCM" bị đổi thành "TP.TP.HCM" rồi bị cắt đôi ở dấu chấm, nên "thời tiết TP.HCM hôm nay" trả lời như hỏi mùa. Vòng sau có thể áp bản vá, thu hẹp "mặc váy gì" theo câu của nửa học, rồi đo trên nửa kiểm mới của vòng đó. Biết trước: bản vá làm sai thêm 1 câu ở mỗi bộ tu-hoc-07-kiem 24/12, bộ Gemini và tu-hoc-14-kiem 26/12 (số ròng không tụt); cả 3 câu có "TP.HCM", trước đó đúng một phần do bị cắt câu.
+
+Dạy lại lớp đầu ra (thêm 120 câu nửa học): câu thử mẫu 95,6% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. Không dùng; câu nửa học chưa thêm vào `cau-that.json`.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 74,2%, 77,5% và 80,3%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
