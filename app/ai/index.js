@@ -145,6 +145,9 @@
     if (!best || A.isPlaceName(best.k)) return null;
     var it = A.findItem(best.k);
     if (it && it.s >= 90 && it.best.fm.length >= best.k.length) return null;
+    /* "Bảo tàng Lịch sử TP.HCM": app có trang riêng tên dài hơn phần vừa khớp ("bảo tàng lịch sử" của Bảo tàng Lịch sử quốc gia) thì trả trang đó */
+    var rt = A.findItem(A.rest(q));
+    if (rt && rt.s >= 95 && !rt.ambiguous && rt.best.fm.length > best.k.length) return null;
     return best.x;
   };
   A.answerKhoThem = function (x) {
@@ -206,10 +209,10 @@
     /* người dùng đã sửa ý định của cách hỏi này trên máy này (nút "Chưa đúng") thì theo người dùng, đè cả quy tắc */
     /* mô hình chỉ được đè khi quy tắc ra 1 trong 13 ý nó biết; câu ngoài miền, so sánh, trú mưa... giữ nguyên quy tắc */
     /* quy tắc đã tách được vế cần hỏi thì giữ quy tắc: mô hình đọc cả câu, dễ theo vế kể hoặc vế "không hỏi" */
-    /* câu đã nói thẳng "lừa đảo", "chặt chém" thì mô hình không được đổi thành hỏi chỗ chơi; "ăn gì để không say sóng" không thành hỏi món */
+    /* câu đã nói thẳng "lừa đảo", "chặt chém" thì mô hình không được đổi thành hỏi chỗ chơi; "ăn gì để không say sóng" không thành hỏi món; metro chỉ chạy trong thành phố nên không thành hỏi đường đi đến */
     var Y_ML = ["diden", "dilai", "angi", "odau", "mua", "gia", "chiphi", "lichtrinh", "chatchem", "mang", "didau", "khancap", "thuoc_tinh"];
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
-    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi")) && G.y !== I.intent) {
+    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;
