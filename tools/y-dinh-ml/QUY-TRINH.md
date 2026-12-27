@@ -359,6 +359,46 @@ Dạy lại lớp đầu ra (thêm 120 câu nửa học): câu thử mẫu 95,6%
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 74,2%, 77,5% và 80,3%, đều dưới 85%.
 
+### Vòng tự học 2026-12-28 (02h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt: K1, K2 (70 câu) bằng gemini-4-hydrogen, 8 kiểu còn lại (280 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen phần lớn trả 503 rồi hết hạn mức. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 0, bỏ cờ nhập nhằng 79, thêm cờ 11. Còn 304 câu: `dot/2026-12-28-02-tu-hoc-hoc.json` 154, `-kiem.json` 150.
+
+Chia đôi trước khi soát. Quy tắc ý định được commit chốt trước khi mở nửa kiểm. Sau đó chỉ sửa 1 lỗi nhận dạng địa danh do bộ thử `sinh-them` báo (không lấy từ nửa kiểm, không đổi điểm của nó).
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (150) | 83,3% (125) | 85,3% (128) |
+| Nửa học mới (154) | 77,9% | 92,9% |
+| Bộ Gemini (350) | 78,0% | 78,6% |
+| kho-kiem (152) | 59,9% | 60,5% |
+| tu-hoc-07-kiem 24/12 (154) | 83,1% | 83,8% |
+| tu-hoc-19-kiem 24/12 (149) | 87,2% | 87,2% |
+| tu-hoc-07-kiem 25/12 (147) | 83,0% | 84,4% |
+| tu-hoc-02-kiem 26/12 (154) | 85,7% | 86,4% |
+| tu-hoc-14-kiem 26/12 (132) | 77,3% | 78,0% |
+| tu-hoc-02-kiem 27/12 (160) | 78,1% | 80,0% |
+| tu-hoc-14-kiem 27/12 (142) | 80,3% | 81,0% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+| Bộ sinh thêm (14.889) | 14.729 đúng, 25 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm mới: 4 câu sai thành đúng, 1 câu đúng thành sai. Tăng ròng 3/150 câu vẫn nằm trong sai số, đừng coi là chắc chắn. Các bộ kiểm cũ đã dùng để thử ngược nên không phải phép đo độc lập.
+
+Thay đổi:
+- Đưa vào app bản vá `dot/2026-12-27-14-de-xuat-quy-tac.patch` của vòng trước, đã thu hẹp "mặc váy gì" (bỏ khi câu còn hỏi "ăn gì, món gì").
+- Lỗi thật: "hồ" bỏ dấu thành "ho" (hộ) nên "đặt khách sạn gần Hồ Gươm" bị từ chối như nhờ đặt hộ; "bây giờ ... giá cả phải chăng" bị từ chối như hỏi giá hôm nay; "vườn quốc gia", "gia đình" bị đọc là hỏi giá; "hết mấy tiếng" bị đọc là hỏi chi phí.
+- `index.js`: gõ tên đầy đủ của 1 địa danh có trang riêng thì trả trang đó, không lấy mục kho có tên ngắn hơn ("Bảo tàng Lịch sử TP.HCM" trước đây ra Bảo tàng Lịch sử quốc gia ở Hà Nội). Đây là phần làm bộ sinh thêm tăng 98 câu.
+- `index.js`: mô hình không được đổi câu hỏi metro từ đi lại sang đi đến.
+- Ngoài phạm vi: mua mảnh đất, thuê mặt bằng, đổi tiền ở đâu, sang Lào, Campuchia, Trung Quốc, Thái Lan. Tỉnh mới: "xóa tên trên bản đồ", "đổi thành tỉnh nào". Chỗ ngủ: "đặt nhà nghỉ, đặt phòng ... khu nào". Lịch trình: "lên lịch trình chi tiết", "sắp xếp ... ngày nào trước". "vs" nghĩa là "với" thì không phải so sánh. Viết tắt: bnhiu.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng**: câu thử mẫu 95,6% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` giữ bản cũ; 241 câu nửa học (vòng 27/12 14h và vòng này) vào `cau-that.json` cho lần dạy sau.
+
+Biết mà chưa sửa:
+- "di lai trong tp hcm an j ngon" trước đúng (món), nay ra đi lại: trước đây đúng nhờ lỗi "TP.TP.HCM" cắt đôi câu. Câu ở nửa kiểm nên không dùng để sửa.
+- "đặt tour hồ Ba Bể", "đặt vé tham quan Hồ Núi Cốc bao nhiêu" vẫn bị từ chối như nhờ đặt hộ (có từ trước).
+- Hỏi giá thuê xe, vé máy bay, giá phòng vẫn bị chấm sai nhãn `gia`; câu hỏi chỗ chơi ở Lý Sơn vẫn ra thẻ đảo (như các vòng trước).
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 77,5%, 80,3% và 83,3%, đều dưới 85% nhưng đang tăng dần.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

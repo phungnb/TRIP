@@ -31,13 +31,13 @@
     ["chiphi", /\b(chiphi|bao nhieu tien|chi phi|het bao nhieu|ton bao nhieu|ngan sach|het may(?! (tieng|gio|phut|ngay|cay|km))|ca chuyen (het|ton) .{0,12}nhieu|tong tien|du tien|(cu|trieu)( ruoi)? co du|\d+ ?trieu|trieu dong|het khoang|het nhieu|moi nguoi (cam|gop|khoang|tam|het|bao nhieu)|moi dua gop|gop bao nhieu|cam bao nhieu|thiet hai|may trieu|tien xang|ton tam|ton khoang|tam bao nhieu|(ton|het|khoang|tam|mat|cam|ngan sach) (may|\d+|mot|hai|ba|bon|sau|bay|tam|chin|muoi) cu|(ton|khoang|tam|cam) nam cu)\b/, /\b(mot gio|mot luot|ve thuyen|ve cap treo|cap treo .{0,25}ve|bao nhieu mot nguoi|cay so|km|ve pha|tour .{0,30}gia(?! dinh)|ve vao|gia ve|ve tham quan|mot chuyen|1 chuyen|mot dem|1 dem|mot ngay|1 ngay|khu hoi|mot ve|(1|mot) chieu)\b|^(?!.*\b(tong|ca chuyen|chi phi|an uong|tien an)\b).*\bgia (phong|khach san|homestay|resort)\b/],
     /* "ăn gì để chống say sóng": hỏi cách phòng say, không phải hỏi món (hỏi mua thuốc say xe vẫn là khẩn cấp, y tế) */
     ["mang", /\b(chong|khong|khoi|do|tranh|bot) (bi )?say (xe|song|tau)\b/, /\b(thuoc|di bang gi|di xe gi|di duong nao)\b/],
-    /* "đồ đạc nhiều nên cần tìm homestay nào": hỏi chỗ ngủ, đồ đạc là hoàn cảnh */
     /* "mất đồ đạc thì kêu ai", "cái ví rơi xuống vực": khẩn cấp, không phải hỏi đồ mang theo */
     ["khancap", /\bmat (het )?(do dac|hanh ly|vali|va li)\b(?! (khong|ko|k|tien|phi)\b)|\bcai (vi|bop) (bi )?roi\b/],
     /* "vạch lịch trình đi thế nào": lịch trình, không phải đường đi */
     ["lichtrinh", /\b(vach|len|lap|xep) (giup |ho )?(lich trinh|lo trinh)\b/, /\b(gia|bao nhieu|may gio|may tieng|thang nao|thang may|mua nao|(da|de|dang|khi|vua) (vach|len|lap|xep) (lich trinh|lo trinh))\b/],
     /* "nên đặt nhà nghỉ khu nào cho đỡ bị hét giá", "đặt phòng khách sạn khu vực nào tiện" */
     ["odau", /\b(dat|thue|chon) (phong )?(nha nghi|khach san|homestay|resort|phong) (o )?khu (vuc )?nao\b/],
+    /* "đồ đạc nhiều nên cần tìm homestay nào": hỏi chỗ ngủ, đồ đạc là hoàn cảnh */
     ["odau", /\bcan tim (homestay|khach san|resort|nha nghi)\b/],
     ["odau", /\b(mua|dat|thue) phong (resort|khach san|homestay)\b.*\bkhu nao\b/],
     ["mang", /\b(mac trang phuc|mang (them )?thuoc(?! say)|mang gi|mang theo|chuan bi gi|chuan bi nhung gi|can chuan bi|chuan bi (do|quan ao) .{0,30} gi|do dac|hanh ly|soan do|mac gi|mac quan ao .{0,12}(gi|nao|sao)|mac do gi|mac (vay|dam|ao) gi(?!.*\b(mon|an) gi\b)|mang giay|mang dep|giay gi|mac mau gi|mac do mau|mau gi len hinh|vali|va li|tui ngu|kem chong nang|mang chan|mang ao mua|mang mu|ao mua loai|mang do|can mang|doi non|doi mu|ao phao|chay nang|mang quan ao|mang ao|quan (cai )?gi len nguoi|trang phuc (gi|nao|sao|the nao)|hanh trang|mac (sao|the nao))\b/, /\b(that lac|bi mat|lam qua)\b/],

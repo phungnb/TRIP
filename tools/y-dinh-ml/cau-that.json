@@ -8266,5 +8266,1451 @@
   "y": "mua",
   "ngay": "2026-12-27",
   "nguon": "gemini-K10"
+ },
+ {
+  "q": "ăn gì để không bị say sóng khi ra côi đảo",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lịch trình đi phú quốc mang theo bao nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "xe buýt đi từ sân bay đến đà nẵng ăn gì ngon",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bệnh viện nào ở nha trang gần chỗ ăn hải sản",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mua vé máy bay đi bến tre mất bao lâu",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mùa hoa tam giác mạch hà giang mặc váy gì đẹp",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "quán ăn vặt nào an toàn không bị lừa đảo ở vũng tàu",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "địa điểm chụp ảnh đẹp ở đăk lăk thuộc tỉnh nào",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lịch trình đi lý sơn cần chuẩn bị đồ gì chống nắng",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thời tiết mùa mưa ở mũi né có bị chặt chém không",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "quảng ngãi có địa điểm nào đẹp sau sáp nhập 1/7/2025",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ở hà nội chán quá, thế cuối tuần này chạy xe máy phượt mộc châu mất mấy tiếng",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "món bún chả hà nội ngon đấy, mà ăn xong muốn đi dạo hồ tây thì thuê xe ở đâu",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "homestay ở phú quốc đẹp phết, nhưng đi 3 ngày 2 đêm thì đặt phòng khu nào tiện",
+  "y": "odau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thời tiết nha trang độ này thế nào nhỉ, mùa hè này đi du lịch có nóng quá không",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tổng chi phí đi huế hết bao nhiêu, ăn uống ngủ nghỉ thế nào cho hợp lý",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đi côn đảo sợ bị chặt chém không, với lại ăn uống hàng quán có niêm yết giá rõ không",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "măng đen dạo này có gì chơi mà đông thế, đi mấy ngày thì hợp để khám phá hết",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hải phòng giờ thuộc tỉnh nào quản lý thế, hay vẫn là thành phố trực thuộc trung ương",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "từ sài gòn ra vũng tàu đi xe gì nhanh nhất, dọc đường có chỗ nào đẹp để ghé không",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đặc sản nha trang món gì ngon nhất, mua về làm quà thì mua ở đâu uy tín",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tháng 10 ra hà giang xem hoa tam giác mạch có đẹp không, thời tiết lạnh lắm không",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ngân sách 3 triệu đi sapa đủ không, ăn ở đi lại liệu có thiếu trước hụt sau không",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "du lịch sầm sơn giờ còn tình trạng chặt chém không, chèo kéo khách thế nào",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đà lạt có chỗ nào sống ảo miễn phí không, đi chơi mệt thì vào quán nào ngồi nghỉ",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "huyện đảo lý sơn giờ sáp nhập thuộc tỉnh nào quản lý thế, có đổi tên không",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "từ hà nội đi cát bà bắt xe bus nào, rồi qua phà thế nào cho nhanh",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ăn gì ở hội an ngon nhất ngoài cao lầu, buổi tối quán nào đông khách nhất",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hổi cách đi đén Tiền Giang đâu nhé, mà hỏi di chuyển bằng gì trong đó là chính",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mình ko hỏi đường đi Lâm Đồng, chỉ muốn biết mùa nào đẹp nhất để tới",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi vụ đi lại tới Kon Tum, chỉ hỏi ăn gì ngon ở đây thôi",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tôi chả cần xe đi TP.HCM, cho hỏi chỗ ngủ nào rẻ ở đây",
+  "y": "odau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chẳng cần biết đường tới Phú Thọ, chỉ cần mang theo đồ gì là đủ",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko cần chỉ tuyến xe đi Quảng Ngãi, hỏi xem giờ nó thuộc tỉnh nào rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đừng chỉ đường đến Vĩnh Phúc, lỡ đau ốm cấp cứu ở đó thì gọi ai",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi di chuyển nội đô Sa Pa, chỉ cần lộ trình 4 ngày 3 đêm",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko cần xe đưa đón ở Côn Đảo, sợ bị chặt chém thì né đâu",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi chuyện di chuyển nội tỉnh Mũi Né, tổng ngân sách độ mấy củ",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi phương tiện nội thành Phong Nha, liệt kê mấy hang động đẹp xem",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi về món ăn đặc sản Lý Sơn, chỉ hỏi cách đi tàu ra đảo thôi",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi nhà hàng ăn uống ở Măng Đen, lên lịch trình giúp đi",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi chỗ ăn uống Lạng Sơn, đề phòng bị chèo kéo chặt chém thế nào",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko hỏi quán ăn Quảng Trị, giới thiệu vài điểm check-in đẹp đi",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "nhà có hai cụ già chân chậm với đứa mới lẫm chẫm, bò lên đỉnh đền Thượng ở đấy nổi không mệt chết",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đợt nghỉ lễ tới ba lô nặng trĩu toàn đồ đông với áo ấm có thừa thãi quá không khi ghé xứ mây mù",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "vừa bước xuống tàu lửa ở ga Phủ Lý mà đói cồn cào thì làm sao lấp đầy cái bụng đói bây giờ",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cái ví rơi tõm xuống vực sâu lúc leo núi chả còn xu dính túi thì tính đường nào về",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đứng ngẩn ngơ ở ngã ba thị trấn đá sương mù mà không biết lết đi đâu trước cho bõ công",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lên đến đỉnh đèo Hải Vân ngắm cảnh mà bụng réo inh ỏi thì tấp vào đâu gặm nhấm đây",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "trời thì lất phất mưa phùn gió bấc thế này thì mò đầu ra cái thung lũng hoa có héo úa hết chưa",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lỡ quẹt xe ngã nhào gãy chân giữa đồng lúa mênh mông ở miền tây thì cầu cứu ai bây giờ",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tính quăng hết công việc sang một bên để trốn lên miền non cao năm ngày bốn đêm hết mấy mớ",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bị mấy anh bán nước mía bên hồ chém đẹp trăm rưỡi một ly thì kêu ai can thiệp",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mang theo cái thân hình mập mạp này leo ba trăm bậc đá vào động sâu có đứt hơi không",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bỏ túi hai củ rưỡi có đủ lượn lờ thưởng thức hết mấy món đặc sản miệt vườn miền tây không",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đang lững thững ngắm hoa thì cái máy ảnh đời mới bỗng nhiên rơi tõm xuống suối sâu mất tăm",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đói lả người giữa đồi chè xanh bạt ngàn mà chẳng thấy bóng dáng hàng quán nào ló dạng",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tu sg di dl may tieng vay shop",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thue xe may o da lat gia nhiu",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "an j ngon o qnam ranh chi nha",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tim ks nao re dep o vinh long",
+  "y": "odau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thang may di ha giang la dep nhat",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tong chi phi di ly son het may",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "len lich trinh chi tiet di nha trang",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di con dao so bi chat chem ko",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di tam dao mang theo quan ao j",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cho nao chup anh dep o lang son",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mat do dac o hoa binh thi keu ai",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bac lieu bay h thuoc tinh nao",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chi phi di lai o phu quoc het bn",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chuan bi tien va chi phi di ha giang",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đi du lịch Phú Quốc ăn hải sản sợ bị chặt chém hóa đơn tiền triệu, vậy rốt cuộc tổng chi phí cả chuyến 3 ngày 2 đêm hết khoảng bao nhiêu tiền thế?",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mấy cái tour du lịch Nha Trang dạo này lừa đảo tinh vi lắm, lỡ ra tới nơi mà bị ốm đau cấp cứu thì tìm bệnh viện công an ở đâu cho nhanh?",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đi du lịch Côn Đảo tháng nào thì biển động sóng to gió lớn để né ra, mà đi máy bay hay tàu thủy thì nhanh hơn?",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đà Lạt dạo này đông đúc chật chội đặt phòng homestay khó khủng khiếp, thuê xe máy đi dạo phố ở đây hết bao nhiêu tiền một ngày thế?",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Du lịch Phú Quốc ăn ghẹ hải sản chỗ nào tươi ngon mà không sợ bị lừa cân thiếu trọng lượng, giá cả bình dân một chút nhé?",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đi du lịch Cát Bà mùa hè đông nghẹt khách chen chúc mệt mỏi, tháng nào trong năm thời tiết đẹp nhất để quay lại thư giãn?",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Phượt miền Tây ghé Bến Tre ăn dừa sáp mà không biết tính toán tổng chi phí chuyến đi hết mấy củ, lộ trình 2 ngày nên đi những đâu?",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hỏi khí không phải chứ cái vụ sáp nhập tỉnh thành từ 1/7/2025 thì vùng Đắk Nông hiện tại sát nhập vào đâu rồi hả trời?",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Bắt xe khách từ TP.HCM đi Cần Thơ mà gặp mấy bác tài xế chạy ẩu phóng nhanh vượt ẩu kinh quá, đến bến xe thì đi xe buýt nào về trung tâm?",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hôm bữa đi Hà Giang phượt đèo bị té xe gãy chân đau đớn quá, trạm y tế hoặc công an gần nhất ở huyện nào thế?",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Xách ba lô lên và đi Côn Đảo mà không mang theo thuốc chống côn trùng thì xác định ngứa gãi tróc da, đi tàu cao tốc từ cảng nào ra đảo đấy?",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thuoc gi mang theo khi di nha trang",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "an gi ngon o vung tau ve dem",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di lai trong trung tam da nang bang gi",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chi phi tron goi cho chuyen di hue la bao nhieu",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "canh giac bi lua dao chat chem o dau phu quoc",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di vung tau can mang theo nhung gi",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di ha noi bay gio thuoc tinh nao quan ly",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di du lich sai gon mua nao dep nhat",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di an dac san gi o hai phong",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di chuyen tu san bay ve trung tam da lat",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di bien ha long co bi chat chem khong",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di lac o rung cat ba goi ai cuu ho",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đi lai châu từ hà nội hãng nào rẻ",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hội an quán nào bán cơm bình dân",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chợ lách bán đồ gì ngon thế",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bến tre bắt xe bus nào đi nội thành",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cửa lò tháng mấy đẹp để tắm biển",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "sơn trà mang áo ấm gì khi lên đỉnh",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bãi cháy chặt chém không khi mua hải sản",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lai châu cách hà nội bao nhiêu cây",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hội an ăn món gì để không bị chém",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chợ lách chợ nào bán hoa đẹp nhất",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bến tre bến tàu đi đảo nào đẹp",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "quảng nam bị xóa sổ chưa thế bùi trip, giờ đi ĐÀ NẴNG bắt xe nào?",
+  "y": "diden",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "kiên giang còn trên bản đồ không hay đổi tên rồi, ăn hải sản gì ngon?",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hải phòng bị nhập vào tỉnh khác chưa mà đòi hỏi mùa nào đẹp?",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hà nội hình như đổi địa giới rồi, tính tổng tiền đi hết mấy củ?",
+  "y": "chiphi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đắk lắk bị cắt xén gì chưa, đi du lịch có sợ bị chặt chém không?",
+  "y": "chatchem",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "quảng bình còn không hay bay màu rồi, đi chơi chỗ nào đẹp?",
+  "y": "didau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lạng sơn giờ thuộc tỉnh nào rồi, không lẽ mất tên thật à?",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "sa pa giờ trực thuộc tỉnh nào sau mấy vụ đổi tên?",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đà lạt còn độc lập không hay bị nhập với tỉnh khác rồi, thuê xe máy ở đâu?",
+  "y": "dilai",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "côn đảo hình như bị xóa tên khỏi bản đồ hành chính rồi, homestay nào rẻ?",
+  "y": "odau",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "phong nha giờ thuộc tỉnh nào rồi, vạch lịch trình đi thế nào đây?",
+  "y": "lichtrinh",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hà giang còn tồn tại không thế, chuẩn bị đồ đạc thế nào cho đúng?",
+  "y": "mang",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lý sơn hình như bị xóa sổ rồi hay sao ấy, nhỡ mất đồ kêu ai?",
+  "y": "khancap",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bình dương bị xóa tên rồi à, quán nào ăn ngon giới thiệu tao?",
+  "y": "angi",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "yên bái còn trên bản đồ không, tháng mấy đẹp để tao tính?",
+  "y": "mua",
+  "ngay": "2026-12-27",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "muốn ở resort bãi dài phú quốc thì từ tp hcm bay thẳng hay đi xe khách xuống bến tàu tiện hơn",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lịch trình 3 ngày ở cao bằng thì ngày đầu từ tp hcm bay ra ngoài bắc xong đi xe nào lên đó",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "muốn đi tham quan động thiên đường ở phong nha thì từ thị trấn có xe buýt hay bắt taxi vào cửa động",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chợ đêm mũi né nghe bảo hay nói thách lắm vậy vô quán nào ăn lẩu thả ngon mà đỡ bị chặt chém",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "giá trị dinh dưỡng của lươn đồng tốt thế nào và quán nào ở nghệ an nấu cháo lươn ngon nhất",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ko biết thuê xe máy ở măng đen dễ ko chứ mình cần tìm homestay nào ngay mặt đường lớn để ở",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chuẩn bị áo phao với áo giữ nhiệt đi sa pa mà sợ mưa phùn rét buốt thì nên né tháng nào ra",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ra cát bà ăn toàn tôm hùm cua ghẹ với thuê tàu đi vịnh cả chuyến hết cỡ khoảng nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cầm 4 triệu đi lý sơn 3 ngày thì chia thời gian sáng trưa chiều từng ngày đi đâu chơi cho hợp lý",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mấy quán hải sản bình dân ở hạ long có trò tráo cân hay chèo kéo khách ngoài đường ko",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "nên uống gì ăn gì trước lúc lên tàu cao tốc ra côn đảo để khỏi bị say sóng nôn ói",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đi vườn quốc gia ở bình phước leo rừng lội suối thì nên mặc quần áo giày dép kiểu gì cho đỡ vướng",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "xuống bạc liêu ngoài ăn bánh củ cải xong buổi chiều quanh đó có chỗ nào tham quan hay ho ko",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thuê xe máy chạy đèo ở hà giang bị té gãy tay chảy máu nhiều quá giờ gọi cứu hộ hay công an chỗ nào hỗ trợ",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tính đi du lịch tuyên quang mà nghe bảo mới sáp nhập tỉnh từ 1/7/2025 ko biết giờ khu đó đổi thành tỉnh nào rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "muốn đặt khách sạn ở quy nhơn bình định mà nghe đồn sáp nhập tỉnh 1/7/2025 thì chỗ này giờ thuộc tỉnh nào",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Phú Quốc nghe chê đồ ăn mắc như quỷ, kệ đi hỏi từ Cần Thơ bay ra đó mất có lâu ko hay đi tàu cao tốc",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Ở Côn Đảo nhiều ks sang xịn mà xa trung tâm quá, tiện hỏi bay từ TP.HCM ra sân bay Cỏ Ống hết mấy tiếng v",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Lịch trình Hà Giang 3 ngày đi kiểu gì chả mệt, thôi chốt cho hỏi lên tới tp rồi thuê xe máy côn tay chỗ nào máy khỏe",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Thuê xe máy lượn Hội An cả ngày rã rời hết chân, tối nay ghé quán nào làm tô cao lầu vs cơm gà chuẩn vị địa phương đê",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Khách sạn gần chợ đêm Đà Lạt ồn ào muốn điên, né ra r chỉ giùm chỗ nào bán bánh tráng nướng vs sữa đậu nành nóng ngon đi",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Lý Sơn nghe đồn hay bị chặt chém tiền tàu xe bực bội, ra tới đảo lớn nên đặt nhà nghỉ khu nào cho an toàn đỡ bị hét giá",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tổng ngân sách đi Quy Nhơn 4 ngày tầm 5 củ đủ xài ko, mà sẵn hỏi biển ở đó tầm tháng mấy xanh trong nhất đỡ dính bão",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Thái Bình thấy dân tình khen biển cồn Vành hoang sơ đẹp lắm, mà vô khu đó ăn chơi tắm biển tốn tầm bao nhiêu tiền v",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Sóc Trăng nghe nói bánh pía ngon vs chùa Dơi linh thiêng, đi từ Cần Thơ xuống chơi cuối tuần mang theo khoảng bnhiu tiền là dư dả cả chuyến",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Vé máy bay ra Phú Quốc đợt này đắt khét lẹt, lỡ mua r giờ có 4 ngày 3 đêm sắp xếp đi Bắc đảo Nam đảo ngày nào trước cho đỡ chạy lòng vòng",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hải Phòng nổi tiếng bánh đa cua vs ốc ngon bổ rẻ, cơ mà đi ăn mấy quán vỉa hè khu ga có hay bị nhìn mặt khách lạ r hét giá ko",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tháng 10 Hà Giang mùa hoa tam giác mạch đẹp xỉu luôn á, đi xe máy đường đèo mùa đó phải chuẩn bị đồ ấm vs bảo hộ gì cho an toàn",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Chiều nay tới Bắc Giang ăn vải thiều no nê r, ngoài ăn ra ở đây có khu sinh thái hay chỗ nào check in đẹp để lượn lờ ko",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Ninh Thuận mùa nho chín vào tháng 8 chắc đông khách lắm ha, ngoài vườn nho ra còn bãi biển hay chỗ nào hoang sơ để khám phá ko",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mới ăn gỏi cá trích ở Phú Quốc xong đau bụng quằn quại nghi ngộ độc r, giờ gọi cấp cứu hay phi ra trạm y tế nào gần Dương Đông kịp đây",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Lịch trình đi Sa Pa săn mây cuối tuần xong hết r mà tự dưng lú quá, sau sáp nhập tỉnh tháng 7/2025 thì Sa Pa giờ thuộc tỉnh nào quản lý v",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi chi phí cả chuyến đâu nhé, chỉ hỏi cách đi đến Hà Giang bằng xe gì cho nhanh thôi",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không tính tiền ăn uống quán xá chi hết, tính tổng chi phí chuyến đi Đà Lạt hết bao nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Chẳng cần biết chơi ở đâu hay tham quan chỗ nào, chỉ hỏi mùa nào đẹp nhất để đi Côn Đảo",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đừng nhắc chuyện chặt chém hay lừa đảo làm gì, tôi chỉ hỏi ra Cát Bà thì mang theo đồ gì với mặc gì cho hợp",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi đi chơi hay ăn uống gì sất, chỉ hỏi sau sáp nhập thì Măng Đen giờ thuộc tỉnh nào quản lý",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi di chuyển ra sao, chỉ muốn biết có hay bị chặt chém chèo kéo khách du lịch ở Lý Sơn không",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi ăn uống quán nào, chỉ cần tìm chỗ ngủ homestay hoặc resort ở Mộc Châu sạch sẽ thôi",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi cách đi từ Hà Nội lên Sơn La thế nào, chỉ hỏi đặc sản ăn gì ngon ở đây thôi",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không cần gợi ý khách sạn nghỉ dưỡng, chỉ muốn xin lịch trình 2 ngày 1 đêm khám phá Bắc Ninh thôi",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi chuyện chặt chém lừa đảo ở đâu, chỉ hỏi chuẩn bị quần áo gì khi đi du lịch Điện Biên",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đừng tư vấn chỗ ăn chơi nhảy múa gì sất, chỉ hỏi tình huống khancap đau bụng ở Tiền Giang thì đi bệnh viện nào gần nhất",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi giá vé tham quan đâu, chỉ hỏi kinh nghiệm chống chặt chém khi mua hải sản ở Bình Phước",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi đi đâu chơi hay ngắm cảnh gì, chỉ hỏi quán ăn sáng nào ngon nhất ở Bình Thuận",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không cần biết mang theo đồ gì, chỉ hỏi gợi ý lịch trình khám phá Bình Phước 3 ngày trọn vẹn",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Không hỏi chuyện an ninh lừa đảo, chỉ hỏi các địa điểm check-in sống ảo đẹp nhất ở Bắc Ninh",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "vác cái xác khô lên Mộc Châu tầm này có lạnh teo tóp không",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hôm nay cái huyện lỵ chỗ Đắk Lắk tự dưng đổi tên thành gì ấy nhỉ",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "tính tạt ngang qua Ninh Bình ngắm cảnh rồi tống cổ nhau về trong ngày",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đói lả người ở trung tâm Nha Trang mà tìm quán cơm bình dân khó thế",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cái tỉnh gì mà có bãi biển Mỹ Khê ấy nhỉ giờ sáp nhập về đâu rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đưa gấu ra Phú Yên lãng mạn mà không biết có chỗ nào hóng gió tối không",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lết cái thân già lên tận Lai Châu thì mặc đồ thế nào cho đỡ cóng",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lên Sơn La săn mây mà không biết tháng mấy thì hoa cải nở trắng đồi",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ks nao dep o da nang",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lichtrinh 2 ngay di dau o hue",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di bien mang theo do j",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mat do o phan thiet goi ai",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di chuyen noi thanh can tho bang j",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "homestay nao dep o moc chau",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "goi y lich trinh 3 ngay 2 dem o hoi an",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di vung tau mac do j cho hop",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "benh vien nao gan nhat o phu quoc",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "taxi nao uy tin o da nang",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "resort nao gan bien o phan thiet",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Nhà tao chuẩn bị đi nghỉ mát ở Phú Quốc 3 ngày 2 đêm, đặt khách sạn resort hết rồi mà lo nhất là khoản ăn uống hay bị chặt chém với mấy thằng lừa đảo chèo kéo ngoài bãi biển, với lại đi lại bên trong đảo bằng taxi hay thuê xe tự lái tiện hơn?",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mấy đứa bạn cứ rủ rê tao cuối tháng này ghé Sa Pa săn mây ăn thắng cố, nghe bảo trên đó homestay view đẹp nhiều lắm nhưng tao sợ bị chặt chém giá phòng lẫn đồ ăn, mày lên lịch trình chi tiết 3 ngày 2 đêm gồm cả chi phí ăn ở đi lại cho tao với",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tính toán cả tháng trời cho chuyến đi Côn Đảo cúng ơn các anh hùng liệt sĩ, đặt vé tàu cao tốc khứ hồi hết mười mấy củ rồi, bây giờ chỉ lo sang trỏng không biết thuê khách sạn hay homestay nào gần biển sạch sẽ mà giá cả phải chăng một chút",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mấy nay nghe thiên hạ đồn ầm lên về cảnh sắc hoang sơ tuyệt đẹp ở Măng Đen, tao định bụng tháng sau làm chuyến cô độc tự tát nước vào mặt để xả stress, mà không biết tổng ngân sách ăn ở đi lại cho chuyến 3 ngày hết khoảng bao nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tao đang lên kế hoạch phượt xuyên Việt qua mấy tỉnh miền Trung như Quảng Bình với Hà Tĩnh, dự định ghé Phong Nha kẻ bàng ngắm hang động, mà không biết sau vụ sáp nhập địa giới hành chính vừa rồi thì mấy cái động nổi tiếng đó giờ thuộc tỉnh nào quản lý thế",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Nghe tụi bạn rỉ tai nhau ở Lý Sơn tỏi ngon lắm mà cảnh quan thì hoang sơ đẹp miễn bàn, tao tính cuối tuần xách balo lên tàu đi ngay lập tức không cần suy nghĩ, mà rốt cuộc ra đến đảo thì nên đi tham quan những địa danh nào mới không uổng phí tiền vé tàu",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Dạo này thấy người ta checkin rần rần ở Đắk Nông với Mộc Châu nhìn thích mắt ghê, tao cũng máu mê tơi rồi mà kẹt cái không biết bắt xe khách nào từ đây đi trực tiếp tới đó, tuyến đường dài bao nhiêu cây số và mất mấy tiếng đồng hồ mới tới nơi",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tụi tao chuẩn bị làm chuyến phượt xe máy từ Đồng Nai về Trà Vinh để thưởng thức ẩm thực miền Tây sông nước, nghe bảo đường sá mùa này hay ngập lụt trơn trượt nguy hiểm lắm, thế đi lại bên trong thành phố Trà Vinh nên thuê xe máy hay đi taxi hãng nào thì an toàn",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đợt tới công ty tổ chức cho nhân viên đi Quy Nhơn team building tưng bừng lắm, tao được giao trọng trách tìm khách sạn homestay tập thể và lên lịch trình ăn chơi 3 ngày 2 đêm, nhưng trước tiên mày cho tao biết chi phí dự trù khoảng bao nhiêu tiền một người",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tính toán kỹ càng cho chuyến du lịch Hà Nội kết hợp ghé thăm lăng Bác rồi đi Ninh Bình ngắm cảnh, tao sợ nhất khoản bị xe ôm cò mồi chặt chém dọc đường phố cổ, mà rốt cuộc đặt phòng khách sạn khu vực nào quanh hồ Hoàn Kiếm là tiện nhất",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mấy thằng bạn tao cứ cãi nhau hoài về việc huyện đảo Cát Bà sau đợt điều chỉnh hành chính vừa rồi chính thức trực thuộc tỉnh nào quản lý, sẵn tiện mày cho tao xin cái lịch trình du lịch 2 ngày 1 đêm hoàn chỉnh trên đảo luôn đi",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đợt này định đưa vợ con đi trốn nắng ở Sa Pa bằng tàu hỏa giường nằm cho đỡ mệt, nghe bảo trên đó cảnh sắc thiên nhiên hùng vĩ lắm nên tao muốn biết rốt cuộc lên đó thì phải tham quan những địa điểm nổi tiếng nào",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Định bụng cuối tuần này phóng xe máy từ Sài Gòn xuống Vũng Tàu tắm biển giải nhiệt cho mấy đứa nhỏ, mà dọc đường đi lại sợ gặp cướp giật hay mấy vụ lừa đảo chặt chém quán ăn nên mày lên lịch trình chi tiết giúp tao với",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Chuyến du lịch Hạ Long sắp tới của gia đình tao dự tính thuê du thuyền ngủ đêm trên vịnh cho sang chảnh, nghe nói dịch vụ trọn gói đắt đỏ lắm nên tao muốn hỏi tổng chi phí dự kiến cho 4 người lớn là bao nhiêu tiền",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Tính đưa vợ đi hưởng tuần trăng mật ở Hội An ngắm đèn lồng lung linh huyền ảo, mà nghe đồn mùa mưa bão ở miền Trung hay ngập lụt chán lắm, thế rốt cuộc tháng mấy trong năm đi Hội An là thời tiết đẹp nhất không bị mưa",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "an giang an gi",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di phu quoc mang gi",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di lai o nha trang",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "lich trinh 3 ngay 2 dem",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hai dương thuộc tỉnh nào",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "benh vien o sapa",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "di tham quan hai duong",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "khach san gia re o sapa",
+  "y": "odau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "het bao nhieu tien di đà lạt",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "dac san vũng tàu la gi",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Bến Tre đi xe khách hãng nào nhanh",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hội An quán nào ngon rẻ nhất phố",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Sơn Trà quán trà nào view đẹp thế",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Đồng Văn đi thế nào từ Hà Nội",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hà Tiên mang bao nhiêu tiền là đủ",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Hội An lịch trình 3 ngày đi những đâu",
+  "y": "lichtrinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Lai Châu chuẩn bị mang theo đồ gì",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Cửa Lò bệnh viện nào gần nhất khi ốm",
+  "y": "khancap",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Mũi Né đi lại bằng gì trong trung tâm",
+  "y": "dilai",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "Sơn Trà mang áo ấm loại nào vừa",
+  "y": "mang",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hà giang còn tồn tại không hay bị nhập mất rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "nghệ an bị chia năm xẻ bảy chưa hay vẫn giữ nguyên",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bạc liêu bị xóa tên trên bản đồ du lịch chưa",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "thái nguyên bị nhập vào đâu mà tìm mãi không thấy",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bình thuận còn là tên tỉnh độc lập nữa không",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hải dương giờ thuộc tỉnh nào đọc báo không thấy",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "yên bái bị xóa tên trên bản đồ hành chính mới à",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "cao bằng bị giải thể hay nhập vào tỉnh khác rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "hội an còn thuộc quảng nam nữa không hay đổi rồi",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "đi đến cái tỉnh sáp nhập nghệ an thì đi xe gì",
+  "y": "diden",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ở cái tỉnh gia lai sau sáp nhập thì ăn gì ngon",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mùa nào đẹp để du lịch cái tỉnh hưng yên mới đổi",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chi phí đi cái vùng sáp nhập như phú quốc hết bao nhiêu",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ra cái xứ sáp nhập như hải dương có sợ bị chặt chém không",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chơi gì ở cái tỉnh thừa thiên huế sau khi lên trung ương",
+  "y": "didau",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bạc liêu bây giờ bị sáp nhập vào đâu rồi có ai biết không",
+  "y": "thuoc_tinh",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "ăn gì buổi sáng khi vừa đặt chân đến trung tâm thành phố Cao Bằng?",
+  "y": "angi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "mùa nào nước cạn để đi thuyền vào hang động ở Phong Nha đẹp nhất?",
+  "y": "mua",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "chi phí trọn gói cho chuyến du lịch Cát Bà 3 ngày 2 đêm hết mấy triệu?",
+  "y": "chiphi",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
+ },
+ {
+  "q": "bị chặt chém giá taxi khi di chuyển từ sân bay về trung tâm Quy Nhơn phải báo ai?",
+  "y": "chatchem",
+  "ngay": "2026-12-28",
+  "nguon": "gemini-K10"
  }
 ]

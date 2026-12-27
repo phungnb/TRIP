@@ -145,6 +145,9 @@
     if (!best || A.isPlaceName(best.k)) return null;
     var it = A.findItem(best.k);
     if (it && it.s >= 90 && it.best.fm.length >= best.k.length) return null;
+    /* "Bảo tàng Lịch sử TP.HCM": app có trang riêng tên dài hơn phần vừa khớp ("bảo tàng lịch sử" của Bảo tàng Lịch sử quốc gia) thì trả trang đó */
+    var rt = A.findItem(A.rest(q));
+    if (rt && rt.s >= 95 && !rt.ambiguous && rt.best.fm.length > best.k.length) return null;
     return best.x;
   };
   A.answerKhoThem = function (x) {
