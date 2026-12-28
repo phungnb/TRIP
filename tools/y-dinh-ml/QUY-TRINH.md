@@ -432,6 +432,47 @@ Nhãn sai nhiều nhất ở nửa kiểm: `gia` 5/13 đúng (gồm lỗi chấm
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 80,3%, 83,3% và 79,4%, đều dưới 85%.
 
+### Vòng tự học 2026-12-29 (02h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt: K3, K8, K10 (105 câu) bằng gemini-4-hydrogen, 7 kiểu còn lại (245 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen ở các kiểu khác trả 503 hoặc quá giờ chờ. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 7, bỏ cờ nhập nhằng 81, thêm cờ 0. Còn 301 câu: `dot/2026-12-29-02-tu-hoc-hoc.json` 154, `-kiem.json` 147 (bỏ 46 câu nhập nhằng, 3 câu trùng).
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm và không sửa gì sau đó. Bản sửa thử gồm bản vá của vòng 28/12 14h cộng quy tắc mới từ nửa học. Bản này **không** được đưa vào app, lưu ở `dot/2026-12-29-02-de-xuat-quy-tac.patch` (thay cho bản vá 28/12 14h).
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (147) | 81,6% (120) | 81,0% (119) (tụt 1 câu: trượt cổng) |
+| Nửa học mới (154) | 80,5% | 95,5% |
+| Bộ Gemini (350) | 78,6% | 79,4% |
+| kho-kiem (152) | 60,5% | 60,5% |
+| tu-hoc-07-kiem 24/12 (154) | 83,8% | 83,8% |
+| tu-hoc-19-kiem 24/12 (149) | 87,2% | 87,9% |
+| tu-hoc-07-kiem 25/12 (147) | 84,4% | 85,0% |
+| tu-hoc-02-kiem 26/12 (154) | 86,4% | 86,4% |
+| tu-hoc-14-kiem 26/12 (132) | 78,0% | 78,0% |
+| tu-hoc-02-kiem 27/12 (160) | 80,0% | 81,9% |
+| tu-hoc-14-kiem 27/12 (142) | 81,0% | 83,1% |
+| tu-hoc-02-kiem 28/12 (150) | 85,3% | 86,0% |
+| tu-hoc-14-kiem 28/12 (141) | 79,4% | 80,1% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+| Ngân hàng / live / ngoài dữ liệu | | 955/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm: chỉ 1 câu đổi kết quả, từ đúng thành sai ("bà con làm thời vụ gặt lúa bậc thang thì đi tháng mấy là lúa chín": từ "làm thời vụ" mới thêm kéo sang ngoài phạm vi). Phần lớn quy tắc mới là về ngoài phạm vi, mà nửa kiểm này bản đang chạy đã đúng 9/9 câu ngoài phạm vi, nên không còn chỗ để tăng. Các bộ kiểm cũ không câu nào từ đúng thành sai, nhưng đã dùng để thử ngược nên không phải phép đo độc lập. `npm test` không chạy đủ bộ vì app giữ nguyên như `main`; CI chạy các bộ thử của app.
+
+Quy tắc mới trong bản vá (từ nửa học vòng này):
+- Ngoài phạm vi: xin việc, tuyển người, làm thời vụ; mua rẫy, giá đất theo mét vuông; đổi tiền Yên, Baht; đi Hàn Quốc, Đài Loan, châu Âu; thuê ở theo tháng.
+- "Nên chọn nhà xe nào" là đi đến; "xếp giùm thứ tự đi A với B" là lịch trình; "mua quà gì biếu" là đặc sản; "bận đồ thế nào" là mang đồ; "khám bệnh ở đâu" là khẩn cấp; "chỗ nào ngủ" là chỗ ngủ.
+- "Sa Pa giờ thuộc tỉnh nào mà bắt xe ... mất mấy tiếng": trả lời vế sau chữ "mà".
+- "Tuần sau lên Lào Cai lạnh thì mặc áo gì" là mang đồ, không từ chối như hỏi thời tiết theo ngày.
+
+Thử ngược đã bắt được và sửa trước khi chốt: "Đồi Yên Ngựa", "gà đồi Tiên Yên" bị đọc thành đổi tiền Yên; "bán đồ", "lên đó" bị đọc thành "bận đồ", "lên đồ".
+
+Vòng sau: áp bản vá rồi đo trên nửa kiểm mới của vòng đó. Câu "làm thời vụ gặt lúa" ở nửa kiểm nên không được dùng để sửa.
+
+Dạy lại lớp đầu ra (thêm 232 câu nửa học của vòng 28/12 14h và vòng này, đo cùng bản vá): câu thử mẫu 94,5% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. Không dùng; câu nửa học chưa thêm vào `cau-that.json`.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 83,3%, 79,4% và 81,6%, đều dưới 85%. Nhưng 4 trong 7 vòng gần nhất (26/12 02h, 27/12 14h, 28/12 14h, vòng này) quy tắc thêm tay không giúp câu mới.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
