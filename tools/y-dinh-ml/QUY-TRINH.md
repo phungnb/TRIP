@@ -399,6 +399,39 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 77,5%, 80,3% và 83,3%, đều dưới 85% nhưng đang tăng dần.
 
+### Vòng tự học 2026-12-28 (14h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt: K3 (35 câu) bằng gemini-4-hydrogen, 9 kiểu còn lại (315 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest và gemini-4-hydrogen (các kiểu khác) trả 429. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 13, bỏ cờ nhập nhằng 107, thêm cờ 16. Còn 287 câu: `dot/2026-12-28-14-tu-hoc-hoc.json` 146, `-kiem.json` 141.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm và không sửa gì sau đó. Bản sửa **không** được đưa vào app, lưu ở `dot/2026-12-28-14-de-xuat-quy-tac.patch`.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (141) | 79,4% (112) | 79,4% (112) (không tăng: trượt cổng) |
+| Nửa học mới (146) | 89,7% | 95,9% |
+| Bộ Gemini (350) | 78,6% | 78,9% |
+| tu-hoc-07-kiem 25/12 (147) | 84,4% | 85,0% |
+| 11 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm: không câu nào đổi kết quả. Đây là vòng thứ 3 trong 6 vòng gần nhất (26/12 02h, 27/12 14h, vòng này) mà quy tắc thêm tay không giúp câu mới. `npm test` không chạy lại đủ bộ vì app giữ nguyên như `main`; CI chạy các bộ thử của app.
+
+Nội dung bản vá (lấy từ nửa học của vòng này và các vòng trước):
+- "Cò bay thẳng cánh" bị đọc là "bay thẳng" nên câu hỏi giá vé ở An Giang ra đường bay.
+- `index.js`: "đảo Phú Quý trực thuộc tỉnh nào" đang trả cách ra đảo, chưa nói tỉnh; bản vá trả "Đảo Phú Quý thuộc Lâm Đồng" trước.
+- "Mùa này, mùa đông ... có mưa, có sương mù không" là hỏi mùa, không từ chối như hỏi thời tiết hôm nay.
+- "Đi bộ nửa đêm có sao không" là an toàn; "đi bộ quanh X mất bao lâu" là đi lại; "chợ đêm X ở đâu" là chỗ chơi; "chỗ nào chơi miễn phí" không phải hỏi giá.
+- Vế phủ định nhận thêm "đừng/khỏi tư vấn, gợi ý, chỉ, kể, hỏi, nhắc"; tỉnh mới nhận thêm "tỉnh X giờ là gì", "bản đồ hành chính mới ... nằm ở đâu", "thuộc tỉnh thành nào"; vé máy bay đi nước ngoài là ngoài phạm vi.
+
+Vòng sau có thể áp bản vá rồi đo trên nửa kiểm mới của vòng đó. Điểm yếu đã biết của bản vá: "vé tàu tham quan vịnh ... bao nhiêu tiền" không còn ra bảng tổng chi phí nhưng vẫn chưa ra giá vé.
+
+Dạy lại lớp đầu ra (thêm 113 câu nửa học, đo cùng bản vá): câu thử mẫu 94,5% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. Không dùng; câu nửa học chưa thêm vào `cau-that.json`.
+
+Nhãn sai nhiều nhất ở nửa kiểm: `gia` 5/13 đúng (gồm lỗi chấm đã biết: hỏi giá thuê xe, vé máy bay), `khancap` 8/12, `odau` 7/11. Nửa kiểm mới tính cả câu hỏi giá thuê xe là `gia`, nên khó hơn một chút so với cách chấm chỉ xét câu trả lời.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 80,3%, 83,3% và 79,4%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

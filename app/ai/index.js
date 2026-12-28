@@ -50,8 +50,6 @@
       var ti = rest && !A.isPlaceName(rest) ? A.findItem(rest) : null;
       if (ti && ti.s >= 95 && !ti.ambiguous) { var te = ti.best; return { kind: "item", html: '<p class="ask-old">' + A.esc(te.x.name.split(" (")[0]) + ' thuộc ' + A.esc(te.prov.name) + '.</p>' + A.answerItem(te, []), ent: { item: te, prov: te.prov.id } }; }
       if (E.prov && (E.prov.old || E.prov.kind === "alias" || !E.area)) return { kind: "belongs", html: A.answerBelongs(E.prov, I), ent: { prov: E.prov.prov.id } };
-      /* "đảo Phú Quý trực thuộc tỉnh nào": trước đây trả cách ra đảo */
-      if (E.isle && !E.area && provById(E.isle.prov)) { var ip = provById(E.isle.prov); return { kind: "belongs", html: '<p class="ask-old">Đảo ' + A.esc(E.isle.name) + ' thuộc ' + A.esc(ip.name) + '.</p>' + A.answerIsle(E.isle, I), ent: { isle: E.isle.id } }; }
       if (E.area) { var ap = provById(E.area.prov); return { kind: "belongs", html: A.answerBelongs({ prov: ap, old: E.area.old && E.area.old !== ap.name ? E.area.old : "", alias: "", kind: "area" }, I), ent: { area: E.area.id } }; }
     }
     /* so sánh 2 nơi */
