@@ -14,8 +14,8 @@
     ["ngoai_mien", /\bdoi (.{2,30} )?(sang|ra|ve) tien viet\b|\bdoi (tien|dong) (yen|baht|bat thai|won)\b/, /\b(ga|qua|len|ngon) doi\b/],
     /* xin việc, tuyển người, làm thời vụ */
     ["ngoai_mien", /\b(xin (di |vao )?lam|tuyen (nguoi|nhan cong|sinh vien)|(viec|khach san|nhan vien|phuc vu) thoi vu|thoi vu .{0,12}theo (ngay|thang)|luong lau)\b/, /\bxin lam (quen|phien)\b/],
-    /* ở hẳn, thuê ở theo tháng */
-    ["ngoai_mien", /\b(bo viec|dinh cu|sinh song lau dai|co dinh lau dai|phong tro .{0,60}(1|mot|moi|theo) thang)\b/],
+    /* ở hẳn, thuê ở theo tháng ("bỏ việc đi Đà Lạt chơi 3 ngày" vẫn là du lịch) */
+    ["ngoai_mien", /\b((di|visa|thu tuc|xin|muon) dinh cu|dinh cu (o )?nuoc ngoai|sinh song lau dai|co dinh lau dai|phong tro .{0,60}(1|mot|moi|theo) thang)\b/],
     /* đi du lịch nước ngoài */
     ["ngoai_mien", /\b(di|sang|bay) ((du lich|choi|tour) )*(han quoc|nhat ban|dai loan|singapore|hong kong|malaysia|indonesia|chau au)\b|\btour (du lich )?(thai lan|campuchia|trung quoc|han quoc|nhat ban)\b|\bve may bay .{0,30}\b(di|sang) (han quoc|nhat ban|dai loan|singapore|hong kong|thai lan)\b/, /\b(khach|giong|nhu(?! the nao))\b/],
     ["ngoai_mien", /\b((sang|qua)( ben)? (lao(?! (cai|bao|xao))|campuchia|thai lan|trung quoc)|qua bien gioi)\b/, /\b(cua khau|cot moc|gan|ngam|nhin|giap)\b/],
