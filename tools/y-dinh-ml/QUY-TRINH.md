@@ -516,6 +516,66 @@ Biết mà chưa sửa: hỏi giá thuê xe, giá vé tàu xe vẫn bị chấm 
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 79,4%, 81,6% và 83,0%, đều dưới 85%.
 
+### Vòng tự học 2026-12-29 (20h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (#94): K1, K3, K4, K10 (140 câu) bằng gemini-4-hydrogen, 6 kiểu còn lại (210 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen ở các kiểu khác trả 429, 502, 503 hoặc quá giờ chờ. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 2, bỏ cờ nhập nhằng 90, thêm cờ 3. Còn 318 câu: `dot/2026-12-29-20-tu-hoc-hoc.json` 161, `-kiem.json` 157 (bỏ 29 câu nhập nhằng, 3 câu trùng).
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ bỏ hoặc thu hẹp quy tắc theo câu thử ngược tự đặt và khi đọc lại diff, không theo câu nửa kiểm; điểm nửa kiểm không đổi.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (157) | 69,4% (109) | 70,1% (110) |
+| Nửa học mới (161) | 75,8% | 93,2% |
+| Bộ Gemini (350) | 79,4% | 79,4% |
+| kho-kiem (152) | 60,5% | 60,5% |
+| tu-hoc-07-kiem 24/12 (154) | 83,8% | 83,8% |
+| tu-hoc-19-kiem 24/12 (149) | 87,9% | 88,6% |
+| tu-hoc-07-kiem 25/12 (147) | 85,0% | 85,7% |
+| tu-hoc-02-kiem 26/12 (154) | 87,0% | 88,3% |
+| tu-hoc-14-kiem 26/12 (132) | 78,8% | 78,8% |
+| tu-hoc-02-kiem 27/12 (160) | 81,9% | 83,1% |
+| tu-hoc-14-kiem 27/12 (142) | 83,1% | 83,8% |
+| tu-hoc-02-kiem 28/12 (150) | 86,0% | 86,0% |
+| tu-hoc-14-kiem 28/12 (141) | 80,9% | 80,9% |
+| tu-hoc-02-kiem 29/12 (147) | 83,7% | 83,7% |
+| tu-hoc-14-kiem 29/12 (153) | 85,6% | 85,6% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+| Ngân hàng / live / ngoài dữ liệu | | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề (vòng này không bốc trúng "ăn uống"):
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Đi lại tại chỗ | 14/32 | 15/32 |
+| Phương tiện đến nơi | 8/17 | 8/17 |
+| Đặc sản | 37/49 | 37/49 |
+| Làng nghề | 24/30 | 24/30 |
+| Địa điểm tham quan | 26/29 | 26/29 |
+
+**Nửa kiểm chỉ tăng 1 câu, nằm trong sai số: chưa chứng minh được là trợ lý hiểu câu mới tốt hơn.** Nửa học tăng 17 điểm mà nửa kiểm gần như đứng yên, nên phần lớn là thuộc câu. Các bộ kiểm cũ không câu nào từ đúng thành sai (thêm 7 câu đúng), nhưng đã dùng để thử ngược nên không phải phép đo độc lập.
+
+Nửa kiểm trước khi sửa thấp hẳn các vòng trước (69,4% so với 79–83%): đề mới dồn vào chủ đề khó. Hai chủ đề yếu rõ là đi lại tại chỗ và phương tiện đến nơi, đều dưới 50%.
+
+Thay đổi có ích thấy rõ trong câu trả lời thật:
+- "Vé máy bay đi Đà Nẵng bao nhiêu tiền" trước trả tổng chi phí 3 ngày 2 đêm, nay trả khoảng giá vé trong mục đi đến. Hỏi gộp với ăn ở, khách sạn, số ngày thì vẫn ra tổng chi phí.
+- "Thác Vũ Môn giá vé bao nhiêu", "làng kim hoàn Kế Môn giá vé bao nhiêu" trước trả danh sách món ăn (chữ "Môn" bị đọc là "món"), nay trả đúng địa danh.
+- "Để quên ví, giấy tờ trên taxi", "khi lạc ở ..." ra số khẩn cấp.
+- "Từ bến xe lên phố cổ", "từ ga về resort", "từ sân bay về thị trấn", "thuê xe máy ở đâu" ra đi lại tại chỗ.
+
+Quy tắc khác: đi mùa nào, tầm nào trời quang (mùa); chia lịch, xin lịch trình, đi hướng nào trước (lịch trình); góc nào sống ảo (chỗ chơi); quán phở nào, làm quà mua hãng nào (ăn, đặc sản); tốn tất cả bao nhiêu, kham nổi không (chi phí); tuyển phụ bếp, trả lương, xuất khẩu nông sản, đất đang sốt (ngoài phạm vi).
+
+Thử ngược đã bắt được và sửa:
+- "vé Pù Luông bao nhiêu", "vé suối Lương bao nhiêu" bị đọc là hỏi lương; "bãi tắm nào đẹp" bị đọc là "tầm nào đẹp".
+- "với tiền phòng", "với vịnh Lan Hạ" trùng "vòi tiền", "vòi vĩnh"; "chán đi gì" trùng "chân đi gì"; "tuyến phụ" trùng "tuyển phụ".
+- Bỏ 2 quy tắc "xách đồ lên máy bay" và "say sóng uống thuốc gì": nhãn đúng nhưng câu trả lời chỉ là danh sách đồ mang chung, không trả lời điều được hỏi.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 480 câu nửa học của 4 vòng gần nhất): câu thử mẫu 94,4% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` giữ bản cũ; câu nửa học chưa thêm vào `cau-that.json`.
+
+Biết mà chưa sửa: hỏi giá vé xe, vé tàu, giá thuê xe vẫn bị chấm sai nhãn `gia` (nửa kiểm 2/11); "ví tiền", "giấy tờ" để quên thì trả số khẩn cấp chung, chưa có cách liên hệ hãng taxi.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 81,6%, 83,0% và 69,4%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
