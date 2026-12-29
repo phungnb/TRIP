@@ -50,6 +50,8 @@
       var ti = rest && !A.isPlaceName(rest) ? A.findItem(rest) : null;
       if (ti && ti.s >= 95 && !ti.ambiguous) { var te = ti.best; return { kind: "item", html: '<p class="ask-old">' + A.esc(te.x.name.split(" (")[0]) + ' thuộc ' + A.esc(te.prov.name) + '.</p>' + A.answerItem(te, []), ent: { item: te, prov: te.prov.id } }; }
       if (E.prov && (E.prov.old || E.prov.kind === "alias" || !E.area)) return { kind: "belongs", html: A.answerBelongs(E.prov, I), ent: { prov: E.prov.prov.id } };
+      /* "đảo Phú Quý trực thuộc tỉnh nào": trước đây trả cách ra đảo */
+      if (E.isle && !E.area && provById(E.isle.prov)) { var ip = provById(E.isle.prov); return { kind: "belongs", html: '<p class="ask-old">Đảo ' + A.esc(E.isle.name) + ' thuộc ' + A.esc(ip.name) + '.</p>' + A.answerIsle(E.isle, I), ent: { isle: E.isle.id } }; }
       if (E.area) { var ap = provById(E.area.prov); return { kind: "belongs", html: A.answerBelongs({ prov: ap, old: E.area.old && E.area.old !== ap.name ? E.area.old : "", alias: "", kind: "area" }, I), ent: { area: E.area.id } }; }
     }
     /* so sánh 2 nơi */
@@ -212,7 +214,7 @@
     /* câu đã nói thẳng "lừa đảo", "chặt chém" thì mô hình không được đổi thành hỏi chỗ chơi; "ăn gì để không say sóng" không thành hỏi món; metro chỉ chạy trong thành phố nên không thành hỏi đường đi đến */
     var Y_ML = ["diden", "dilai", "angi", "odau", "mua", "gia", "chiphi", "lichtrinh", "chatchem", "mang", "didau", "khancap", "thuoc_tinh"];
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
-    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
+    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(G.y === "thuoc_tinh" && I.intent !== "ngoai_mien" && A.cacVe(q).length > 1) && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;

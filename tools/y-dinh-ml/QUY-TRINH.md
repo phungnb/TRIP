@@ -473,6 +473,49 @@ Dạy lại lớp đầu ra (thêm 232 câu nửa học của vòng 28/12 14h v�
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 83,3%, 79,4% và 81,6%, đều dưới 85%. Nhưng 4 trong 7 vòng gần nhất (26/12 02h, 27/12 14h, 28/12 14h, vòng này) quy tắc thêm tay không giúp câu mới.
 
+### Vòng tự học 2026-12-29 (14h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt: K1 (35 câu) bằng gemini-4-hydrogen, 9 kiểu còn lại (315 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen ở các kiểu khác trả 429, 503 hoặc quá giờ chờ. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 9, bỏ cờ nhập nhằng 118, thêm cờ 5. Còn 311 câu: `dot/2026-12-29-14-tu-hoc-hoc.json` 158, `-kiem.json` 153 (bỏ 34 câu nhập nhằng, 5 câu trùng).
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp 1 quy tắc ("bỏ việc", "định cư") theo câu thử ngược tự đặt; điểm nửa kiểm không đổi.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (153) | 83,0% (127) | 85,6% (131) |
+| Nửa học mới (158) | 85,4% | 94,9% |
+| Bộ Gemini (350) | 78,6% | 79,4% |
+| kho-kiem (152) | 60,5% | 60,5% |
+| tu-hoc-07-kiem 24/12 (154) | 83,8% | 83,8% |
+| tu-hoc-19-kiem 24/12 (149) | 87,2% | 87,9% |
+| tu-hoc-07-kiem 25/12 (147) | 84,4% | 85,0% |
+| tu-hoc-02-kiem 26/12 (154) | 86,4% | 87,0% |
+| tu-hoc-14-kiem 26/12 (132) | 78,0% | 78,8% |
+| tu-hoc-02-kiem 27/12 (160) | 80,0% | 81,9% |
+| tu-hoc-14-kiem 27/12 (142) | 81,0% | 83,1% |
+| tu-hoc-02-kiem 28/12 (150) | 85,3% | 86,0% |
+| tu-hoc-14-kiem 28/12 (141) | 79,4% | 80,9% |
+| tu-hoc-02-kiem 29/12 (147) | 81,6% | 83,7% |
+| tu-hoc-kiem vòng 1 / 2 / 3 | 95,4 / 90,8 / 90,0% | 95,4 / 90,8 / 90,0% |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+**Mức tăng nhỏ, đừng coi là chắc chắn.** Nửa kiểm: 4 câu sai thành đúng, không câu nào đúng thành sai. Trong đó 1 câu ("mua quà gì về biếu sếp") do người soát đổi nhãn `mang` thành `angi` khi quy tắc đã có, và câu trả lời thật vẫn chưa dùng được (trả gợi ý cặp đôi); bỏ câu này thì là 127 lên 130. Cả 3 câu còn lại là từ chối đúng câu ngoài phạm vi (xin làm hướng dẫn viên, tour Singapore, tour Nhật Bản). Các bộ kiểm cũ không câu nào từ đúng thành sai nhưng đã dùng để thử ngược nên không phải phép đo độc lập.
+
+Đưa vào app bản vá `dot/2026-12-29-02-de-xuat-quy-tac.patch` (gồm cả bản vá 28/12 14h) cộng quy tắc mới từ nửa học vòng này:
+- `index.js`: câu nhiều vế mà quy tắc đã đọc ra ý khác thì mô hình không được đổi thành tỉnh mới ("Thanh Hóa sáp nhập với tỉnh nào rồi, từ bến xe Phía Nam đi xe khách ra sao").
+- "Nên đi tàu cao tốc hay bay" là đi đến; "đi A trước hay ghé B trước" là lịch trình; đều không phải so sánh 2 nơi.
+- "Tối nay ... trời lạnh, quán nào mở khuya" hỏi quán, không từ chối như hỏi thời tiết theo ngày. "Mưa dầm ... thì di chuyển bằng grab hay taxi", "thuê xe ở đâu" là đi lại.
+- "Bị móc túi kêu ai" là khẩn cấp; "nằm ở tỉnh nào" là tỉnh mới; "thuê xe máy ở bến xe đi lại thế nào" là đi lại; "vé bao nhiêu tiền" không còn ra tổng chi phí.
+- Ngoài phạm vi: tour nước ngoài, đổi tiền tệ, thi công chức, thủ tục mở quán.
+- Vế cuối chỉ kể dự định ("tính đặt phòng mà sợ hết chỗ") thì trả lời câu hỏi ở vế trước.
+
+Thử ngược đã bắt được và sửa: "bậc thang" bị đọc thành "thời vụ ... tháng" (nên hỏi mùa lúa chín bị từ chối) và bỏ "làm thời vụ"; "bao nhiêu tiền vé khách sạn"; "tính luôn giá thuê xe"; "bỏ việc đi Đà Lạt chơi 3 ngày" bị từ chối. Ba lỗi đầu lộ ra từ các bộ kiểm cũ (bước 12), không phải nửa kiểm mới; riêng lỗi "bậc thang" sửa theo 1 câu của tu-hoc-02-kiem 29/12, nên điểm bộ đó cao hơn thực 1 câu.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 349 câu nửa học của 3 vòng gần nhất): câu thử mẫu 94,5% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` giữ bản cũ; câu nửa học chưa thêm vào `cau-that.json`.
+
+Biết mà chưa sửa: hỏi giá thuê xe, giá vé tàu xe vẫn bị chấm sai nhãn `gia`; hỏi mùa ở Lý Sơn ra thẻ đảo (có dòng mùa nhưng nằm dưới cách đi); "từ trung tâm Hà Nội ra Bãi Cháy" ra đi lại.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 79,4%, 81,6% và 83,0%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
