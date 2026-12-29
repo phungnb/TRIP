@@ -19,6 +19,9 @@ Bạn đóng vai NGƯỜI DÙNG VIỆT NAM KHÓ TÍNH NHẤT, gõ trên điện 
 Tên nơi dùng: {NOI}, và các khu nổi tiếng như Sa Pa, Hội An, Đà Lạt, Phú Quốc, Côn Đảo, Hạ Long, Mũi Né, Quy Nhơn, Phong Nha, Mộc Châu, Hà Giang, Cát Bà, Lý Sơn, Tam Đảo, Măng Đen.
 CẤM: Bình Ba, Bình Hưng; số điện thoại, email, tên người thật.
 
+CHỦ ĐỀ ƯU TIÊN của đợt này: {CHUDE}
+Ít nhất 2/3 số câu xoay quanh chủ đề này; nhãn vẫn theo ý thật của từng câu, không theo chủ đề.
+
 Viết đúng {SO} câu thuộc KIỂU: {KIEU}
 Trộn đều các nhãn (mỗi nhãn ít nhất 2 câu nếu hợp với kiểu). Đa dạng nơi, không lặp khuôn câu.
 Chỉ in ra MỘT mảng JSON, không giải thích, không ```:
