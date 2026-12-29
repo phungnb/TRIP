@@ -576,6 +576,61 @@ Biết mà chưa sửa: hỏi giá vé xe, vé tàu, giá thuê xe vẫn bị ch
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 81,6%, 83,0% và 69,4%.
 
+### Vòng tự học 2026-12-30 (02h, giờ Việt Nam): không đạt bước tự duyệt, không sửa app
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề: K1–K6 (210 câu) bằng gemini-4-hydrogen, K7–K10 (140 câu) bằng gemini-3.5-flash-lite; gemini-pro-latest trả 429, gemini-4-hydrogen ở 4 kiểu cuối trả 429 hoặc 503. Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 16, bỏ cờ nhập nhằng 70, thêm cờ 2. Còn 320 câu: `dot/2026-12-30-02-tu-hoc-hoc.json` 164, `-kiem.json` 156 (bỏ 28 câu nhập nhằng, 2 câu trùng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp theo câu thử ngược tự đặt; điểm nửa kiểm không đổi. Bản sửa **không** được đưa vào app, lưu ở `dot/2026-12-30-02-de-xuat-quy-tac.patch`.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (156) | 78,8% (123) | 79,5% (124) |
+| Nửa học mới (164) | 75,6% | 89,6% |
+| Bộ Gemini (350) | 79,4% (278) | 79,7% (279) |
+| tu-hoc-19-kiem 24/12 (149) | 88,6% | 89,3% |
+| tu-hoc-07-kiem 25/12 (147) | 85,7% | 86,4% |
+| tu-hoc-02-kiem 28/12 (150) | 86,0% | 86,7% |
+| tu-hoc-14-kiem 28/12 (141) | 80,9% | 81,6% |
+| tu-hoc-02-kiem 29/12 (147) | 83,7% | 84,4% |
+| tu-hoc-20-kiem 29/12 (157) | 70,1% | 70,7% |
+| 10 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | | 955/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Đi lại tại chỗ | 9/17 | 9/17 |
+| Địa điểm tham quan | 35/46 | 35/46 |
+| Ăn uống | 10/13 | 11/13 |
+| Đặc sản | 27/32 | 27/32 |
+| Phương tiện đến nơi | 27/31 | 27/31 |
+| Làng nghề | 15/17 | 15/17 |
+
+**Vì sao không đưa vào app dù nửa kiểm tăng 1 câu.** Câu duy nhất đổi từ sai sang đúng là "đà lạt bị sáp nhập chưa, tìm nhà nghỉ gần quán ăn sáng ở đâu?". Nhãn đúng hơn (chỗ ngủ thay vì ăn), nhưng câu trả lời trước và sau giống hệt nhau và đều sai: một quán bánh xèo ở Gia Lai. Bước 12 đòi câu trả lời phải dùng được, không chỉ đúng nhãn. Sửa câu này thì phải dùng nửa kiểm, trái luật. Vậy trên câu mới, bản sửa chưa giúp người dùng thêm câu nào.
+
+Điểm tốt của bản vá: các bộ kiểm cũ thêm 7 câu đúng, không câu nào từ đúng thành sai. Các bộ này đã dùng để chống tụt nên không phải phép đo độc lập.
+
+Nội dung bản vá (từ nửa học vòng này):
+- Câu kể từ 25 chữ, vế cuối tự nó là câu hỏi ra ý thì trả lời vế cuối, cả ý lẫn giá, giờ, mùa. Có vế nào là chuyện khẩn cấp thì giữ cách đọc cả câu.
+- "vô" giọng miền Nam đọc như "vào" (trừ vô cùng, vô lý, vô tư...); "xe bus" đọc như "xe buýt".
+- Khẩn cấp: bị móc túi mất ví, sơ cứu, xây xẩm, ngã khuỵu, khám chữa bệnh. Chặt chém: giữ cccd, bắt đền lỗi.
+- Ngoài phạm vi: tuyển thợ lương bao nhiêu, thuê đất nông nghiệp, thuê cửa hàng theo hợp đồng, mua xe máy cũ.
+- Chỗ chơi: xem múa rối ở đâu, có làng nghề nào, có chỗ nào chạy nhảy. Món: gần bến xe có đặc sản gì, thèm gì nóng. Lịch trình: xoay sao cho kịp, gom cụm nào. Chi phí: cầm chục củ có đủ không.
+
+Thử ngược đã bắt được và sửa: "bật đèn lồng" bị đọc là "bắt đền"; "sợ bị móc túi" bị đọc là đã mất đồ; "thuê đất làm lều cắm trại"; "vô Lý Sơn" lẫn với "vô lý"; "xem mua vé" lẫn với "xem múa". Bỏ quy tắc "1 chai, 1 ổ ... bao nhiêu tiền": nhãn đúng nhưng câu trả lời ra giá vé Mũi Né.
+
+Cũng đã thử hạ ngưỡng cho mô hình đè quy tắc (0,9 xuống 0,8 đến 0,5): nửa học mới tăng tối đa 4 câu nhưng nửa học các vòng 28–29/12 tụt 7 đến 45 câu. Giữ 0,9.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 611 câu nửa học của 5 vòng gần nhất): câu thử mẫu 94,4% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` và `cau-that.json` giữ bản cũ.
+
+Biết mà chưa sửa: hỏi giá vé xe, vé tàu, thuê xe bị chấm sai nhãn `gia`, dù 4 câu thử đọc lại có 3 câu trả lời đã có khoảng giá. Đây là lỗi của cách chấm, nên sửa `cham-dot.mjs` riêng một lần rồi đo lại mọi mốc. `npm test`: phần chạy bằng Node đạt; phần trình duyệt không chạy được vì máy không có Chromium, CI chạy phần này.
+
+Vòng sau: áp bản vá rồi đo trên nửa kiểm mới của vòng đó.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 83,0%, 69,4% và 78,8%. Chủ đề yếu nhất vẫn là đi lại tại chỗ.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
