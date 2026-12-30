@@ -322,7 +322,7 @@
     if (A.marked(q)) q = String(q).replace(/(^|\s)vô(?=\s+(?!(cùng|tư|tình|lý(?! sơn)|lí|số|vàn|ích|vị|hạn|địch|cực|duyên|can|gia|tận|đối|tội|hình|tâm|danh|nghĩa|dụng)(\s|$|[?.,!])))/gi, "$1vào");
     /* "xuống Hà Tiên đi ăn khuya thì nên đặt khách sạn đường nào": phần sau chữ "thì" cuối cùng tự nó là câu hỏi ra ý thì đó là điều cần hỏi, phần trước là hoàn cảnh */
     var mt = String(q).match(/^(.+)\s(?:thì|thi)\s+(.+)$/i);
-    if (mt && A.fold(mt[1]).split(" ").length >= 4 && A.fold(mt[2]).split(" ").length >= 4 && HOI.test(A.fold(mt[2])) && !DANG_NGUY.test(A.fold(q))) { var yd = motVe(mt[1]), yt = motVe(mt[2]); if (yt && GIU_THI.indexOf(yd) < 0 && GIU_SAU.indexOf(yt) < 0 && !(yt === "diden" && /\btrung tam\b|\b(ga|san bay|ben xe)\b.*\bve\b/.test(A.fold(mt[1]))) && !(yt === "didau" && /\bdoi (bung|meo|hoa mat|la|ra|run|xiu)\b/.test(A.fold(mt[1])))) return yt; }
+    if (mt && A.fold(mt[1]).split(" ").length >= 4 && A.fold(mt[2]).split(" ").length >= 4 && HOI.test(A.fold(mt[2])) && !DANG_NGUY.test(A.fold(q))) { var yd = motVe(mt[1]), yt = motVe(mt[2]); if (yt && GIU_THI.indexOf(yd) < 0 && GIU_SAU.indexOf(yt) < 0 && !(yt === "diden" && /\btrung tam\b|\b(ga|san bay|ben xe)\b.*\bve\b/.test(A.fold(mt[1]))) && !(yt === "didau" && /\bdoi (bung|meo|hoa mat|la|ra|run|xiu)\b/.test(A.fold(mt[1]))) && !(yt === "odau" && /^(bat|thue|don|mua|goi) (xe )?o\b/.test(A.fold(mt[2]))) && !(yt === "didau" && /\blich\b/.test(A.fold(mt[2])))) return yt; }
     var f = noNames(A.fold(q), q); if (!/(^| )tu /.test(f)) f = f.replace(/\bxe bus\b/g, "xe buyt");
     /* thời tiết theo ngày (giữ dấu để không lẫn "mưa" với "mùa") */
     var ql = String(q).toLowerCase();

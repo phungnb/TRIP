@@ -262,6 +262,8 @@
     }
     /* "resort nào có bãi biển riêng ở Phú Yên": hỏi chỗ ngủ ở 1 nơi đã nêu, không phải hỏi bãi biển nào đẹp */
     if (gy && I.intent === "odau" && /\b(khach san|homestay|resort|villa) nao\b/.test(f) && gy.trong) gy = null;
+    /* "chạy đèo ở Hà Giang bị té gãy tay, gọi cứu hộ ở đâu": đang gặp nạn thì ra số khẩn cấp, không gợi ý đèo đẹp */
+    if (gy && I.intent === "khancap") gy = null;
     /* vế cần hỏi là giá 1 thứ: phần kể có nhắc tháng, tuyết, hoa cũng không trả gợi ý nơi đi */
     if (gy && tach && !I.intent && I.want.indexOf("price") >= 0) gy = null;
     if (!res && gy) { var gyh = A.answerGoiY(q, gy); if (gyh) res = { kind: "goiy", html: gyh, ent: gy.trong ? (gy.trong.a ? { area: gy.trong.a.id, prov: gy.trong.a.prov } : { prov: gy.trong.p.id }) : null }; }
