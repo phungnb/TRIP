@@ -1,0 +1,19 @@
+{"ghi":"Hỏi giá, giờ phải trả đúng nơi: từ chung (cáp treo, hoàng thành, khu di tích) không được kéo sang nơi khác tỉnh. Lỗi gốc: vé cáp treo Fansipan trả giá Hòn Thơm (báo 24/12/2026). Giá đổi trong dữ liệu thì sửa phaiCo theo.","cau":[
+  {"q": "vé cáp treo Fansipan bao nhiêu", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "giá vé cáp treo fansipan", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "ve cap treo fansipan", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "vé cáp treo Sa Pa bao nhiêu", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "vé cáp treo và tàu hỏa fansipan bao nhiêu", "loaiHoi": "gia", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "cáp treo fansipan mở cửa mấy giờ", "phaiCo": ["Fansipan", "Giờ mở cửa"], "cam": ["Hòn Thơm"]},
+  {"q": "Tính đi cáp treo lên đỉnh Fansipan ở Sa Pa, không biết giá vé người lớn hiện tại thế nào rồi", "phaiCo": ["Fansipan", "800.000"], "cam": ["Hòn Thơm"]},
+  {"q": "cáp treo đà lạt bao nhiêu", "tgTen": "Thiền viện Trúc Lâm", "phaiCo": ["Trúc Lâm", "100.000"], "cam": ["Hòn Thơm"]},
+  {"q": "giá vé cáp treo Tây Thiên", "phaiCo": ["Tây Thiên", "240.000"], "cam": ["Hòn Thơm"]},
+  {"q": "cáp treo bà nà bao nhiêu tiền", "phaiCo": ["Bà Nà", "1.000.000"], "cam": ["Hòn Thơm"]},
+  {"q": "cáp treo núi cấm giá", "phaiCo": ["Núi Cấm", "350.000"], "cam": ["Hòn Thơm"]},
+  {"q": "cáp treo vũng tàu giá vé", "phaiCo": ["App chưa có giá cáp treo ở Vũng Tàu"], "cam": ["Hòn Thơm"]},
+  {"q": "vé cáp treo bao nhiêu", "phaiCo": ["Bạn hỏi cáp treo ở nơi nào", "Fansipan", "Hòn Thơm"]},
+  {"q": "vé cáp treo hòn thơm", "phaiCo": ["Hòn Thơm", "850.000"]},
+  {"q": "cáp treo phú quốc bao nhiêu tiền", "phaiCo": ["Hòn Thơm", "850.000"]},
+  {"q": "gio mo cua hoang thanh hue", "phaiCo": ["Huế"], "cam": ["Thăng Long"]},
+  {"q": "giá vé vào cửa khu di tích lịch sử phú thọ bao nhiêu", "loaiHoi": "noi", "phaiCo": ["Phú Thọ"], "cam": ["Phú Riềng"]}
+]}
