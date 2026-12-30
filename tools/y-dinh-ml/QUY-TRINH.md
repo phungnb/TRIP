@@ -666,7 +666,7 @@ Nửa kiểm theo chủ đề:
 - "..., nhưng tui vẫn thích hải sản nên muốn hỏi đặc sản bánh xèo tôm nhảy ở quán nào ngon nhất và giá mỗi đĩa là bao nhiêu" (Quy Nhơn): trước báo chưa có cảnh báo chặt chém, nay ra đúng món, quán và khoảng giá trong dữ liệu.
 - "nhóm bạn trẻ tụi ... tìm quán đâu bây giờ" (không nêu nơi): nhãn đúng hơn, nhưng câu trả lời trước và sau giống nhau, đều báo chưa có thông tin.
 
-Vậy trên câu mới, người dùng được lợi thật ở 1 câu. Các bộ kiểm cũ thêm 7 câu đúng (tính cả bộ Gemini), không câu nào từ đúng thành sai, nhưng đã dùng để chống tụt nên không phải phép đo độc lập.
+Vậy trên câu mới, người dùng được lợi thật ở 1 câu. Các bộ kiểm cũ thêm 8 câu đúng (tính cả bộ Gemini), không câu nào từ đúng thành sai, nhưng đã dùng để chống tụt nên không phải phép đo độc lập.
 
 Đưa vào app bản vá `dot/2026-12-30-02-de-xuat-quy-tac.patch` (nội dung ghi ở vòng trước; riêng nó không tăng câu nào ở nửa học vòng này) cộng quy tắc mới từ nửa học:
 - Giá 1 món ("giá một ổ bánh mì Phượng", "giá 1 tô phở ở Hà Nội") trước ra tổng chi phí cả chuyến, nay ra danh sách món kèm khoảng giá.
@@ -678,7 +678,7 @@ Vậy trên câu mới, người dùng được lợi thật ở 1 câu. Các b�
 
 Tự duyệt:
 - Thử ngược 25.498 câu của `tests/hypotheses`, `tro-ly-1014.json` và bộ mẫu câu: 3 câu đổi ý, cả 3 đều từ sai thành đúng. Các nửa học cũ: 1 câu đổi ý ("bắt xe gì đi tìm quán ăn ngon") theo hướng xấu, đã thu hẹp quy tắc "tìm quán".
-- 42 câu thử ngược tự đặt bắt được và đã sửa: "thuê xưởng gốm tự tay làm thử" bị từ chối; "thuê phòng xong nên chọn chỗ nào ăn tối" ra khách sạn; "giờ còn tên trong giấy tờ" ra tỉnh mới.
+- 44 câu thử ngược tự đặt bắt được và đã sửa: "thuê xưởng gốm tự tay làm thử" bị từ chối; "thuê phòng xong nên chọn chỗ nào ăn tối" ra khách sạn; "giờ còn tên trong giấy tờ" ra tỉnh mới.
 - Bỏ quy tắc "tìm chỗ nào bán bún, phở ...": nhãn đúng hơn nhưng câu trả lời kém đi (đang ra đúng món bún đậu thì thành danh sách món chung).
 - Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
 - Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thêm loại trừ "xe gì, bằng gì" cho "tìm quán", theo 1 câu nửa học cũ; điểm nửa kiểm không đổi.
