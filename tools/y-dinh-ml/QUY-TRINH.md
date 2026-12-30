@@ -631,6 +631,67 @@ Vòng sau: áp bản vá rồi đo trên nửa kiểm mới của vòng đó.
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 83,0%, 69,4% và 78,8%. Chủ đề yếu nhất vẫn là đi lại tại chỗ.
 
+### Vòng tự học 2026-12-30 (14h, giờ Việt Nam)
+
+349 câu mới do Gemini đặt theo đề xoay 6 chủ đề, cả 10 kiểu đều bằng gemini-3.5-flash-lite (gemini-pro-latest và gemini-4-hydrogen trả 429). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 9, bỏ cờ nhập nhằng 79, thêm cờ 9. Còn 316 câu: `dot/2026-12-30-14-tu-hoc-hoc.json` 161, `-kiem.json` 155 (bỏ 33 câu nhập nhằng). Chia đôi trước khi soát.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (155) | 81,9% (127) | 83,2% (129) |
+| Nửa học mới (161) | 83,2% (134) | 91,9% (148) |
+| Bộ Gemini (350) | 79,4% (278) | 79,7% (279) |
+| tu-hoc-19-kiem 24/12 (149) | 88,6% | 89,3% |
+| tu-hoc-07-kiem 25/12 (147) | 85,7% | 86,4% |
+| tu-hoc-02-kiem 28/12 (150) | 86,0% | 86,7% |
+| tu-hoc-14-kiem 28/12 (141) | 80,9% | 81,6% |
+| tu-hoc-02-kiem 29/12 (147) | 83,7% | 84,4% |
+| tu-hoc-20-kiem 29/12 (157) | 70,1% | 70,7% |
+| tu-hoc-02-kiem 30/12 (156) | 78,8% | 79,5% |
+| 10 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Ăn uống | 10/16 | 11/16 |
+| Phương tiện đến nơi | 10/15 | 10/15 |
+| Đặc sản | 59/73 | 60/73 |
+| Đi lại tại chỗ | 15/17 | 15/17 |
+| Địa điểm tham quan | 16/17 | 16/17 |
+| Làng nghề | 17/17 | 17/17 |
+
+**Nửa kiểm chỉ tăng 2 câu, nằm trong sai số.** Không câu nào từ đúng thành sai. Đọc câu trả lời thật của cả 2 câu:
+- "..., nhưng tui vẫn thích hải sản nên muốn hỏi đặc sản bánh xèo tôm nhảy ở quán nào ngon nhất và giá mỗi đĩa là bao nhiêu" (Quy Nhơn): trước báo chưa có cảnh báo chặt chém, nay ra đúng món, quán và khoảng giá trong dữ liệu.
+- "nhóm bạn trẻ tụi ... tìm quán đâu bây giờ" (không nêu nơi): nhãn đúng hơn, nhưng câu trả lời trước và sau giống nhau, đều báo chưa có thông tin.
+
+Vậy trên câu mới, người dùng được lợi thật ở 1 câu. Các bộ kiểm cũ thêm 8 câu đúng (tính cả bộ Gemini), không câu nào từ đúng thành sai, nhưng đã dùng để chống tụt nên không phải phép đo độc lập.
+
+Đưa vào app bản vá `dot/2026-12-30-02-de-xuat-quy-tac.patch` (nội dung ghi ở vòng trước; riêng nó không tăng câu nào ở nửa học vòng này) cộng quy tắc mới từ nửa học:
+- Giá 1 món ("giá một ổ bánh mì Phượng", "giá 1 tô phở ở Hà Nội") trước ra tổng chi phí cả chuyến, nay ra danh sách món kèm khoảng giá.
+- "Tìm quán ..." ra ăn uống; "ăn gì để không bị ngộ độc" hỏi món, không ra số khẩn cấp.
+- "Từ sân bay vào trung tâm" ra đi lại; "từ Hà Nội đi Sa Pa bằng ô tô tự lái" ra đi đến, không ra bảng thuê xe tại chỗ.
+- "Lịch trình 2 ngày ... ăn uống ra sao", "lên hộ cái lịch trình", "ngày đầu tiên nên đi những điểm nào" ra lịch trình.
+- "Muốn đặt phòng ... nên chọn chỗ nào" ra chỗ ngủ, không ra so sánh; "chơi khu nào" ra chỗ chơi.
+- "Đừng hướng dẫn ..." là vế phủ định. "Giờ còn tên trên bản đồ không", "nằm ở huyện nào tỉnh nào", "giờ còn thuộc X hay chuyển về ..." ra tỉnh mới. Thuê xưởng, kho bãi là ngoài phạm vi.
+
+Tự duyệt:
+- Thử ngược 25.498 câu của `tests/hypotheses`, `tro-ly-1014.json` và bộ mẫu câu: 3 câu đổi ý, cả 3 đều từ sai thành đúng. Các nửa học cũ: 1 câu đổi ý ("bắt xe gì đi tìm quán ăn ngon") theo hướng xấu, đã thu hẹp quy tắc "tìm quán".
+- 44 câu thử ngược tự đặt bắt được và đã sửa: "thuê xưởng gốm tự tay làm thử" bị từ chối; "thuê phòng xong nên chọn chỗ nào ăn tối" ra khách sạn; "giờ còn tên trong giấy tờ" ra tỉnh mới.
+- Bỏ quy tắc "tìm chỗ nào bán bún, phở ...": nhãn đúng hơn nhưng câu trả lời kém đi (đang ra đúng món bún đậu thì thành danh sách món chung).
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thêm loại trừ "xe gì, bằng gì" cho "tìm quán", theo 1 câu nửa học cũ; điểm nửa kiểm không đổi.
+- Không có giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối trong phần sửa app. Lệnh dò "bình ba" chỉ trúng "Ninh Bình bao nhiêu".
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 738 câu nửa học của các vòng 27–30/12): câu thử mẫu 94,5% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt. Hai phần trình duyệt (`trinh-duyet.mjs`, `trang-admin.mjs`) không chạy được trên máy của vòng này, trên `main` cũng hỏng như vậy; CI chạy `trinh-duyet.mjs`, còn `trang-admin.mjs` vòng này chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa: gõ không dấu "di chuyen tu san bay vao trung tam da nang" bị khớp nhầm với làng Chuyên Mỹ (Hà Nội), nên trả thông tin Hà Nội. Lỗi có từ trước, nằm ở bước tìm tên nơi (`thuc-the.js`), không phải ý định; nhánh của PR #97 cũng còn lỗi này.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 69,4%, 78,8% và 81,9%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
