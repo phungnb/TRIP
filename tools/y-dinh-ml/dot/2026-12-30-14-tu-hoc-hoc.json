@@ -1,0 +1,1612 @@
+[
+ {
+  "q": "giá vé máy bay đi đà lạt để ăn lẩu gà lá é là bao nhiêu",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn lẩu gà nhưng hỏi giá vé máy bay",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đi du lịch hà giang mùa nào để mua được thịt gác bếp ngon nhất",
+  "y": "mua",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa mua thịt gác bếp nhưng hỏi mùa du lịch",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "mang gì theo khi đi ăn bún chả hà nội để không bị bẩn quần áo",
+  "y": "mang",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn bún chả nhưng hỏi đồ mang theo",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đau bụng vì ăn đặc sản nem chua ở bắc ninh thì khám bệnh ở đâu",
+  "y": "khancap",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn đặc sản nhưng hỏi cấp cứu y tế",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "mua đất làm quán đặc sản bánh tôm ở hồ tây hà nội lãi không",
+  "y": "ngoai",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa quán đặc sản nhưng hỏi mua đất ngoài du lịch",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đặt phòng homestay nào ở mộc châu để ăn dâu tây tại vườn",
+  "y": "odau",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn dâu tây nhưng hỏi chỗ ngủ",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "tổng ngân sách đi quy nhơn ăn bánh xèo tôm nhảy hết bao nhiêu",
+  "y": "chiphi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn bánh xèo nhưng hỏi tổng chi phí",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "kinh nghiệm phòng tránh bị lừa khi mua đặc sản chả mực hạ long",
+  "y": "chatchem",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa mua đặc sản nhưng hỏi chuyện lừa đảo chặt chém",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "tìm việc làm đầu bếp nấu đặc sản bún cá rô đồng hải dương ở đâu",
+  "y": "ngoai",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa đặc sản nhưng hỏi việc làm ngoài du lịch",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "tháng mấy đẹp nhất để ra côn đảo ăn hải sản tôm hùm",
+  "y": "mua",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "chứa ăn hải sản nhưng hỏi mùa đẹp trong năm",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "giá mua một cân chả mực quảng ninh làm quà là bao nhiêu",
+  "y": "gia",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi giá tiền mua một món cụ thể",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "quán ăn đặc sản bánh xèo ở nha trang mở cửa mấy giờ",
+  "y": "angi",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi thông tin về quán ăn uống",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "thuê xe máy ở bến xe đà nẵng đi lại thế nào",
+  "y": "dilai",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi phương tiện đi lại bên trong nội thành",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "lịch trình 2 ngày 1 đêm đi kham phá huế ăn uống ra sao",
+  "y": "lichtrinh",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi kế hoạch lộ trình nhiều ngày",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "cấp cứu ở đâu khi bị ngộ độc thực phẩm tại nha trang",
+  "y": "khancap",
+  "kieu": "K1",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa chỉ bệnh viện cứu hộ khẩn cấp",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đi đà lạt đường xa thế, mà thuê xe máy ở đâu",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là thuê xe máy ở đâu (dilai), vế đầu bẫy diden.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "phú quốc biển đẹp thật, đặt phòng khách sạn ở khu nào",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là khu vực ở (odau), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đà nẵng vé máy bay đắt, mua vé tham quan bao nhiêu",
+  "y": "gia",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là giá vé tham quan (gia), vế đầu bẫy diden.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "hà giang đèo dốc hiểm trở, ngày đầu đi đâu trước",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là lộ trình ngày đầu (lichtrinh), vế đầu bẫy diden.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "quy nhơn nắng thế này, mang theo áo gì kem gì",
+  "y": "mang",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là mang đồ gì (mang), vế đầu bẫy mua.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "long an giờ ở đâu, sáp nhập tỉnh nào rồi",
+  "y": "thuoc_tinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là tỉnh mới (thuoc_tinh), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "bình thuận nắng gió, bắt xe từ sài Gòn đến kiểu gì",
+  "y": "diden",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là cách đi đến (diden), vế đầu bẫy mua.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "thái bình lúa chín, món đặc sản nào ngon nhất",
+  "y": "angi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là món ăn đặc sản (angi), vế đầu bẫy mua.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "bắc giang vải ngọt, mùa nào thu hoạch ngon",
+  "y": "mua",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là mùa thu hoạch (mua), vế đầu bẫy angi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "bình dương phát triển, tổng ngân sách đi chơi hết mấy",
+  "y": "chiphi",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là tổng tiền (chiphi), vế đầu bẫy dilai.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "tiền Giang miệt vườn, có hay bị lừa đảo chặt chém không",
+  "y": "chatchem",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là lừa đảo chặt chém (chatchem), vế đầu bẫy angi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "trà vinh chùa tháp, tham quan cảnh đẹp ở chỗ nào",
+  "y": "didau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là chỗ đẹp tham quan (didau), vế đầu bẫy angi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "côn đảo linh thiêng, thuê xe máy di chuyển ở đâu",
+  "y": "dilai",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là thuê xe đi lại (dilai), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "cát bà đảo lớn, resort hay khách sạn nào đáng ngủ",
+  "y": "odau",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là chỗ ngủ resort (odau), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "lý sơn sóng gió, vé tàu ra đảo giá bao nhiêu",
+  "y": "gia",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là giá vé tàu (gia), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "măng đen cao nguyên, ngày đầu tiên nên đi những điểm nào",
+  "y": "lichtrinh",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là lịch trình ngày đầu (lichtrinh), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "đà lạt dốc cao, giày dép hay áo ấm loại nào mang hợp",
+  "y": "mang",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là mang đồ gì (mang), vế đầu bẫy dilai.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "phú quốc xa xôi, bay ra đó mất mấy tiếng",
+  "y": "diden",
+  "kieu": "K2",
+  "nhap_nhang": false,
+  "ly_do": "Ý chính là thời gian đi đến (diden), vế đầu bẫy didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "ko hieu sao m cu noi gia ve lam j, t dang hoi cach bat xe buyt noi thanh di thang tu trung tam quy nhon ra eo gio kia ma",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa từ giá vé và xe buýt nội thành, dễ nhầm gia hoặc dilai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "ai thèm hỏi lịch trình mấy ngày đâu, cái t cần bít là đi taxi hay grab tiện hơn khi di chuyển quanh tp đà lạt",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa lịch trình và taxi, dễ nhầm lichtrinh hoặc dilai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "bỏ cái lịch trình tour 3 ngày đi, t đang cần thuê xe ôm công nghệ hoặc taxi đi lại trong nội thành ninh bình",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa lịch trình tour và taxi, dễ nhầm lichtrinh hoặc dilai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "đừng nhắc chuyện mang theo quần áo gì nữa, t cần biết thuê xe máy ở đâu ngay bến phà cát bà",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa mang theo quần áo và thuê xe máy, dễ nhầm mang hoặc dilai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "dẹp vụ bệnh viện công an khẩn cấp đi, t cần bít từ trung tâm hạ long ra bến tàu tuần châu đi xe bus tuyến nào",
+  "y": "dilai",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "Người soát: từ trung tâm ra điểm trong vùng là dilai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "bỏ cái chuyện việc làm đất đai ngoài phạm vi đi, t cần tìm khách sạn gần biển ở phan thiết bình thuận",
+  "y": "odau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa việc làm đất đai và khách sạn, dễ nhầm ngoai hoặc odau",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "đừng nói về tổng chi phí ngân sách chuyến đi, t muốn biết lịch trình phượt hà giang 4 ngày 3 đêm đi những đâu",
+  "y": "lichtrinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa tổng chi phí và lịch trình, dễ nhầm chiphi hoặc lichtrinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "ko hỏi cách đi đến đây đâu, t đang muốn hỏi quanh trung tâm buôn ma thuột có chỗ nào chơi vui về đêm ko",
+  "y": "didau",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa cách đi đến đây và chỗ nào chơi, dễ nhầm diden hoặc didau",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "thôi ko hỏi chỗ ngủ homestay nữa, t bị mất ví mất giấy tờ ở tphcm thì phải tới đồn công an nào để trình báo gấp",
+  "y": "khancap",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa homestay và công an trình báo gấp, dễ nhầm odau hoặc khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "dẹp cái vụ thuê xe hay gọi grab đi, t muốn biết ăn phở chua ở đâu chuẩn vị nhất khi tới tp lại châu",
+  "y": "angi",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa thuê xe grab và ăn phở, dễ nhầm dilai hoặc angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "đừng hướng dẫn bắt taxi làm gì, t muốn biết đi du lịch mộc châu vào tháng mấy thì ngắm hoa mận đẹp nhất",
+  "y": "mua",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa bắt taxi và tháng mấy ngắm hoa, dễ nhầm dilai hoặc mua",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "thôi đừng tư vấn đi xe ôm hay taxi nữa, t cần tổng hợp chi phí dự kiến cho chuyến đi 3 ngày 2 đêm ở quy nhơn",
+  "y": "chiphi",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa taxi và tổng hợp chi phí, dễ nhầm dilai hoặc chiphi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "ai cần biết chuyện chèo kéo chặt chém nữa, t cần chuẩn bị mang theo những trang phục gì khi lên đỉnh Phượng Hoàng u minh",
+  "y": "mang",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa chèo kéo chặt chém và chuẩn bị mang theo, dễ nhầm chatchem hoặc mang",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "thôi ko hỏi đường đi lối lại trong tỉnh nữa, tp tam đảo vĩnh phúc sau đợt sáp nhập vừa rồi thì thuộc tỉnh nào quản lý",
+  "y": "thuoc_tinh",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa đường đi lối lại và thuộc tỉnh nào, dễ nhầm dilai hoặc thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "ko hỏi cách bắt xe điện hay xích lô nữa, t bị ngộ độc thực phẩm ở nha trang thì bệnh viện nào gần nhất để cấp cứu",
+  "y": "khancap",
+  "kieu": "K3",
+  "nhap_nhang": false,
+  "ly_do": "chứa xe điện xích lô và bệnh viện cấp cứu, dễ nhầm dilai hoặc khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đi lại tại chỗ",
+  "nua": "hoc"
+ },
+ {
+  "q": "nha tui an chay truong, di Sa Pa 3 ngay thi tim quan kieu gi bay gio ha tro ly",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tìm quán ăn chay, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "nha co dua nho 2 tuoi, vao Phu Quoc choi thi nen thue cho nao ngu de tien di lai",
+  "y": "odau",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi chỗ ngủ, khách sạn, nhãn odau",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "xuong Coton ma thay bon xe om cu vay lay tien cat co thi keu ai bay gio",
+  "y": "chatchem",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "lo sợ bị chặt chém, lừa đảo, nhãn chatchem",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "dang o bien Mui Ne ma con be bi sot cao thi chay vao dau mua thuoc",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "ốm đau khẩn cấp tìm thuốc, nhãn khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "sao thay bao chuc nang hanh chinh huyen nay vua doi ve tinh khac, the di Ly Son co anh huong gi khong",
+  "y": "thuoc_tinh",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa giới sau sáp nhập, nhãn thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "toi nay nha dinh qua cho dem di dao thi an mon gi ngon va la mieng nhat",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi món ăn chợ đêm, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "co quan nao ban do chay dac biet o Vinh Long ma dan dia phương hay ghe khong",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán ăn chay, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "sang som ra ngoai nay an gi de chac bung ma lai re nua",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi ăn sáng, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "thay bao vung nay co mon chao oc cuc ngon, chi gium cho toi quan nao chuan nhat",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán ăn đặc sản, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "tui muon tim quan nuoc ep trai cay nguyen chat o trung tam Da Nang de giai nhiet",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán uống nước, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "di nha tho ma lo danh roi vi thi den dau trinh bao de con kip ve que",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "mất ví tiền, giấy tờ khẩn cấp, nhãn khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "tui bi di ung hai san khi dang o bien thi chay ra tram y te nao gan nhat",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "ốm đau dị ứng khẩn cấp, nhãn khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "muon tim cho nao ban bun dau mam tom dung vi Ha Noi o vung bien thi chi giup",
+  "y": "angi",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán ăn món Bắc, nhãn angi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "nhung thang nao trong nam la thoi diem vang de ngắm lúa chin vang ruom",
+  "y": "mua",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mùa đẹp trong năm, nhãn mua",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "dang di du lich bui ma tu nhien bi sot ret thi phai keu cuu ai bay gio",
+  "y": "khancap",
+  "kieu": "K4",
+  "nhap_nhang": false,
+  "ly_do": "ốm đau khẩn cấp, nhãn khancap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "ăn uống",
+  "nua": "hoc"
+ },
+ {
+  "q": "tau hoa di hue tu da nang mat may tieng va gia ve",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi thoi gian va cach di tau hoa",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "tu can tho di phu quoc di may bay hay tau nhanh hon",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "so sanh phuong tien di den phu quoc",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "bay ra quy nhon tu sg xuong san bay nao gan tp nhat",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi thong tin san bay va cach di den tp",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "ks nao o phu quoc gan bien gia tam trung ko bi ao gia",
+  "y": "odau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "tim khach san va khu vực o phu quoc",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "gia ve tham quan vinwonders phu quoc h bn tien roi",
+  "y": "gia",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi gia ve vao cua khu vui choi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "lichtrinh 3 ngay 2 dem kham pha bu buon ma thuot dlak",
+  "y": "lichtrinh",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "yeu cau lap lich trinh du lich dak lak",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "di bien mang theo do j cho khoi bi den da ha shop",
+  "y": "mang",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi danh sach do dac can chuan bi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "dang o vung tau bi moc tui thi keu ai sdt cong an la j",
+  "y": "khancap",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "tinh huong khan cap mat do o vung tau",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "muon mua dat lam homestay o da lat thi lien he ai ban",
+  "y": "ngoai",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "cau hoi ve mua ban dat dai ngoai du lich",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "tu ha noi di sapa bang oto tu lai duong co de chay ko",
+  "y": "diden",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi kinh nghiem lai xe o to di sapa",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "di phuot ha giang can mang theo giay to xe may j ko",
+  "y": "mang",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi giay to va do mang theo khi phuot",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "an gi o da nang de khong bi ngo doc thuc pham ha ad",
+  "y": "angi",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "angi/chatchem: mon an va van de an toan thuc pham",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "di phu quoc thang may la mua mua bao bien dong nhieu nhat",
+  "y": "mua",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve thoi tiet mua mua o phu quoc",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "di nha trang choi khu nao vui nhat ve dem vay b",
+  "y": "didau",
+  "kieu": "K5",
+  "nhap_nhang": false,
+  "ly_do": "tim diem vui choi giai tri ve dem",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "phương tiện đến nơi",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hôm qua tui xem ti vi thấy bảo ở Phú Quốc người ta đang sốt đất nền vùng ven biển, không biết mua đất ở đây thủ tục sang tên sổ đỏ thế nào và có cần chuẩn bị nhiều tiền hay không?",
+  "y": "ngoai",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi mua đất ngoài du lịch nhưng có từ khóa mua và tiền",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Chồng tôi cứ đòi cuối tuần này lái ô tô chở cả nhà lên Sa Pa chơi, khổ nỗi hắn hay say xe mà đường sá thì nghe nói dạo này sạt lở ghê lắm, không biết từ Hà Nội đi ô tô hay tàu hỏa thì nhanh hơn và mất bao nhiêu tiếng hả zời?",
+  "y": "diden",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi cách đi đến Sa Pa từ Hà Nội",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hôm trước đọc báo thấy bảo nhiều khu du lịch ở Đà Lạt bị tăng giá phòng trọ khét lẹt với lừa đảo khách đặt homestay giả mạo qua mạng khiến nhiều người mất trắng tiền cọc, vậy tui muốn đặt phòng khách sạn view đẹp ở khu trung tâm thì nên chọn chỗ nào uy tín?",
+  "y": "odau",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "có từ khóa lừa đảo tiền cọc nhưng hỏi chỗ ở",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Nhiều người cứ bảo đi du lịch Mũi Né mùa hè nắng cháy da cháy thịt làm đen hết cả người, thế tui muốn hỏi tháng mấy trong năm ở đây thời tiết mát mẻ nhất và có hay bị mưa bão giông sét gì không để còn lên lịch trình?",
+  "y": "mua",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi thời tiết mùa đẹp",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Định ôm đống quần áo đẹp lên Mộc Châu chụp ảnh sống ảo mà nghe nói trên đấy đêm xuống sương mù lạnh buốt thấu xương, không biết mình nên mang theo mấy cái áo khoác dày và chuẩn bị những loại thuốc men gì để phòng cảm lạnh?",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đồ đạc cần mang theo",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Tính toán làm một chuyến đi phượt bụi bặm từ Nam ra Bắc mà không biết gom góp thế nào cho đủ tiền, nhân tiện hỏi luôn là tổng chi phí ăn ở đi lại cho chuyến đi Phong Nha năm ngày bốn đêm khoảng bao nhiêu củ là vừa đủ?",
+  "y": "chiphi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tổng tiền ngân sách chuyến đi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Nghe tụi trẻ rần rần kháo nhau về món đặc sản nem chua Thanh Hóa nhưng tui lại chuẩn bị đi du lịch Ninh Bình, rốt cuộc thì đến Ninh Bình nên thưởng thức đặc sản món gì ngon và mua món nào về làm quà cho người thân hợp lý nhất?",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đặc sản món ăn và mua quà",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Định bụng chuyến này ghé Thái Nguyên thăm họ hàng tiện thể mua ít đặc sản trà tân cương về biếu đối tác làm ăn, mà ngặt nỗi không rành giá cả sợ bị gian thương hét giá chặt chém, thế giá bán lẻ một cân trà ngon hiện tại là bao nhiêu tiền?",
+  "y": "gia",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "có từ khóa chặt chém nhưng hỏi giá bán đặc sản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hôm rồi nhậu với ông anh quê Bình Định nghe ổng nhắc hoài món đặc sản bánh ít lá gai làm tui thèm thuồng muốn xách balo lên đường ngay, tui muốn biết đặc sản này mua ở cơ sở nào chính gốc Quy Nhơn và hạn sử dụng để được mấy ngày để còn mua quà?",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đặc sản mua quà và thời hạn",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Mấy đứa bạn thân cứ xúi giục cuối tuần này làm chuyến phượt Kiên Giang để thưởng thức bằng được món lẩu mắm U Minh thơm ngon nhức nách, thế tui muốn hỏi quán nào bán đặc sản này chuẩn vị miền Tây và giá bình quân một nồi lẩu là bao nhiêu tiền?",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi quán ăn đặc sản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Nghe nói vùng đất Bình Phước có đặc sản hạt điều rang muối bùi béo ăn rất nghiện mà không biết mua ở đâu để tránh mua phải hàng Trung Quốc kém chất lượng, ai biết quán bán đặc sản hạt điều chuẩn gốc ở đâu chỉ giùm với?",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa chỉ mua đặc sản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Định bụng cuối năm làm chuyến hành hương lên vùng cao Tây Bắc ngắm hoa tam giác mạch ở Tuyên Quang mà nghe nói đường xá trơn trượt khó đi quá, nhân tiện cho tui hỏi đặc sản bánh chưng bờ liền hay món gì ngon ở đây nên mua làm quà và bảo quản được bao lâu?",
+  "y": "angi",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi đặc sản mua quà và thời gian bảo quản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hôm nọ đọc được bài viết trên hội nhóm review du lịch thấy khen ngợi món đặc sản bánh đậu xanh Hải Dương ngon tuyệt cú mèo, tui muốn hỏi nếu mua đặc sản này số lượng lớn làm quà biếu thì có được miễn phí cước vận chuyển khi mang lên máy bay không?",
+  "y": "mang",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "có từ khóa đặc sản nhưng hỏi quy định mang lên máy bay",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Định bụng cuối tuần xách xe máy phi thẳng xuống vùng biển Hải Phòng hít hà gió biển mà sợ cảnh kẹt xe ở phà Rừng quá đi mất, trợ lý lên hộ cái lịch trình chi tiết đi ăn uống các món đặc sản hải sản từ sáng đến tối mịt ở đây đi xem nào!",
+  "y": "lichtrinh",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "có từ khóa đặc sản nhưng hỏi lịch trình chi tiết",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hôm bữa lướt tóp tóp thấy cảnh người ta xếp hàng dài dằng dặc mua đặc sản bánh mì Phượng ở Hội An làm tui thèm rỏ dãi, không biết xếp hàng mua đặc sản này có lâu không và giá một ổ thập cẩm hiện tại là bao nhiêu tiền vậy trợ lý?",
+  "y": "gia",
+  "kieu": "K6",
+  "nhap_nhang": false,
+  "ly_do": "hỏi giá vé giá món đặc sản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "xe khach chay mua nay di yen bai mat bao lau",
+  "y": "diden",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "mua nay giong mua/mua, tu khoa xe khach chay nham la diden nhung hoi thoi tiet",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "dac san hoi an an gi ngon va mua ve duoc may ngay",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve dac san an gi va thoi gian bao quan mang ve",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "mua dac san gi lam qua o phu quoc la hop ly",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "co tu mua nhung hoi ve do an dac san",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "an uong o mu ne co so bi chat chem khong",
+  "y": "chatchem",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "tu khoa an uong de nham angi nhung hoi an toan chat chem",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "di dau de mua dac san ly son ngon nhat",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "Người soát: hỏi chỗ mua đặc sản",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "vung dac san moc chau nay gio thuoc tinh nao",
+  "y": "thuoc_tinh",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "tu khoa dac san de nham angi nhung hoi thuoc tinh sau sap nhap",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "di chuyen tu san bay vao trung tam da nang the nao",
+  "y": "dilai",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "Người soát: từ sân bay vào trung tâm là đi trong vùng",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "dac san banh canh nao ngon nhat o phu yen",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve mon an dac san cu the",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "thang may mua nao dep de len tam dao",
+  "y": "mua",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "tu khoa mua nao de nham mua sam nhung hoi ve thoi tiet theo mua",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "tong chi phi cho chuyen di gia lai nam nay",
+  "y": "chiphi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve tong ngan sach ca chuyen",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "co hay bi lua dao o lang son khong",
+  "y": "chatchem",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve van de an toan va lua dao",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "check in o dau dep nhat khi toi lao cai",
+  "y": "didau",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve dia diem tham quan vui choi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "vinh long hien nay thuoc tinh nao sau quy hoach",
+  "y": "thuoc_tinh",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi ve ten tinh hien tai",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "huong dan cach di den mang den tu quang ngai",
+  "y": "diden",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi cach di chuyen giua hai dia phuong",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "dac san com lam thit nuong an o dau ngon",
+  "y": "angi",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "hoi quan an dac san",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "mua thit chua lam qua mang len may bay duoc khong",
+  "y": "mang",
+  "kieu": "K7",
+  "nhap_nhang": false,
+  "ly_do": "tu khoa mua thit chua de nham angi nhung hoi mang len may bay mang",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đi Lai Châu bằng xe gì để tới mấy cái xưởng dệt lụa ngắm thợ thủ công thế?",
+  "y": "diden",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Lai Châu dễ nhầm dilai, hỏi xe đi đến.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đến Hội An có quán nào bán cao lầu ngon với mấy món thủ công nhậu được không?",
+  "y": "angi",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Hội An hay nhầm didau, hỏi quán ăn.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Xuống Chợ Lách tháng nào đẹp để xem người ta làm gốm cây cảnh thủ công?",
+  "y": "mua",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Chợ Lách chứa chợ, nhầm angi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Lên Đồng Văn mua cái khăn thổ cẩm thủ công bao nhiêu tiền thế?",
+  "y": "gia",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Đồng Văn dễ nhầm địa danh chung.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đến Mũi Né thì né mấy chỗ lừa đảo bán đồ lưu niệm thủ công dỏm bằng cách nào?",
+  "y": "chatchem",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Mũi Né chứa né, nhầm didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hà Tiên có đắt đỏ không hay tổng chi phí đi xem xưởng thủ công hết mấy củ?",
+  "y": "chiphi",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Hà Tiên chứa tiền, nhầm gia.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Ở Bến Tre mất đồ với bị ốm khi đi thăm làng rèn thủ công thì gọi ai cứu?",
+  "y": "khancap",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Bến Tre chứa bến xe, nhầm diden.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Xin việc làm thợ gốm ở Bát Tràng hay mua đất làm nhà xưởng ở đây thế nào?",
+  "y": "ngoai",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Bát Tràng chứa gốm, hỏi ngoài du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đi lại trong Chợ Lách bằng xe gì để ghé đủ các nhà vườn thủ công?",
+  "y": "dilai",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Chợ Lách chứa chợ, nhầm angi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đồng Văn có homestay hay resort nào đẹp để ở khi đi xem làm gốm không?",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Đồng Văn dễ nhầm didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Giá vé vào cửa mấy xưởng thủ công ở Mũi Né là bao nhiêu tiền?",
+  "y": "gia",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Mũi Né chứa né, nhầm didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Lên lịch trình cụ thể để khám phá các làng nghề rèn và mây tre ở Tam Cốc đi?",
+  "y": "lichtrinh",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Tam Cốc dễ nhầm didau.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Mang theo áo gì khi vào xưởng gốm lạnh buốt ở Bến Tre?",
+  "y": "mang",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Bến Tre chứa bến, nhầm diden.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Công an ở Cửa Lò có hỗ trợ gì khi mất ví lúc đi xem làng nghề không?",
+  "y": "khancap",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Cửa Lò chứa lửa, nhầm chatchem.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Mua vé số Vietlott hay đầu tư đất ở Sơn Trà có giàu bằng bán đồ thủ công không?",
+  "y": "ngoai",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Sơn Trà chứa trà, hỏi ngoài.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê xe máy ở Bãi Cháy chạy đi xem mấy làng nghề thủ công ở đâu uy tín?",
+  "y": "dilai",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Bãi Cháy chứa cháy, nhầm khancap.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Khách sạn nào ở Hà Tiên gần các làng nghề thủ công truyền thống?",
+  "y": "odau",
+  "kieu": "K8",
+  "nhap_nhang": false,
+  "ly_do": "Hà Tiên chứa tiền, nhầm gia.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "làng nghề",
+  "nua": "hoc"
+ },
+ {
+  "q": "Quảng Ngãi sáp nhập đổi tên thành gì rồi, Lý Sơn bây giờ thuộc tỉnh nào thế?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa giới mới sau sáp nhập",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đắk Lắk chia tách chưa, hay gom chung vào đâu rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tình trạng sáp nhập tỉnh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Quảng Ninh còn độc lập không hay sáp nhập vào đâu rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa giới hành chính",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Quảng Bình giờ còn tên trên bản đồ không hay đổi rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tỉnh cũ sau đổi mới",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Tây Ninh hình như mới đổi tên hay sáp nhập phải không?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tên tỉnh sau đổi",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đà Nẵng bị sáp nhập mất tên rồi à, nằm ở tỉnh nào thế?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tỉnh mới của Đà Nẵng",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Bình Thuận bị xóa tên đổi chỗ rồi đúng không?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về việc sáp nhập",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Sa Pa giờ còn thuộc tỉnh cũ hay lên thành phố trực thuộc trung ương rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "thuoc_tinh hoặc didau",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đà Lạt giờ thuộc tỉnh nào quản lý, hay tự lập rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi về tỉnh mới",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Côn Đảo giờ cắt về tỉnh nào quản lý rồi, nghe nói đổi rồi mà?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa giới đảo",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Mũi Né giờ thuộc Bình Thuận cũ hay nhập đi đâu rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi vị trí hành chính",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Phong Nha giờ nằm ở huyện nào tỉnh nào sau khi sáp nhập?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa giới mới",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Cát Bà giờ còn thuộc Hải Phòng không hay chuyển về tỉnh khác rồi?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi địa phương quản lý",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Măng Đen nghe bảo sáp nhập vào tỉnh bên cạnh rồi à?",
+  "y": "thuoc_tinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "hỏi tình trạng sáp nhập",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đắk Lắk đổi chủ rồi thì đi lại bên trong đấy thuê xe thế nào?",
+  "y": "dilai",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "dilai hoặc thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Hậu Giang không còn tên thì homestay chỗ ngủ tính sao?",
+  "y": "odau",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "odau hoặc thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đắk Nông sáp nhập rồi thì giá vé tham quan tăng chưa?",
+  "y": "gia",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "gia hoặc thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Kon Tum giải thể rồi thì lên lịch trình 3 ngày kiểu gì?",
+  "y": "lichtrinh",
+  "kieu": "K9",
+  "nhap_nhang": false,
+  "ly_do": "lichtrinh hoặc thuoc_tinh",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "đặc sản",
+  "nua": "hoc"
+ },
+ {
+  "q": "Mấy giờ chuyến bay đi Hàn Quốc khởi hành từ Nội Bài vậy BuiTrip?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi đi nước ngoài (Hàn Quốc) là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đổi tiền Won Hàn ở tiệm vàng nào gần phố cổ Hà Nội có giá tốt?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Có từ 'đổi tiền', 'Hà Nội' nhưng liên quan ngoại tệ nên nhầm với du lịch hoặc ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê nhà nguyên căn dài hạn 1 năm ở Đà Lạt hết bao nhiêu tiền?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Thuê nhà dài hạn không phải lưu trú du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Kết quả xổ số kiến thiết tỉnh Kiên Giang chiều nay thế nào?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi xổ số là ngoài phạm vi dù có chứa tên tỉnh.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Làm sao để định cư dài hạn ở Singapore diện tay nghề cao?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi định cư nước ngoài là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thủ tục xuất khẩu lao động sang Nhật Bản qua trung tâm nào uy tín?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi việc làm nước ngoài là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê mặt bằng mở quán ăn ở Hội An tầm này có đắt không?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Thuê mặt bằng kinh doanh không phải du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đổi USD sang tiền Việt ở ngân hàng nào tỷ giá cao nhất hôm nay?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi đổi ngoại tệ là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thủ tục xin visa đi đảo Bali Indonesia có khó không?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi visa nước ngoài là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Tuyển dụng quản lý khách sạn ở Côn Đảo lương cao không?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi việc làm là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đổi tiền Yên Nhật ở tiệm nào gần trung tâm Cát Bà?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Có từ 'đổi tiền', 'Cát Bà' nhưng là ngoại tệ nên ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê nhà nguyên căn ở Phong Nha để ở qua mùa mưa giá rẻ không?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Thuê nhà dài hạn không phải du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Tuyển pha chế cà phê làm việc thời vụ ở Lý Sơn lương cứng bao nhiêu?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi việc làm thời vụ là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đổi tiền Baht Thái ở đâu uy tín khi đang ở Măng Đen?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Có từ 'đổi tiền', 'Măng Đen' nhưng liên quan ngoại tệ nên ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê xưởng sản xuất ở khu công nghiệp Vĩnh Phúc giá bao nhiêu?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Thuê mặt bằng công nghiệp không phải du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Đổi tiền Won Hàn ở Thái Nguyên chỗ nào được giá tốt nhất?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Có từ 'đổi tiền', 'Thái Nguyên' nhưng là ngoại tệ nên ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Thuê đất nông nghiệp dài hạn 20 năm ở Bình Định để trồng cây gì?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Thuê đất dài hạn không phải du lịch.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ },
+ {
+  "q": "Tuyển dụng nhân sự làm việc tại khu du lịch sinh thái Long An?",
+  "y": "ngoai",
+  "kieu": "K10",
+  "nhap_nhang": false,
+  "ly_do": "Hỏi việc làm tuyển dụng là ngoài phạm vi.",
+  "nguon": "gemini-3.5-flash-lite",
+  "chu_de": "địa điểm tham quan",
+  "nua": "hoc"
+ }
+]

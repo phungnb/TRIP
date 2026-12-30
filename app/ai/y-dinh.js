@@ -159,7 +159,7 @@
     /* "gần bến xe có đặc sản gì ăn sáng", "thèm cái gì nóng hổi": hỏi món */
     ["angi", /\bco quan (?!(tro|net|karaoke)\b)(?:(?!\b(khach san|homestay|resort)\b)[a-z ]){2,50} nao\b|\bco (dac san|mon|do an|quan an) (gi|nao)\b|\bthem (cai |mon |do )?gi (nong|cay|ngot|man|la)\b/, /\b(gia|bao nhieu|chat chem|mang|bi (dau|ngo doc))\b/],
     /* "tìm quán nước ép ở trung tâm": hỏi quán */
-    ["angi", /\btim quan\b(?! (tro|net|karaoke|li|ly)\b)/, /\b(gia|bao nhieu|khach san|homestay|chat chem)\b/],
+    ["angi", /\btim quan\b(?! (tro|net|karaoke|li|ly)\b)/, /\b(gia|bao nhieu|khach san|homestay|chat chem|xe gi|bang gi)\b/],
     /* đang đói, hỏi vòng: "xuống sân bay nửa đêm đói hoa mắt thì đi đâu" */
     ["angi", /\b(doi (bung|meo|hoa mat|la nguoi|ra ruot|ra hong|run nguoi|xiu)|bung doi|nhet bung|bung reo|reo bung|gam nham)\b/, /\b(ngat|xiu|thue|taxi|grab|ve|bang gi|may tieng|bao xa|mang|khach san|homestay|ngu)\b/],
     /* "xuống bến 4h sáng quanh đó có quán phở nào mở không", "nước mắm mang về làm quà mua hãng nào" */
