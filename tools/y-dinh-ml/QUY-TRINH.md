@@ -692,6 +692,70 @@ Biết mà chưa sửa: gõ không dấu "di chuyen tu san bay vao trung tam da 
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 69,4%, 78,8% và 81,9%, đều dưới 85%.
 
+### Vòng tự học 2026-12-31 (02h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề, cả 10 kiểu đều bằng gemini-4-hydrogen (gemini-pro-latest trả 429). Gọi thẳng API với cùng đề bài. Soát từng câu: không sửa nhãn nào, bỏ cờ nhập nhằng 8. Còn 340 câu: `dot/2026-12-31-02-tu-hoc-hoc.json` 175, `-kiem.json` 165 (bỏ 10 câu nhập nhằng). Chia đôi trước khi soát.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (165) | 66,1% (109) | 70,3% (116) |
+| Nửa học mới (175) | 65,7% (115) | 82,9% (145) |
+| Bộ Gemini (350) | 79,7% (279) | 80,3% (281) |
+| tu-hoc-07-kiem 24/12 (154) | 83,8% | 84,4% |
+| tu-hoc-19-kiem 24/12 (149) | 89,3% | 89,9% |
+| tu-hoc-02-kiem 27/12 (160) | 83,1% | 84,4% |
+| tu-hoc-02-kiem 28/12 (150) | 86,7% | 88,7% |
+| tu-hoc-14-kiem 29/12 (153) | 85,6% | 86,3% |
+| tu-hoc-20-kiem 29/12 (157) | 70,7% | 71,3% |
+| tu-hoc-02-kiem 30/12 (156) | 79,5% | 80,8% |
+| 11 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Địa điểm tham quan | 6/16 | 6/16 |
+| Đi lại tại chỗ | 18/33 | 20/33 |
+| Làng nghề | 8/15 | 10/15 |
+| Đặc sản | 24/33 | 25/33 |
+| Phương tiện đến nơi | 24/34 | 26/34 |
+| Ăn uống | 29/34 | 29/34 |
+
+Nửa kiểm: 7 câu từ sai thành đúng, không câu nào từ đúng thành sai. Mức xuất phát thấp hơn vòng trước (66,1% so với 81,9%), có thể vì câu của gemini-4-hydrogen khó hơn flash-lite; điểm giữa các vòng không so trực tiếp được. Các bộ kiểm cũ thêm 13 câu đúng, không câu nào từ đúng thành sai, nhưng đã dùng để chống tụt nên không phải phép đo độc lập.
+
+Thay đổi quy tắc, đều từ nửa học:
+- Phần sau chữ "thì" cuối cùng tự nó là câu hỏi ra ý thì lấy ý đó ("đi ăn khuya thì nên đặt khách sạn đường nào" là chỗ ngủ). Phần trước là khẩn cấp hoặc ngoài phạm vi thì giữ cách đọc cả câu. Riêng quy tắc này đúng thêm 9 câu nửa học.
+- "vs" trong câu gõ tắt thường nghĩa là "với", "và": có từ hỏi khác (bao nhiêu, bằng gì, khách sạn nào...) thì không coi là so sánh.
+- Chỗ ngủ: "có homestay nào", "khách sạn đường nào, khu vực nào". Đi đến: "bắt xe kiểu gì", "đi tuyến nào nhanh". Đi lại: "bắt xe buýt hay taxi". Chặt chém: chở lòng vòng, ép mua, níu áo. Chi phí: "ăn ở đi lại hết", "ngân sách cỡ nào", "tổng chi phí gồm cả...". Lịch trình: "đi đâu trước". Mùa: "thời gian nào trong năm". Chỗ chơi: "có chỗ nào hay ho", "có làng nghề nào".
+- Khẩn cấp: "gọi cấp cứu ở đâu", "nôn ói dữ quá" xét trước mọi ý; giấy tờ, balo "bốc hơi", "mất tiêu".
+- Ngoài phạm vi: mua mấy sào đất, đất nông nghiệp, kiện ra tòa, mở tài khoản ngân hàng, khai báo hải quan, ship hàng ra nước ngoài.
+- `index.js`: đã đọc ra khẩn cấp thì không trả thẻ gợi ý nơi đẹp. Trước đây "chạy đèo ở Hà Giang bị té gãy tay, gọi cứu hộ ở đâu" ra danh sách đèo đẹp; nay ra số khẩn cấp có sẵn trong app. Trên mọi đợt câu cũ và mới, 22 câu đổi thẻ: 19 câu ra số khẩn cấp đúng lúc, 2 câu ("Chợ Lách", "giữa đèo", không nhận ra tỉnh) ra câu "chưa có thông tin", 1 câu ("sợ mất đồ khi tắm biển thì gửi ở đâu") ra số khẩn cấp dù chỉ hỏi chỗ gửi, trước đó cũng trả sai.
+
+Đọc câu trả lời thật của 7 câu nửa kiểm vừa chuyển sang đúng:
+- Dùng được, 5 câu: giá vé làng gốm Thanh Hà, khách sạn ở Khánh Hòa, chỗ chơi ở Thái Bình, lịch trình Hà Giang (chỉ dẫn tới nút lập kế hoạch), xịt lốp trên đèo (ra số khẩn cấp).
+- Không đổi, 1 câu: làng nghề ở Hà Nam, trước và sau cùng một danh sách.
+- Chưa dùng được, 1 câu: "hạ long sáp nhập vô hải phòng, ... bắt xe buýt hay grab": đúng ý đi lại nhưng trả Hải Phòng thay vì Hạ Long. Lỗi nhận nơi có từ trước.
+
+Tự duyệt:
+- Thử ngược 20.275 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 5 câu đổi ý, cả 5 từ sai thành đúng.
+- Khoảng 100 câu thử ngược tự đặt bắt được và đã sửa: "nước ép mua ở đâu" thành ép mua; "gửi đồ rồi qua Mỹ Khê", "mua mẫu đất sét nung" bị từ chối; "ví dụ ... mất tiêu" thành mất ví; "bị chặt chém thì báo ai ở đâu" thành chỗ ngủ. Bỏ quy tắc "sợ lạc đường" vì làm mất ý khẩn cấp của "sợ lạc đường bị té xe".
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó thu hẹp quy tắc "thì" theo 2 câu của bộ kiểm cũ bị tụt và câu tự đặt, và thêm dòng khẩn cấp ở `index.js`. Dòng này được phát hiện khi đọc câu trả lời của 1 câu nửa kiểm, nhưng lỗi có sẵn ở nhiều câu nửa học cũ và không làm đổi điểm. Điểm nửa kiểm trước và sau các sửa này đều là 116/165.
+- Không thêm giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 879 câu nửa học của các vòng 27–31/12): câu thử mẫu 94,5% so với 96,2% của bản đang chạy, trượt cổng của `day.mjs`. `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt. Hai phần trình duyệt (`trinh-duyet.mjs`, `trang-admin.mjs`) hỏng trên máy của vòng này với lỗi `PROV_DATA is not defined`, trên `main` cũng hỏng y như vậy; CI chạy `trinh-duyet.mjs`, còn `trang-admin.mjs` vòng này chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa:
+- Câu khẩn cấp không nêu tỉnh ("bị rắn cắn ở rừng phải làm gì") ra "App chưa có thông tin này", không có 113, 115: 32 câu trong các đợt. Nên sửa riêng, vì đây là câu trả lời chứ không phải ý định.
+- Địa điểm tham quan yếu nhất (6/16): phần lớn là câu kể không có từ hỏi ("mê chụp ảnh hoa cải mà sợ lên toàn thấy đất trống").
+- Hỏi giá món, giá vé xe vẫn hay bị chấm sai nhãn `gia` dù thẻ trả lời có khoảng giá.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 78,8%, 81,9% và 66,1%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
