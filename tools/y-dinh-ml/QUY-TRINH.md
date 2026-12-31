@@ -756,11 +756,127 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 78,8%, 81,9% và 66,1%, đều dưới 85%.
 
+### Vòng tự học 2026-12-31 (14h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề: K1, K2, K4, K5, K9 (175 câu) bằng gemini-4-hydrogen; K3, K6, K7, K8, K10 (175 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429 hoặc 503). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 6, bỏ cờ nhập nhằng 44, thêm cờ 6. Còn 335 câu: `dot/2026-12-31-14-tu-hoc-hoc.json` 171, `-kiem.json` 164 (bỏ 15 câu nhập nhằng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm, sau đó không sửa thêm.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (164) | 73,8% (121) | 73,8% (121) |
+| Nửa học mới (171) | 73,7% (126) | 88,9% (152) |
+| Bộ Gemini (350) | 80,3% (281) | 80,3% (281) |
+| tu-hoc-14-kiem 26/12 (132) | 78,8% (104) | 79,5% (105) |
+| tu-hoc-02-kiem 28/12 (150) | 88,7% (133) | 90,0% (135) |
+| tu-hoc-14-kiem 30/12 (155) | 83,2% (129) | 84,5% (131) |
+| 16 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Phương tiện đến nơi | 20/32 | 21/32 |
+| Đặc sản | 11/17 | 10/17 |
+| Địa điểm tham quan | 24/33 | 24/33 |
+| Ăn uống | 25/34 | 25/34 |
+| Đi lại tại chỗ | 26/32 | 26/32 |
+| Làng nghề | 15/16 | 15/16 |
+
+**Vì sao không đưa vào app.** Cổng đòi nửa kiểm phải tăng. Bản sửa đúng thêm 26 câu nửa học nhưng trên nửa kiểm chỉ 1 câu thành đúng ("đổi tiền tệ ở tiệm vàng hà nội") và 1 câu thành sai ("mua keo dua ben tre lam qua thj chon loai nao ngon ma de dc bao lau": sửa "thj" thành "thì" làm vế "để được bao lâu" bị đọc là hỏi đường đi). Quy tắc khớp theo từng cụm chữ của nửa học, không giúp câu mới. Bản sửa lưu ở `dot/2026-12-31-14-de-xuat-quy-tac.patch`; `app/` và `cau-that.json` giữ nguyên.
+
+Phần đáng giữ trong bản vá khi làm vòng sau (phải sửa lỗi "bao lâu" ở trên trước):
+- Lỗi thật: "biển Quy Nhơn sợ nhất bị chặt chém" bị từ chối là ngoài phạm vi, vì bỏ tên nơi rồi thì "biển ... sợ" thành "biển số".
+- Gõ thiếu "n" trước "g" ("xuog", "soc trag", "uog") đọc lại thành có "n", nên nhận ra cả tên nơi.
+- "Bao nhiêu tiền một hộp, một cuốc" ra khoảng giá món, giá đi lại, không ra tổng cả chuyến.
+
+**Mốc của `day.mjs` đã cũ, nên cổng dạy lại chặn mọi bản dạy.** Mốc 96,2% ghi ngày 24/12, trước nhiều lần sửa quy tắc. Đo hôm nay trên cùng 6.445 câu mẫu:
+
+| | Kết hợp |
+|---|---|
+| Mốc trong `ket-qua.json` (24/12) | 96,2% |
+| Đúng bản đang chạy (`dau.json` trong app, quy tắc hiện tại) | 94,7% |
+| Dạy lại, không thêm câu nào | 94,5% |
+| Dạy lại, thêm 137 câu nửa học vòng này | 94,5% |
+
+Tức là chính bản đang chạy cũng trượt cổng này; kết luận "dạy lại làm tụt" ở các vòng 30–31/12 không đứng vững. Khoảng 1 điểm trong phần tụt là mẫu "X có chỗ nào miễn phí không" (67 câu): nhãn mẫu là giá, quy tắc nay trả chỗ chơi. Vòng này không tự đổi mốc, vì đó là nới cổng. Tuy vậy, dạy lại cũng chưa giúp câu mới: bản dạy thêm 137 câu cho nửa kiểm 121/164, bằng bản đang chạy.
+
+Biết mà chưa sửa (thấy khi đọc câu sai của nửa kiểm, nên không được dùng để sửa trong vòng này): "đang tự chạy xe máy đổ đèo lên tam đảo thì bị trượt bánh trầy xước chảy máu nhiều quá, xung quanh vắng tanh giờ làm sao" ra đi lại thay vì số khẩn cấp. Đây là loại sai nặng nhất trong đợt.
+
+Chưa chạy `npm test` ở máy vì `app/` và `tests/` giống hệt `main`; CI chạy bộ thử trên PR.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 81,9%, 66,1% và 73,8%, đều dưới 85%.
+
+### Vòng tự học 2027-01-01 (02h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (vòng này rút trúng 4 chủ đề; thiếu ăn uống và địa điểm tham quan): K1, K2, K3, K5, K7, K8, K9 (245 câu) bằng gemini-4-hydrogen; K4, K6, K10 (105 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429, 503 hoặc quá giờ). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 38, thêm cờ 6. Còn 325 câu: `dot/2027-01-01-02-tu-hoc-hoc.json` 169, `-kiem.json` 156 (bỏ 25 câu nhập nhằng). Chia đôi trước khi soát.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (156) | 78,2% (122) | 79,5% (124) |
+| Nửa học mới (169) | 72,2% (122) | 87,6% (148) |
+| Bộ Gemini (350) | 80,3% (281) | 80,3% (281) |
+| kho-kiem 24/12 (152) | 92 câu | 93 câu |
+| tu-hoc-02-kiem 26/12 (154) | 136 | 137 |
+| tu-hoc-14-kiem 26/12 (132) | 104 | 105 |
+| tu-hoc-02-kiem 28/12 (150) | 133 | 135 |
+| tu-hoc-14-kiem 29/12 (153) | 132 | 133 |
+| tu-hoc-14-kiem 30/12 (155) | 129 | 132 |
+| tu-hoc-02-kiem 31/12 (165) | 116 | 117 |
+| tu-hoc-14-kiem 31/12 (164) | 121 | 122 |
+| 12 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | 956/961, 120/120, 20/20 | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Phương tiện đến nơi | 8/17 | 8/17 |
+| Đi lại tại chỗ | 35/46 | 37/46 |
+| Đặc sản | 36/43 | 36/43 |
+| Làng nghề | 43/50 | 43/50 |
+
+**Nửa kiểm chỉ tăng 2 câu, nằm trong sai số.** Không câu nào từ đúng thành sai. Trên mọi đợt cũ và mới cũng không câu nào từ đúng thành sai. Các bộ kiểm cũ thêm 11 câu đúng, nhưng đã dùng để chống tụt nên không phải phép đo độc lập. Nửa học tăng 26 câu mà nửa kiểm chỉ tăng 2: phần lớn quy tắc vẫn khớp theo cụm chữ của nửa học, ít giúp câu mới.
+
+Câu trả lời thật của nửa kiểm có đổi (5 câu, đọc hết):
+- Đúng ý và dùng được, 1 câu: "...lên tới tp hà giang rồi thuê xe máy chạy đồng văn chỗ nào uy tín": trước ra vé máy bay từ TP.HCM, nay ra thuê xe máy ở Hà Giang.
+- Đúng ý nhưng câu trả lời không đổi, 1 câu: "bỏ quên cái ví trên xe giờ báo công an hay gọi hãng nào": vẫn ra "App chưa có thông tin này" (lỗi ở phần trả lời, đã ghi từ vòng 31/12).
+- Vẫn bị chấm sai nhãn `gia` nhưng câu trả lời bớt lạc đề, 2 câu: giá 1 cân tiêu ở Quảng Trị, giá 1 cân tỏi Lý Sơn; trước ra tổng chi phí 3 ngày từ TP.HCM, nay ra danh sách món kèm khoảng giá (chưa có đúng giá món được hỏi).
+- Không đổi gì, 1 câu: giá taxi ra Gành Đá Đĩa.
+
+Đưa vào app bản vá `dot/2026-12-31-14-de-xuat-quy-tac.patch` (nội dung ghi ở vòng trước), bỏ 2 chữ viết tắt: "thj" (làm sai câu "để được bao lâu") và "mun" (biến "Hòn Mun" thành "hòn muốn"). Cộng quy tắc mới từ nửa học:
+- Câu "kể chuyện mà / cơ mà / rồi / xong + câu hỏi": phần trước không có từ hỏi, phần sau tự nó ra ý thì lấy phần sau ("bắt xe ôm dễ ợt cơ mà mùa nào nước hồ xanh" là hỏi mùa). Phần trước có người té, bị thương thì giữ cách đọc cả câu.
+- Giá 1 món (1 lạng, 1 hộp...) và giá taxi, xe điện không ra tổng cả chuyến nữa.
+- Khẩn cấp: "quên cái ví trên taxi, giờ báo ai". Chặt chém: gài bẫy, hay bị lừa; gõ không dấu "lừa bán đắt" không đọc thành "bán đất".
+- Mang gì: đóng gói sao, thùng xốp cỡ nào, mặc nổi không. Lịch trình: ngày 1 đi đâu ngày 2 đi đâu, đi đâu trước đâu sau. Đi đến: ra bến nào, đi xe gì ra đảo, tầm bao nhiêu tiếng.
+- Chỗ chơi: có trò gì chơi, mua gốm, tranh, nón ở đâu. Ăn: ghé đâu ăn, uống. Chỗ ngủ: đặt biệt thự khu nào. Mùa: biển mùa này sóng lớn không. Tỉnh mới: giờ thành đặc sản tỉnh nào, bị gộp vào tỉnh khác. Ngoài phạm vi: làm thợ lương tháng mấy triệu, mua xe tải.
+
+Tự duyệt:
+- Thử ngược 20.018 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 2 câu đổi ý. 1 câu từ sai thành đúng; 1 câu ("tới ga Lào Cai ... đi xe buýt lên Sa Pa ... đón ở bến nào") từ đi lại thành đi đến, đọc lại thấy hợp lý hơn.
+- 14.889 câu sinh thêm: không câu nào đổi câu trả lời.
+- Bắt được và đã sửa: "mun" làm hỏng "đi Hòn Mun bằng gì"; "lương bao nhiêu" bắt nhầm vé Pù Luông, Suối Lương, Đỉnh Pha Luông; "cứu hộ ở bến nào" thành đi đến; "lương tháng công chức có gánh nổi không" bị từ chối; "1 hộp giá bao nhiêu" đang ra đúng giá thì thành danh sách món.
+- 58 câu tự đặt: 10 câu còn sai, đều sai từ trước, không câu nào do vòng này gây ra. Đáng chú ý: "say nắng ngất xỉu ... giờ gọi ai" bị đọc là ngoài phạm vi.
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp 4 chỗ (mun, lương, giá 1 món) theo bộ thử và các đợt cũ. Điểm nửa kiểm trước và sau các lần thu hẹp đều là 124/156.
+- Không thêm giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 150 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs`. Mốc này đã cũ (xem vòng trước), nhưng dạy lại cũng không cho lợi rõ: nửa kiểm 125/156 so với 124, bộ Gemini 280 so với 281. `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt hết. Hai phần trình duyệt không chạy được vì máy không có Chromium; CI chạy `trinh-duyet.mjs`, còn `trang-admin.mjs` vòng này chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa:
+- Câu khẩn cấp không nhận ra tỉnh vẫn ra "App chưa có thông tin này", không có 113, 115. Đây là việc đáng làm trước nhất, nhưng thuộc phần trả lời.
+- Hỏi giá 1 món cụ thể ra danh sách món chung, không ra đúng món.
+- Phương tiện đến nơi yếu nhất (8/17).
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 66,1%, 73,8% và 78,2%, đều dưới 85%.
+
 ### Đổi cách chấm câu hỏi giá và sửa trả nhầm nơi (30/12/2026)
 
 **Cách chấm.** App trả giá vé xe, vé tàu, vé máy bay trong thẻ cách đi, giá thuê xe trong thẻ đi lại, giá phòng trong thẻ chỗ ở. `cham-dot.mjs` cũ chỉ xét ý nên chấm sai các câu này. Cách mới (`cham-gia.mjs`): nhãn `gia` cũng đúng khi có một dòng trả lời vừa nhắc đúng thứ được hỏi vừa có số tiền, đúng nơi đi nếu người hỏi nêu, và không trả sai nơi. Các nhãn khác giữ nguyên.
 
-`cham-dot.mjs` in cả hai số. **So với các bảng phía trên thì dùng dòng "Cách chấm cũ"; từ vòng sau, mốc trước/sau và cổng dùng dòng "Đúng ý".** `--gia` in từng câu được cách mới tính đúng kèm dòng làm bằng chứng. Câu hỏi giá đúng ý mà nghi trả sai nơi được in riêng để đọc lại, không trừ điểm.
+`cham-dot.mjs` in cả hai số. **So với các bảng phía trên (tới vòng 01/01/2027 02h) thì dùng dòng "Cách chấm cũ"; từ vòng sau, mốc trước/sau và cổng dùng dòng "Đúng ý".** `--gia` in từng câu được cách mới tính đúng kèm dòng làm bằng chứng. Câu hỏi giá đúng ý mà nghi trả sai nơi được in riêng để đọc lại, không trừ điểm.
 
 | Bộ kiểm | Bản v63, cách cũ | Bản v63, cách mới | Bản sửa trên v63, cách mới |
 |---|---|---|---|
@@ -783,7 +899,7 @@ Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần
 | 2026-12-29-20-tu-hoc-kiem (157) | 70,1% | 70,7% | 70,7% |
 | 2026-12-30-02-tu-hoc-kiem (156) | 78,8% | 78,8% | 78,8% |
 
-Đo lại sau khi gộp với vòng 31/12 02h (v66 so với v67): theo cách cũ, cả 20 bộ kiểm có số câu đúng bằng nhau; theo cách mới, bộ Gemini 284 lên 285/350, bộ 29/12 02h 127 lên 129/147, 18 bộ còn lại bằng nhau. Mốc cho vòng sau là v67, cách mới: bộ Gemini 81,4%, bộ 30/12 14h 83,2%, bộ 31/12 02h 70,9%.
+Đo lại sau khi gộp với vòng 01/01/2027 02h (v67 so với v68): theo cách cũ, cả 22 bộ kiểm có số câu đúng bằng nhau; theo cách mới, bộ Gemini 284 lên 285/350, bộ 29/12 02h 127 lên 129/147, 20 bộ còn lại bằng nhau. Mốc cho vòng sau là v68, cách mới: bộ Gemini 81,4%, bộ 31/12 14h 75,6%, bộ 01/01 02h 80,8%.
 
 Cột 2 sang cột 3 là do đổi thước đo, không phải trợ lý giỏi lên. Điểm theo cách cũ của v63 và bản sửa bằng nhau ở mọi bộ.
 
