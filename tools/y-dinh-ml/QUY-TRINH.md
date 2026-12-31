@@ -756,6 +756,57 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 78,8%, 81,9% và 66,1%, đều dưới 85%.
 
+### Vòng tự học 2026-12-31 (14h, giờ Việt Nam): không đủ cổng, không sửa app
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề: K1, K2, K4, K5, K9 (175 câu) bằng gemini-4-hydrogen; K3, K6, K7, K8, K10 (175 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429 hoặc 503). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 6, bỏ cờ nhập nhằng 44, thêm cờ 6. Còn 335 câu: `dot/2026-12-31-14-tu-hoc-hoc.json` 171, `-kiem.json` 164 (bỏ 15 câu nhập nhằng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm, sau đó không sửa thêm.
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (164) | 73,8% (121) | 73,8% (121) |
+| Nửa học mới (171) | 73,7% (126) | 88,9% (152) |
+| Bộ Gemini (350) | 80,3% (281) | 80,3% (281) |
+| tu-hoc-14-kiem 26/12 (132) | 78,8% (104) | 79,5% (105) |
+| tu-hoc-02-kiem 28/12 (150) | 88,7% (133) | 90,0% (135) |
+| tu-hoc-14-kiem 30/12 (155) | 83,2% (129) | 84,5% (131) |
+| 16 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Phương tiện đến nơi | 20/32 | 21/32 |
+| Đặc sản | 11/17 | 10/17 |
+| Địa điểm tham quan | 24/33 | 24/33 |
+| Ăn uống | 25/34 | 25/34 |
+| Đi lại tại chỗ | 26/32 | 26/32 |
+| Làng nghề | 15/16 | 15/16 |
+
+**Vì sao không đưa vào app.** Cổng đòi nửa kiểm phải tăng. Bản sửa đúng thêm 26 câu nửa học nhưng trên nửa kiểm chỉ 1 câu thành đúng ("đổi tiền tệ ở tiệm vàng hà nội") và 1 câu thành sai ("mua keo dua ben tre lam qua thj chon loai nao ngon ma de dc bao lau": sửa "thj" thành "thì" làm vế "để được bao lâu" bị đọc là hỏi đường đi). Quy tắc khớp theo từng cụm chữ của nửa học, không giúp câu mới. Bản sửa lưu ở `dot/2026-12-31-14-de-xuat-quy-tac.patch`; `app/` và `cau-that.json` giữ nguyên.
+
+Phần đáng giữ trong bản vá khi làm vòng sau (phải sửa lỗi "bao lâu" ở trên trước):
+- Lỗi thật: "biển Quy Nhơn sợ nhất bị chặt chém" bị từ chối là ngoài phạm vi, vì bỏ tên nơi rồi thì "biển ... sợ" thành "biển số".
+- Gõ thiếu "n" trước "g" ("xuog", "soc trag", "uog") đọc lại thành có "n", nên nhận ra cả tên nơi.
+- "Bao nhiêu tiền một hộp, một cuốc" ra khoảng giá món, giá đi lại, không ra tổng cả chuyến.
+
+**Mốc của `day.mjs` đã cũ, nên cổng dạy lại chặn mọi bản dạy.** Mốc 96,2% ghi ngày 24/12, trước nhiều lần sửa quy tắc. Đo hôm nay trên cùng 6.445 câu mẫu:
+
+| | Kết hợp |
+|---|---|
+| Mốc trong `ket-qua.json` (24/12) | 96,2% |
+| Đúng bản đang chạy (`dau.json` trong app, quy tắc hiện tại) | 94,7% |
+| Dạy lại, không thêm câu nào | 94,5% |
+| Dạy lại, thêm 137 câu nửa học vòng này | 94,5% |
+
+Tức là chính bản đang chạy cũng trượt cổng này; kết luận "dạy lại làm tụt" ở các vòng 30–31/12 không đứng vững. Khoảng 1 điểm trong phần tụt là mẫu "X có chỗ nào miễn phí không" (67 câu): nhãn mẫu là giá, quy tắc nay trả chỗ chơi. Vòng này không tự đổi mốc, vì đó là nới cổng. Tuy vậy, dạy lại cũng chưa giúp câu mới: bản dạy thêm 137 câu cho nửa kiểm 121/164, bằng bản đang chạy.
+
+Biết mà chưa sửa (thấy khi đọc câu sai của nửa kiểm, nên không được dùng để sửa trong vòng này): "đang tự chạy xe máy đổ đèo lên tam đảo thì bị trượt bánh trầy xước chảy máu nhiều quá, xung quanh vắng tanh giờ làm sao" ra đi lại thay vì số khẩn cấp. Đây là loại sai nặng nhất trong đợt.
+
+Chưa chạy `npm test` ở máy vì `app/` và `tests/` giống hệt `main`; CI chạy bộ thử trên PR.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 81,9%, 66,1% và 73,8%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
