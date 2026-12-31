@@ -80,7 +80,7 @@
     ["dilai", /\b(xich lo|taxi|grab|xe om|xe dien)\b.*\bbao nhieu( tien)? (1|mot) (vong|luot)\b|\bbao nhieu( tien)? (1|mot) cuoc\b/],
     ["angi", /\bbao nhieu( tien)? (1|mot) (lang|can|ky|ki|kg|hop|o|to|bat|phan|hu|dia|suat|con|goi|chai)\b/, /\b(ve|thue|phong|tour|ca chuyen|chi phi|ngan sach)\b/],
     /* "lương tháng mấy triệu", "mua xe tải chở hàng": việc làm, buôn bán */
-    ["ngoai_mien", /\b(?:tien )?luong (thang|tuan|co ban|bao nhieu|may trieu)\b|\bmua xe (tai|o to|oto|hoi|ban tai)\b/, /\b(so|chat|khoi|nang|du|luong) luong\b/],
+    ["ngoai_mien", /\b(lam|tuyen|viec|xin)\b.*\bluong (thang|tuan|co ban|may trieu)\b|\bmua xe (tai|o to|oto|hoi|ban tai)\b/, /\b(so|chat|khoi|nang) luong\b|\bluong\b.*\b(noi|du|di choi|du lich)\b/],
     /* "vừa xuống xe quên mất cái balo có giấy tờ, giờ báo ai" */
     ["khancap", /\bquen (mat |luon )?(cai |chiec )?(vi|bop|tui|tui xach|balo|dien thoai|vali|giay to|cccd)\b.{0,70}\b(bao (ai|cong an)|goi ai|lam sao|tim ho|lien he|xu ly)\b/, /\bquen .{0,20}\bo nha\b/],
     /* "gài bẫy đền tiền", "có hay bị lừa không" */
@@ -100,7 +100,7 @@
     /* "đặt biệt thự nguyên căn khu nào", gõ không dấu "ở khu nào ấm áp" */
     ["odau", /\b(dat|thue|tim) (biet thu|villa|bungalow|nha san|homestay|khach san)( [a-z]+){0,3} (khu|khuc|cho|doan) nao\b/, /\b(dai han|theo thang|kinh doanh|an gi|quan nao|choi gi)\b/],
     /* "1 lạng yến bao nhiêu tiền", "1 hộp mực giá tầm bao nhiêu": giá 1 món; "đi taxi từ trung tâm ra ... bao nhiêu tiền": giá đi lại; đều không phải tổng cả chuyến */
-    ["angi", /\b(1|mot) (lang|can|ky|ki|kg|hop|to|bat|hu|dia|suat|goi|chai|chuc|lit)\b.{0,50}\b(bao nhieu|may trieu)\b/, /\b(ve|thue|phong|tour|ca chuyen|chi phi|ngan sach)\b(?!.* chi hoi)/],
+    ["angi", /\b(1|mot) (lang|can|ky|ki|kg|hop|to|bat|hu|dia|suat|goi|chai|chuc|lit)\b.{0,50}\b(bao nhieu tien|(tam|khoang) bao nhieu|may trieu)\b/, /\b(ve|thue|phong|tour|ca chuyen|chi phi|ngan sach)\b(?!.* chi hoi)/],
     ["dilai", /\b(taxi|grab|xe om|xe dien|xich lo|xe jeep)\b.{0,70}\b(bao nhieu tien|het (bao nhieu|bao tien|may tram)|gia sao)\b/, /\b(ca chuyen|tong|ngan sach|chi phi|khach san|homestay|an uong|ve|ngay)\b/],
     /* "túi chỉ có vài củ thì kham nổi không", "3 ngày ... tốn nhiều không" */
     ["chiphi", /\b(vai|may) (cu|trieu)( khoai)?\b.{0,50}\b(kham noi|choi noi|co du|du khong)\b|\bngay\b.{0,80}\bton nhieu (khong|ko|k)$/, /\b(ve|thue|phong)\b/],
