@@ -164,9 +164,9 @@
     return '<p class="ask-h">' + esc(x.name) + ' (' + esc(name) + ')</p>' + li(rows) + (miss.length ? '<p class="small">App chưa có ' + (miss.indexOf("price") >= 0 ? "giá vé" : "giờ mở cửa") + ' của điểm này. ' + esc(A.howTo(miss[0], { itemName: nm })[0]) + '</p>' : "") + srcLine(x, p) +
       acts([openPlace(p, x), goSeg(p, "tongquan", "Cẩm nang " + name)]);
   };
-  A.askBack = function (cands, q) {
-    var seen = {}, list = cands.filter(function (e) { var k = e.fm + "|" + e.prov.id; if (seen[k]) return false; seen[k] = 1; return true; }).slice(0, 5);
-    return '<p class="ask-h">Bạn hỏi nơi nào?</p><p>Có ' + list.length + ' mục trùng hoặc gần trùng tên. Chọn đúng nơi để app trả lời, không tự đoán:</p>' +
+  A.askBack = function (cands, q, capTreo) {
+    var seen = {}, list = cands.filter(function (e) { var k = e.fm + "|" + e.prov.id; if (seen[k]) return false; seen[k] = 1; return true; }).slice(0, capTreo ? 15 : 5);
+    return '<p class="ask-h">Bạn hỏi ' + (capTreo ? 'cáp treo ở ' : '') + 'nơi nào?</p><p>' + (capTreo ? 'App có giá cáp treo của ' + list.length + ' nơi' : 'Có ' + list.length + ' mục trùng hoặc gần trùng tên') + '. Chọn đúng nơi để app trả lời, không tự đoán:</p>' +
       li(list.map(function (e) { return "<b>" + esc(e.x.name.split(" (")[0]) + "</b> · " + esc(label(e.prov)) + (A.ghiDeNham(e) ? " · " + esc(A.ghiDeNham(e)) : e.x.address ? " · " + esc(short(e.x.address, 70)) : ""); })) +
       chips(list.map(function (e) { return e.x.name.split(" (")[0] + " " + label(e.prov) + (q ? " " + q : ""); }));
   };

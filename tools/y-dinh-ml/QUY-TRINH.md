@@ -872,6 +872,45 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 66,1%, 73,8% và 78,2%, đều dưới 85%.
 
+### Đổi cách chấm câu hỏi giá và sửa trả nhầm nơi (30/12/2026)
+
+**Cách chấm.** App trả giá vé xe, vé tàu, vé máy bay trong thẻ cách đi, giá thuê xe trong thẻ đi lại, giá phòng trong thẻ chỗ ở. `cham-dot.mjs` cũ chỉ xét ý nên chấm sai các câu này. Cách mới (`cham-gia.mjs`): nhãn `gia` cũng đúng khi có một dòng trả lời vừa nhắc đúng thứ được hỏi vừa có số tiền, đúng nơi đi nếu người hỏi nêu, và không trả sai nơi. Các nhãn khác giữ nguyên.
+
+`cham-dot.mjs` in cả hai số. **So với các bảng phía trên (tới vòng 01/01/2027 02h) thì dùng dòng "Cách chấm cũ"; từ vòng sau, mốc trước/sau và cổng dùng dòng "Đúng ý".** `--gia` in từng câu được cách mới tính đúng kèm dòng làm bằng chứng. Câu hỏi giá đúng ý mà nghi trả sai nơi được in riêng để đọc lại, không trừ điểm.
+
+| Bộ kiểm | Bản v63, cách cũ | Bản v63, cách mới | Bản sửa trên v63, cách mới |
+|---|---|---|---|
+| 2026-12-23-tu-hoc-kiem (130) | 95,4% | 96,2% | 96,2% |
+| 2026-12-24-07-tu-hoc-kiem (154) | 83,8% | 86,4% | 86,4% |
+| 2026-12-24-19-tu-hoc-kiem (149) | 88,6% | 90,6% | 90,6% |
+| 2026-12-24-gemini-kiem (350) | 79,4% | 80,3% | 80,6% |
+| 2026-12-24-kho-kiem (152) | 60,5% | 65,8% | 65,8% |
+| 2026-12-24-tu-hoc-2-kiem (130) | 90,8% | 92,3% | 92,3% |
+| 2026-12-24-tu-hoc-3-kiem (130) | 90,0% | 90,8% | 90,8% |
+| 2026-12-25-07-tu-hoc-kiem (147) | 85,7% | 87,8% | 87,8% |
+| 2026-12-26-02-tu-hoc-kiem (154) | 88,3% | 88,3% | 88,3% |
+| 2026-12-26-14-tu-hoc-kiem (132) | 78,8% | 79,5% | 79,5% |
+| 2026-12-27-02-tu-hoc-kiem (160) | 83,1% | 83,8% | 83,8% |
+| 2026-12-27-14-tu-hoc-kiem (142) | 83,8% | 85,2% | 85,2% |
+| 2026-12-28-02-tu-hoc-kiem (150) | 86,0% | 86,7% | 86,7% |
+| 2026-12-28-14-tu-hoc-kiem (141) | 80,9% | 83,7% | 83,7% |
+| 2026-12-29-02-tu-hoc-kiem (147) | 83,7% | 85,7% | 87,1% |
+| 2026-12-29-14-tu-hoc-kiem (153) | 85,6% | 86,3% | 86,3% |
+| 2026-12-29-20-tu-hoc-kiem (157) | 70,1% | 70,7% | 70,7% |
+| 2026-12-30-02-tu-hoc-kiem (156) | 78,8% | 78,8% | 78,8% |
+
+Đo lại sau khi gộp với vòng 01/01/2027 02h (v67 so với v68): theo cách cũ, cả 22 bộ kiểm có số câu đúng bằng nhau; theo cách mới, bộ Gemini 284 lên 285/350, bộ 29/12 02h 127 lên 129/147, 20 bộ còn lại bằng nhau. Mốc cho vòng sau là v68, cách mới: bộ Gemini 81,4%, bộ 31/12 14h 75,6%, bộ 01/01 02h 80,8%.
+
+Cột 2 sang cột 3 là do đổi thước đo, không phải trợ lý giỏi lên. Điểm theo cách cũ của v63 và bản sửa bằng nhau ở mọi bộ.
+
+**Trả nhầm nơi.** "Vé cáp treo Fansipan" trả giá Hòn Thơm vì khi không khớp trọn tên, `findItem` bỏ dần chữ cuối, còn trơ "cáp treo", mà chỉ Hòn Thơm có tên bắt đầu bằng chữ này. Sửa ở `thuc-the.js`:
+- "cáp treo" là loại dịch vụ: tìm theo phần còn lại của câu (địa danh, rồi khu, tỉnh), chỉ trong các nơi có ghi giá cáp treo; không nêu nơi thì hỏi lại; khu chưa có dữ liệu (Vũng Tàu) thì nói rõ là chưa có.
+- Phần còn lại sau khi bỏ chữ cuối chỉ khớp một khúc tên, mà câu nêu tỉnh khác, thì không nhận. Trước đây "giờ mở cửa hoàng thành Huế" ra Hoàng thành Thăng Long.
+
+Bộ thử mới `tests/hypotheses/gia-dung-noi.json` chạy trong `run.mjs`, sai 1 câu là trượt.
+
+Biết mà chưa sửa: app chưa có giá vé tàu hỏa Hà Nội–Huế, xe buýt sân bay Đà Nẵng; "Phú Quốc vé tàu bao nhiêu tiền" trả bảng chi phí chuyến đi, không có giá tàu.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

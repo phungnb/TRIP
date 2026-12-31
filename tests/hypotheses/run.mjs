@@ -124,6 +124,7 @@ function bo(file, ten, nguong, dieuKien) {
 if (!ARG.includes("--chi-bank")) {
   bo("live-120.json", "120 câu đã kiểm live 23/11", 1, "120/120");
   bo("ngoai-du-lieu.json", "20 câu ngoài dữ liệu", 1, "20/20 dự phòng 3 phần");
+  bo("gia-dung-noi.json", "Hỏi giá phải trả đúng nơi", 1, "đúng hết");
   const s = bo("sinh-them.json", "Bộ sinh thêm", 0.85, "≥ 85%");
   bo("cau-hoi-that.json", "Câu hỏi thật từ diễn đàn ("+JSON.parse(fs.readFileSync(path.join(DIR,"cau-hoi-that.json"),"utf8")).n+" câu)", 0, "0 CHẶN; đo độ phủ");
 }

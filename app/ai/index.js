@@ -83,10 +83,13 @@
     else if (rest && (!A.isPlaceName(rest) || I.intent !== "chiphi" && (I.want.indexOf("price") >= 0 || I.want.indexOf("hours") >= 0))) it = A.findItem(rest);
     /* "vé Hội An": tên khu trùng tên thị trấn có phố cổ → hỏi phố cổ, không lấy mục khác chứa tên đó (Chợ Hội An) */
     if (it && E.area && rest && it.best.fm !== A.fold(rest)) { var pc = A.findItem("phố cổ " + rest); if (pc && pc.s >= 95 && !pc.ambiguous) it = pc; }
+    /* "cáp treo Phú Quốc bao nhiêu tiền", "vé cáp treo và tàu hỏa Fansipan": hỏi giá 1 thứ, không phải chi phí cả chuyến hay đường đi */
+    var hoiCap = A.has(f, "cap treo"), giaCap = I.want.indexOf("price") >= 0 || (A.marked(q) ? /(^|\s)(vé|giá)(?=\s|$|[?.,!])/i.test(q) : /\b(ve|gia)\b/.test(f));
+    if (hoiCap && it && (I.intent === "chiphi" && !/\b(tong|chuyen|ngan sach|chi phi|\d+ (ngay|dem))\b/.test(f) || I.intent === "diden" && giaCap)) { I.intent = ""; I.want = ["price"]; }
     var strong = it && it.s >= (I.intent && I.intent !== "didau" ? (it.ambiguous ? 85 : 80) : 70);
     if (it && strong && !(I.intent === "diden" && I.mode && it.best.kind !== "place")) {
-      if (it.ambiguous && E.prov) { var c = it.cands.filter(function (e) { return e.prov.id === E.prov.prov.id; }); if (c.length) it = { best: c[0], s: it.s, cands: c, ambiguous: c.length > 1 && c.some(function (e) { return e.fm !== c[0].fm; }) }; }
-      if (it.ambiguous && !ctxEnt) return { kind: "askback", html: A.askBack(it.cands, ""), ent: null };
+      if (it.ambiguous && E.prov) { var c = it.cands.filter(function (e) { return e.prov.id === E.prov.prov.id; }); if (c.length) it = { best: c[0], s: it.s, cands: c, capTreo: it.capTreo, ambiguous: c.length > 1 && c.some(function (e) { return e.fm !== c[0].fm; }) }; }
+      if (it.ambiguous && !ctxEnt) return { kind: "askback", html: A.askBack(it.cands, it.capTreo ? "giá vé" : "", it.capTreo), ent: null };
       var e = it.best, ent = { item: e, prov: e.prov.id };
       /* đính chính tiền đề sai: câu khẳng định địa danh thuộc tỉnh X mà dữ liệu nói tỉnh Y
          ("Chùa Hương ở Ninh Bình") thì đáp án bắt đầu bằng câu đính chính */
@@ -107,6 +110,7 @@
     if (E.isle && (E.isle.ban || !I.intent || I.intent === "diden" || I.intent === "mua" || I.intent === "didau" || !E.area && !E.prov)) return { kind: "isle", html: A.answerIsle(E.isle, I), ent: { isle: E.isle.id } };
     /* hỏi ăn, ở, mang gì, khẩn cấp... ở 1 đảo chưa có dữ liệu riêng: nói rõ rồi trả theo tỉnh có đảo */
     var leadDao = E.isle ? '<p class="ask-old">' + A.esc(E.isle.name) + ' thuộc ' + A.esc(E.prov ? E.prov.prov.name : "") + '. App chưa có dữ liệu riêng cho đảo, trả lời theo tỉnh.</p>' : "";
+    if (hoiCap && !it && I.want.indexOf("price") >= 0 && (E.area || E.prov)) leadDao += '<p class="ask-old">App chưa có giá cáp treo ở ' + A.esc(E.area ? E.area.name : E.prov.old || E.prov.prov.name) + '.</p>';
     if (E.area) return { kind: "area", html: leadDao + A.answerArea(E.area, I), ent: { area: E.area.id, prov: E.area.prov } };
     if (E.prov) {
       if (I.want.indexOf("season") >= 0 && !I.intent) I.intent = "mua";

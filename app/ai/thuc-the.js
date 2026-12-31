@@ -97,16 +97,46 @@
     if (rt.length >= 2 && inOrder(e.fmp, rtp)) return rt.length >= 3 ? 60 + 20 * rt.length / fm.split(" ").length : 50;
     return 0;
   }
+  /* câu gõ nêu 1 tỉnh hoặc khu, và mục e không nằm ở tỉnh đó */
+  function nKhac(q, e) { var ar = A.findArea(q), pv = A.findProv(q), id = ar ? ar.prov : pv ? pv.prov.id : ""; return !!id && id !== e.prov.id; }
   A.nhomDeNham = function (e) {
     var G = typeof BT_DE_NHAM !== "undefined" ? BT_DE_NHAM : [];
     for (var i = 0; i < G.length; i++) if (G[i].some(function (m) { return m[0] === e.prov.id && m[1] === e.x.id; })) return G[i];
     return null;
   };
   A.ghiDeNham = function (e) { var g = A.nhomDeNham(e), m = g && g.filter(function (m) { return m[0] === e.prov.id && m[1] === e.x.id; })[0]; return m ? m[2] : ""; };
+  /* "cáp treo" là loại dịch vụ, không phải tên 1 nơi: nhiều điểm có cáp treo nhưng chỉ Hòn Thơm mang chữ này trong tên,
+     nên trước đây "vé cáp treo Fansipan", "cáp treo Sa Pa" đều ra Hòn Thơm. Tìm theo phần còn lại của câu:
+     tên địa danh → khu, tỉnh → không nêu nơi thì hỏi lại. Chỉ tính nơi dữ liệu có ghi giá cáp treo. */
+  function coCapTreo(e) { return e.kind === "place" && (/^cap treo /.test(e.fm) || /cáp treo[^.;]*\d/i.test(e.x.price || "")); }
+  function capTreo(rest, opt) {
+    var con = low(rest).replace(/(^|\s)(cáp|cap) treo(?=\s|$)/g, " ").replace(/\s+/g, " ").trim();
+    var ds = A.index().filter(function (e) { return coCapTreo(e) && (!opt.prov || e.prov.id === opt.prov.id); });
+    function ra(L) { return L.length ? { best: L[0], s: 96, cands: L, ambiguous: L.length > 1, all: L.map(function (e) { return { e: e, s: 96 }; }), capTreo: 1 } : null; }
+    if (con && !A.isPlaceName(con)) {
+      var it = A.findItem(con, { prov: opt.prov, kinds: ["place"] });
+      if (it && it.s >= 80) { var c = it.cands.filter(coCapTreo); return c.length ? ra(c) : it; }
+      /* câu còn chữ thừa ("cáp treo và tàu hỏa fansipan", "fansipan 2 ngày có cáp treo"): dò từng cụm 4 → 1 chữ, chỉ trong các nơi có cáp treo;
+         cụm 1 chữ phải từ 6 ký tự ("fansipan") để không khớp chữ chung */
+      var w = fold(con).split(" ");
+      for (var k = Math.min(4, w.length); k >= 1; k--) {
+        var c2 = ds.filter(function (e) {
+          for (var i = 0; i + k <= w.length; i++) { var t = w.slice(i, i + k).join(" "); if ((k > 1 ? t.length >= 5 : t.length >= 6) && has(e.fm, t) && !A.isPlaceName(t) && !/^(khu|dinh|nui|chua|den|sun world|khu du lich|khu di tich|du lich|di tich|quan the|quan the chua|cap treo)$/.test(t)) return true; }
+          return false;
+        });
+        if (c2.length) return ra(c2);
+      }
+    }
+    var ar = A.findArea(rest), pv = A.findProv(rest);
+    if (ar) return ra(ds.filter(function (e) { var a = typeof btAreaOfPlace === "function" ? btAreaOfPlace(e.prov, e.x) : null; return a && a.id === ar.id; }));
+    if (pv) return ra(ds.filter(function (e) { return e.prov.id === pv.prov.id; }));
+    return ra(ds);
+  }
   /* Trả {best, cands, ambiguous}. prov: chỉ xét trong tỉnh đó (khi câu hỏi nêu tỉnh). */
   A.findItem = function (rest, opt) {
     opt = opt || {};
     var r = fold(rest); if (r.length < 3) return null;
+    if (!opt.retry && has(r, "cap treo") && !has(r, "cap treo hon thom") && (!opt.kinds || opt.kinds.indexOf("place") >= 0)) return capTreo(rest, opt);
     var rt = r.split(" "), acc = opt.noAcc ? [] : low(rest).split(" ").filter(function (t) { return A.marked(t); });
     /* dạng bỏ dấu của các chữ có dấu, tính 1 lần (không gọi fold() lại cho từng mục như trước) */
     var accF = acc.map(function (t) { return fold(t); });
@@ -137,6 +167,8 @@
         var r3 = tk.slice(0, tk.length - d).join(" ");
         if (A.isPlaceName(r3)) continue;
         var ag = A.findItem(r3, Object.assign({}, opt, { retry: 1 }));
+        /* phần còn lại chỉ khớp một khúc tên, mà câu gõ nêu tỉnh/khu khác ("làng gốm ... Đà Lạt"): đó là nơi khác, không nhận */
+        if (ag && ag.s < 95 && ag.best.fm !== r3 && nKhac(rest, ag.best)) continue;
         if (ag && ag.s >= 80 && !ag.ambiguous) return ag;
       }
     }
