@@ -807,6 +807,71 @@ Chưa chạy `npm test` ở máy vì `app/` và `tests/` giống hệt `main`; C
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 81,9%, 66,1% và 73,8%, đều dưới 85%.
 
+### Vòng tự học 2027-01-01 (02h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (vòng này rút trúng 4 chủ đề; thiếu ăn uống và địa điểm tham quan): K1, K2, K3, K5, K7, K8, K9 (245 câu) bằng gemini-4-hydrogen; K4, K6, K10 (105 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429, 503 hoặc quá giờ). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 38, thêm cờ 6. Còn 325 câu: `dot/2027-01-01-02-tu-hoc-hoc.json` 169, `-kiem.json` 156 (bỏ 25 câu nhập nhằng). Chia đôi trước khi soát.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (156) | 78,2% (122) | 79,5% (124) |
+| Nửa học mới (169) | 72,2% (122) | 87,6% (148) |
+| Bộ Gemini (350) | 80,3% (281) | 80,3% (281) |
+| kho-kiem 24/12 (152) | 92 câu | 93 câu |
+| tu-hoc-02-kiem 26/12 (154) | 136 | 137 |
+| tu-hoc-14-kiem 26/12 (132) | 104 | 105 |
+| tu-hoc-02-kiem 28/12 (150) | 133 | 135 |
+| tu-hoc-14-kiem 29/12 (153) | 132 | 133 |
+| tu-hoc-14-kiem 30/12 (155) | 129 | 132 |
+| tu-hoc-02-kiem 31/12 (165) | 116 | 117 |
+| tu-hoc-14-kiem 31/12 (164) | 121 | 122 |
+| 12 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | 956/961, 120/120, 20/20 | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Phương tiện đến nơi | 8/17 | 8/17 |
+| Đi lại tại chỗ | 35/46 | 37/46 |
+| Đặc sản | 36/43 | 36/43 |
+| Làng nghề | 43/50 | 43/50 |
+
+**Nửa kiểm chỉ tăng 2 câu, nằm trong sai số.** Không câu nào từ đúng thành sai. Trên mọi đợt cũ và mới cũng không câu nào từ đúng thành sai. Các bộ kiểm cũ thêm 11 câu đúng, nhưng đã dùng để chống tụt nên không phải phép đo độc lập. Nửa học tăng 26 câu mà nửa kiểm chỉ tăng 2: phần lớn quy tắc vẫn khớp theo cụm chữ của nửa học, ít giúp câu mới.
+
+Câu trả lời thật của nửa kiểm có đổi (5 câu, đọc hết):
+- Đúng ý và dùng được, 1 câu: "...lên tới tp hà giang rồi thuê xe máy chạy đồng văn chỗ nào uy tín": trước ra vé máy bay từ TP.HCM, nay ra thuê xe máy ở Hà Giang.
+- Đúng ý nhưng câu trả lời không đổi, 1 câu: "bỏ quên cái ví trên xe giờ báo công an hay gọi hãng nào": vẫn ra "App chưa có thông tin này" (lỗi ở phần trả lời, đã ghi từ vòng 31/12).
+- Vẫn bị chấm sai nhãn `gia` nhưng câu trả lời bớt lạc đề, 2 câu: giá 1 cân tiêu ở Quảng Trị, giá 1 cân tỏi Lý Sơn; trước ra tổng chi phí 3 ngày từ TP.HCM, nay ra danh sách món kèm khoảng giá (chưa có đúng giá món được hỏi).
+- Không đổi gì, 1 câu: giá taxi ra Gành Đá Đĩa.
+
+Đưa vào app bản vá `dot/2026-12-31-14-de-xuat-quy-tac.patch` (nội dung ghi ở vòng trước), bỏ 2 chữ viết tắt: "thj" (làm sai câu "để được bao lâu") và "mun" (biến "Hòn Mun" thành "hòn muốn"). Cộng quy tắc mới từ nửa học:
+- Câu "kể chuyện mà / cơ mà / rồi / xong + câu hỏi": phần trước không có từ hỏi, phần sau tự nó ra ý thì lấy phần sau ("bắt xe ôm dễ ợt cơ mà mùa nào nước hồ xanh" là hỏi mùa). Phần trước có người té, bị thương thì giữ cách đọc cả câu.
+- Giá 1 món (1 lạng, 1 hộp...) và giá taxi, xe điện không ra tổng cả chuyến nữa.
+- Khẩn cấp: "quên cái ví trên taxi, giờ báo ai". Chặt chém: gài bẫy, hay bị lừa; gõ không dấu "lừa bán đắt" không đọc thành "bán đất".
+- Mang gì: đóng gói sao, thùng xốp cỡ nào, mặc nổi không. Lịch trình: ngày 1 đi đâu ngày 2 đi đâu, đi đâu trước đâu sau. Đi đến: ra bến nào, đi xe gì ra đảo, tầm bao nhiêu tiếng.
+- Chỗ chơi: có trò gì chơi, mua gốm, tranh, nón ở đâu. Ăn: ghé đâu ăn, uống. Chỗ ngủ: đặt biệt thự khu nào. Mùa: biển mùa này sóng lớn không. Tỉnh mới: giờ thành đặc sản tỉnh nào, bị gộp vào tỉnh khác. Ngoài phạm vi: làm thợ lương tháng mấy triệu, mua xe tải.
+
+Tự duyệt:
+- Thử ngược 20.018 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 2 câu đổi ý. 1 câu từ sai thành đúng; 1 câu ("tới ga Lào Cai ... đi xe buýt lên Sa Pa ... đón ở bến nào") từ đi lại thành đi đến, đọc lại thấy hợp lý hơn.
+- 14.889 câu sinh thêm: không câu nào đổi câu trả lời.
+- Bắt được và đã sửa: "mun" làm hỏng "đi Hòn Mun bằng gì"; "lương bao nhiêu" bắt nhầm vé Pù Luông, Suối Lương, Đỉnh Pha Luông; "cứu hộ ở bến nào" thành đi đến; "lương tháng công chức có gánh nổi không" bị từ chối; "1 hộp giá bao nhiêu" đang ra đúng giá thì thành danh sách món.
+- 58 câu tự đặt: 10 câu còn sai, đều sai từ trước, không câu nào do vòng này gây ra. Đáng chú ý: "say nắng ngất xỉu ... giờ gọi ai" bị đọc là ngoài phạm vi.
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp 4 chỗ (mun, lương, giá 1 món) theo bộ thử và các đợt cũ. Điểm nửa kiểm trước và sau các lần thu hẹp đều là 124/156.
+- Không thêm giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 150 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs`. Mốc này đã cũ (xem vòng trước), nhưng dạy lại cũng không cho lợi rõ: nửa kiểm 125/156 so với 124, bộ Gemini 280 so với 281. `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt hết. Hai phần trình duyệt không chạy được vì máy không có Chromium; CI chạy `trinh-duyet.mjs`, còn `trang-admin.mjs` vòng này chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa:
+- Câu khẩn cấp không nhận ra tỉnh vẫn ra "App chưa có thông tin này", không có 113, 115. Đây là việc đáng làm trước nhất, nhưng thuộc phần trả lời.
+- Hỏi giá 1 món cụ thể ra danh sách món chung, không ra đúng món.
+- Phương tiện đến nơi yếu nhất (8/17).
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 66,1%, 73,8% và 78,2%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
