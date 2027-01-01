@@ -874,7 +874,7 @@ Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần
 
 ### Vòng tự học 2027-01-01 (14h, giờ Việt Nam): tự duyệt không đạt, không sửa app
 
-350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (đủ cả 6): K1, K2, K4, K5, K6 (175 câu) bằng gemini-4-hydrogen; K3, K7, K8, K9, K10 (175 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429 hoặc 503). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 46, thêm cờ 2. Còn 307 câu: `dot/2027-01-01-14-tu-hoc-hoc.json` 164, `-kiem.json` 143 (bỏ 42 câu nhập nhằng, 1 câu trùng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (đủ cả 6): K1, K2, K4, K5, K6 (175 câu) bằng gemini-4-hydrogen; K3, K7, K8, K9, K10 (175 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429 hoặc 503). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 47, thêm cờ 2. Còn 307 câu: `dot/2027-01-01-14-tu-hoc-hoc.json` 164, `-kiem.json` 143 (bỏ 42 câu nhập nhằng, 1 câu trùng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
 
 Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp theo câu thử ngược tự đặt, điểm nửa kiểm không đổi (114).
 
@@ -925,7 +925,7 @@ Phần đáng giữ nhất trong bản vá là các lỗi chung, không phải c
 
 Tự duyệt bản vá:
 - Thử ngược 18.779 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 9 câu đổi ý, đọc lại đều hợp lý hơn.
-- 113 câu tự đặt, bắt được và đã sửa: "phố cổ Đồng Văn mùa nào đẹp" thành hỏi chỗ chơi ("cổ Đồng" đọc thành "có động"); "đưa vào viện bảo tàng nào", "nhờ ai giúp chụp ảnh", "gọi ai đến đón" thành khẩn cấp; "từ Đà Nẵng vào phố cổ Hội An bằng gì" thành đi lại tại chỗ; "Trung Quốc thu nhỏ ở Sài Gòn" bị từ chối.
+- 117 câu tự đặt, bắt được và đã sửa: "phố cổ Đồng Văn mùa nào đẹp" thành hỏi chỗ chơi ("cổ Đồng" đọc thành "có động"); "đưa vào viện bảo tàng nào", "nhờ ai giúp chụp ảnh", "gọi ai đến đón" thành khẩn cấp; "từ Đà Nẵng vào phố cổ Hội An bằng gì" thành đi lại tại chỗ; "Trung Quốc thu nhỏ ở Sài Gòn" bị từ chối.
 - Chưa sửa trong bản vá: "vs" ở gần cuối câu (sau nó dưới 4 chữ) vẫn bị đọc là so sánh; "chạy grab thu nhập bao nhiêu" bị từ chối đúng nhưng nêu lý do là thời tiết.
 
 **Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 134 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs` (mốc đã cũ, xem vòng 31/12 14h). `dau.json` giữ bản cũ.
