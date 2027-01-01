@@ -13,7 +13,7 @@
     /* đổi won, yên; xuất cảnh; tuyển cộng tác viên */
     ["ngoai_mien", /\b(doi (tien )?(won|yen nhat|nhan dan te|bat thai)|xuat canh (sang|di)|thu tuc xuat canh|tuyen cong tac vien)\b/],
     /* mua mảnh đất, thuê mặt bằng; đổi tiền ở đâu; sang Lào, Campuchia (không phải Lào Cai) */
-    ["ngoai_mien", /\b((may|nhung|cac|vai) lo dat|mua (manh|mieng|lo|nha) dat|mua (ray|biet thu|can ho|chung cu)|(1|mot|moi) met vuong|gia dat (nen|mat tien|nong nghiep|tho cu)|thue mat bang|doi tien (o dau|(o )?(.{2,20} )?(cho|tiem) nao))\b/],
+    ["ngoai_mien", /\b((may|nhung|cac|vai) lo dat (nen|mat tien|goc|vuon|dang ban|gan)|mua (manh|mieng|lo|nha) dat|mua (ray|biet thu|can ho|chung cu)|(1|mot|moi) met vuong|gia dat (nen|mat tien|nong nghiep|tho cu)|thue mat bang|doi tien (o dau|(o )?(.{2,20} )?(cho|tiem) nao))\b/],
     /* đổi "sang tiền Việt", "tiền Yên", "tiền Baht" */
     ["ngoai_mien", /\bdoi (.{2,30} )?(sang|ra|ve) tien viet\b|\bdoi (tien|dong) (yen|baht|bat thai|won)\b/, /\b(ga|qua|len|ngon) doi\b/],
     /* xin việc, tuyển người, làm thời vụ */
@@ -315,7 +315,7 @@
     ["odau", /\bo choi\b.{0,40}\bchon khu nao\b/, /\b(gia|bao nhieu)\b/],
     /* "kiếm ít đồ quê về biếu mẹ", "tay lái yếu chẳng dám tự cầm vô lăng": không có từ hỏi rõ, xét sau cùng */
     ["dilai", /\btay lai (yeu|non)\b|\b(cam vo lang)\b/],
-    ["angi", /\b(mua|kiem|chon|lay)\b.{0,40}\b(ve |lam qua )(bieu|tang)\b/, /\b(mang|goi|boc|xe|bay|lua|ao|gom|non|tranh|tho cam|khan|den long|luu niem|thu cong)\b/],
+    ["angi", /\b(mua|kiem|chon|lay)\b.{0,40}\b(ve |lam qua )(bieu|tang)\b/, /\b(gia|bao nhieu|mang|goi|boc|xe|bay|lua|ao|gom|non|tranh|tho cam|khan|den long|luu niem|thu cong)\b/],
     /* "resort" đứng một mình mới là hỏi chỗ ở: "Cần Thơ Eco Resort mùa nào đẹp" là hỏi mùa của 1 địa danh */
     ["odau", /\bresort\b/]
   ];
