@@ -936,6 +936,80 @@ Biết mà chưa sửa (thấy khi đọc câu sai của nửa kiểm, không đ
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 73,8%, 78,2% và 79,0%, đều dưới 85%.
 
+### Vòng tự học 2027-01-02 (02h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (đủ cả 6): 9 kiểu (315 câu) bằng gemini-4-hydrogen; K6 (35 câu) bằng gemini-3.5-flash-lite vì gemini-4-hydrogen quá giờ (gemini-pro-latest trả 429). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 30. Còn 342 câu: `dot/2027-01-02-02-tu-hoc-hoc.json` 176, `-kiem.json` 166 (bỏ 8 câu nhập nhằng). Chia đôi trước khi soát.
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (166) | 71,7% (119) | 75,3% (125) |
+| Nửa học mới (176) | 70,5% (124) | 89,2% (157) |
+| Bộ Gemini (350) | 80,3% (281) | 81,4% (285) |
+| tu-hoc-07-kiem 24/12 (154) | 130 | 131 |
+| tu-hoc-14-kiem 26/12 (132) | 105 | 106 |
+| tu-hoc-14-kiem 27/12 (142) | 119 | 120 |
+| tu-hoc-02-kiem 28/12 (150) | 135 | 136 |
+| tu-hoc-14-kiem 28/12 (141) | 115 | 117 |
+| tu-hoc-02-kiem 29/12 (147) | 124 | 125 |
+| tu-hoc-20-kiem 29/12 (157) | 112 | 115 |
+| tu-hoc-02-kiem 30/12 (156) | 126 | 130 |
+| tu-hoc-14-kiem 30/12 (155) | 132 | 133 |
+| tu-hoc-02-kiem 31/12 (165) | 117 | 119 |
+| tu-hoc-14-kiem 31/12 (164) | 122 | 125 |
+| tu-hoc-02-kiem 01/01 (156) | 124 | 126 |
+| tu-hoc-14-kiem 01/01 (143) | 113 | 114 |
+| 9 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | 956/961, 120/120, 20/20 | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Phương tiện đến nơi | 8/17 | 10/17 |
+| Đặc sản | 16/33 | 17/33 |
+| Làng nghề | 25/34 | 26/34 |
+| Ăn uống | 26/33 | 28/33 |
+| Địa điểm tham quan | 29/33 | 29/33 |
+| Đi lại tại chỗ | 15/16 | 15/16 |
+
+Nửa kiểm: 6 câu từ sai thành đúng, không câu nào từ đúng thành sai. Mức tăng 6 câu trên 166 vẫn nhỏ. Nửa học tăng 33 câu mà nửa kiểm tăng 6, tức phần lớn quy tắc vẫn khớp cụm chữ của nửa học. Các bộ kiểm cũ không câu nào từ đúng thành sai; chúng đã dùng để chống tụt (2 chỗ phải thu hẹp vì chúng) nên không phải phép đo độc lập.
+
+Câu trả lời thật của nửa kiểm có đổi (7 câu, đọc hết):
+- Dùng được ngay, 2 câu: giá thuê ca nô qua Đảo Bé (trước ra cách đi Lý Sơn, nay ra khoảng giá có sẵn trong app); quán cao lầu ở Hội An (trước bị từ chối vì có chữ "xin việc", nay ra danh sách món).
+- Đúng loại thông tin nhưng dữ liệu là của khu lân cận, app có ghi rõ, 3 câu: mang gì và ăn gì khi đi Tam Đảo (dữ liệu TP Việt Trì), mùa đi Hà Giang (dữ liệu TP Tuyên Quang).
+- Không đổi, 1 câu: "ra bãi cháy ... có cần đem áo gió": nhãn đúng, nhưng vẫn "App chưa có thông tin này" vì không nhận ra Bãi Cháy.
+- Vẫn sai, 1 câu: chỗ tự làm lồng đèn ở Hội An vẫn ra một quán ăn ở Gia Lai (khớp nhầm tên "Quán An").
+
+Đưa vào app bản vá `dot/2027-01-01-14-de-xuat-quy-tac.patch` (nội dung ghi ở vòng trước), cộng thay đổi mới từ nửa học.
+
+Sửa chung:
+- Vế phủ định gõ liền không có dấu phẩy được tách ra: "k hỏi thuê xe giá sao nha xếp giùm lộ trình", "đừng chỉ đường nữa hỏi giá", "k quan tâm giá chỉ hỏi tháng nào".
+- Vế cuối chỉ nói lý do hỏi ("hỏi trước để biết đường...") thì lấy vế có câu hỏi.
+- "Lạnh giá", "giá rét" không phải hỏi giá; "vang ve" gõ không dấu không phải "vé"; "k tốn vé" không phải hỏi giá vé.
+- Giá 1 thứ (1 cành, 1 bộ, 1 phần...) không ra tổng chi phí cả chuyến.
+
+Thêm cụm từ:
+- Chặt chém: tráo hàng, hàng lởm, mua nhầm hàng giả, "có an toàn không hay có cướp giật". Tỉnh mới: thuộc tỉnh hay thành phố nào, tên địa phương mới là gì.
+- Ngoài phạm vi: giấy phép vệ sinh, mở xưởng, gửi hàng ra nước ngoài, lớp dạy nghề để mở tiệm, mấy lô đất mặt tiền.
+- Chỗ ngủ: tìm chỗ ngủ, ở chơi mấy ngày chọn khu nào. Mùa: né khoảng thời gian nào. Chi phí: găm trong túi cỡ nào. Chỗ chơi: có chỗ nào đẹp để dừng chụp ảnh, làng nghề ghé chỗ nào xem làm. Ăn: chỉ chỗ ăn, kiếm quà quê về biếu. Đi lại: đạp xe sang, tay lái yếu, xe buýt nội thành hay thuê xe máy. Mang: mang lên máy bay có cần giấy tờ, giới hạn.
+
+Tự duyệt:
+- Thử ngược 16.441 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 8 câu đổi ý, đều do bản vá vòng trước, đọc lại đều hợp lý hơn ("cao bằng có hang động nào đẹp" trước không ra ý, nay ra chỗ chơi). Các nửa học và nửa kiểm cũ: không câu nào từ đúng thành sai.
+- 88 câu tự đặt, bắt được và đã sửa: "cặp vợ chồng", "1 con nhỏ đi ... hết bao nhiêu" thành giá 1 món; chữ "nha" của "Nha Trang" bị đọc là từ đệm nên cắt sai câu; "mấy lô đất ruộng bậc thang" bị từ chối; "mua trà về biếu giá bao nhiêu" mất ý hỏi giá; "mua ở đâu cho khỏi nhầm hàng giả" thành chặt chém; "giấy phép con đèo".
+- Chưa sửa, có từ trước: "vừa bị trộm mất ví, ở đó có an toàn không báo ai" ra chặt chém thay vì khẩn cấp; "bị sứa đốt thuốc gì bôi" ra chỗ chơi.
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp 2 chỗ theo câu tự đặt; điểm nửa kiểm trước và sau đều là 125/166.
+- Không thêm giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 138 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs` (mốc đã cũ, xem vòng 31/12 14h). `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt hết. Hai phần trình duyệt hỏng trên máy của vòng này với lỗi `PROV_DATA is not defined`; riêng `trinh-duyet.mjs` đã thử trên `main` và hỏng y như vậy. CI chạy `trinh-duyet.mjs`; `trang-admin.mjs` chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa: 11 câu hỏi mùa đi Lý Sơn ở các nửa học cũ bị chấm sai dù thẻ đảo đã có dòng "Mùa"; đây là lỗi của cách chấm. Đặc sản (17/33) và phương tiện đến nơi (10/17) yếu nhất, phần lớn là câu kể vòng vo không có từ hỏi.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 78,2%, 79,0% và 71,7%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
