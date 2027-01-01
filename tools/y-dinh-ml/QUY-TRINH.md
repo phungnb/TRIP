@@ -872,6 +872,70 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 66,1%, 73,8% và 78,2%, đều dưới 85%.
 
+### Vòng tự học 2027-01-01 (14h, giờ Việt Nam): tự duyệt không đạt, không sửa app
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (đủ cả 6): K1, K2, K4, K5, K6 (175 câu) bằng gemini-4-hydrogen; K3, K7, K8, K9, K10 (175 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429 hoặc 503). Gọi thẳng API với cùng đề bài. Soát từng câu: sửa nhãn 1, bỏ cờ nhập nhằng 47, thêm cờ 2. Còn 307 câu: `dot/2027-01-01-14-tu-hoc-hoc.json` 164, `-kiem.json` 143 (bỏ 42 câu nhập nhằng, 1 câu trùng). Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+
+Chia đôi trước khi soát; quy tắc được commit chốt trước khi mở nửa kiểm. Sau đó chỉ thu hẹp theo câu thử ngược tự đặt, điểm nửa kiểm không đổi (114).
+
+| | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Nửa kiểm mới (143) | 79,0% (113) | 79,7% (114) |
+| Nửa học mới (164) | 73,2% (120) | 92,1% (151) |
+| Bộ Gemini (350) | 80,3% (281) | 81,1% (284) |
+| tu-hoc-07-kiem 24/12 (154) | 130 | 131 |
+| tu-hoc-14-kiem 26/12 (132) | 105 | 106 |
+| tu-hoc-14-kiem 27/12 (142) | 119 | 120 |
+| tu-hoc-02-kiem 28/12 (150) | 135 | 136 |
+| tu-hoc-14-kiem 28/12 (141) | 115 | 117 |
+| tu-hoc-20-kiem 29/12 (157) | 112 | 113 |
+| tu-hoc-02-kiem 30/12 (156) | 126 | 130 |
+| tu-hoc-14-kiem 30/12 (155) | 132 | 133 |
+| tu-hoc-02-kiem 31/12 (165) | 117 | 119 |
+| tu-hoc-14-kiem 31/12 (164) | 122 | 125 |
+| tu-hoc-02-kiem 01/01 (156) | 124 | 126 |
+| 10 bộ kiểm cũ còn lại | | không đổi số câu đúng ở bộ nào |
+| Ngân hàng / live / ngoài dữ liệu | 956/961, 120/120, 20/20 | 955–956/961 (*), 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+
+(*) Hai lần chạy ra 956, lần cuối ra 955 với câu chậm nhất 125 ms lúc máy đang chạy song song; mục này tính quá 100 ms là sai.
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Đang chạy | Bản sửa thử |
+|---|---|---|
+| Đi lại tại chỗ | 19/32 | 19/32 |
+| Địa điểm tham quan | 12/16 | 13/16 |
+| Phương tiện đến nơi | 25/31 | 25/31 |
+| Làng nghề | 13/16 | 13/16 |
+| Đặc sản | 26/30 | 26/30 |
+| Ăn uống | 18/18 | 18/18 |
+
+**Vì sao không đưa vào app.** Số đo đủ cổng bước 10, nhưng trượt bước 12 (câu vừa đúng phải có câu trả lời dùng được). Câu duy nhất thành đúng là "ở Lạng Sơn mùa này, ngoài chợ Đông Kinh thì có hang động chùa chiền nào đáng ghé": nhãn đúng, nhưng câu trả lời vẫn là thẻ chợ Đông Kinh, đúng nơi người hỏi đã loại ra. Câu này ở nửa kiểm nên không được dùng để sửa. Một câu nữa của nửa kiểm đổi câu trả lời theo hướng tốt (giá vé tàu Nghệ An đi Đà Nẵng: trước ra tổng chi phí chuyến đi, nay ra bảng vé tới Đà Nẵng) nhưng vẫn bị chấm sai nhãn `gia`. Nửa học tăng 31 câu mà nửa kiểm tăng 1: phần lớn vẫn là thuộc câu.
+
+Bản sửa lưu ở `dot/2027-01-01-14-de-xuat-quy-tac.patch`; `app/` và `cau-that.json` giữ nguyên. **Vòng sau nên áp bản vá này trước (`git apply`), rồi đo trên nửa kiểm mới của vòng đó.** Các bộ kiểm cũ thêm 22 câu đúng, không câu nào từ đúng thành sai; quy tắc không lấy từ các bộ này, nhưng chúng đã dùng để chống tụt (đã nới lại 3 chỗ vì chúng) nên không phải phép đo độc lập.
+
+Phần đáng giữ nhất trong bản vá là các lỗi chung, không phải cụm chữ:
+- `MUA_RE` trong `y-dinh.js` lấy dòng "mùa" đầu tiên của bảng. Các vòng trước thêm dòng hẹp lên đầu nên nó không còn là dòng chung: "tự lái ô tô ... tháng nào dễ đi nhất" ra thuê xe. Bản vá lấy dòng cuối.
+- "vs" nghĩa là "với" ("2 vợ chồng vs bé") bị đọc là so sánh 2 nơi.
+- "nôn mửa thì" bỏ dấu thành "mưa thì": người bị ngộ độc hỏi cấp cứu lại nhận gợi ý chơi khi trời mưa.
+- "Thuê xe máy hết bao nhiêu", "vé xe, tàu cao tốc hết bao nhiêu" ra tổng chi phí 3 ngày; bản vá đưa về bảng giá thuê xe, bảng vé.
+- Mô hình không được đổi "thuộc tỉnh nào" sang chỗ chơi, món ăn, hay đổi "vạch lộ trình" sang đường đi: trên nửa học của mọi vòng, mô hình đè kiểu này sai cả 5 lần.
+- Khẩn cấp: bể lốp, xẹp lốp, kêu ai giúp, thuốc nào trị.
+
+Tự duyệt bản vá:
+- Thử ngược 18.779 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 9 câu đổi ý, đọc lại đều hợp lý hơn.
+- 117 câu tự đặt, bắt được và đã sửa: "phố cổ Đồng Văn mùa nào đẹp" thành hỏi chỗ chơi ("cổ Đồng" đọc thành "có động"); "đưa vào viện bảo tàng nào", "nhờ ai giúp chụp ảnh", "gọi ai đến đón" thành khẩn cấp; "từ Đà Nẵng vào phố cổ Hội An bằng gì" thành đi lại tại chỗ; "Trung Quốc thu nhỏ ở Sài Gòn" bị từ chối.
+- Chưa sửa trong bản vá: "vs" ở gần cuối câu (sau nó dưới 4 chữ) vẫn bị đọc là so sánh; "chạy grab thu nhập bao nhiêu" bị từ chối đúng nhưng nêu lý do là thời tiết.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 134 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs` (mốc đã cũ, xem vòng 31/12 14h). `dau.json` giữ bản cũ.
+
+Biết mà chưa sửa (thấy khi đọc câu sai của nửa kiểm, không được dùng để sửa trong vòng này): "để quên nguyên cái túi đựng căn cước trên xe buýt" ra đi lại thay vì số khẩn cấp. Đi lại tại chỗ yếu nhất (19/32), phần lớn là câu kể vòng vo không có từ hỏi.
+
+`npm test` của bản vá: các phần chạy bằng Node đạt; chưa chạy hai phần trình duyệt. PR này không đổi `app/` và `tests/`, CI chạy bộ thử trên PR.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 73,8%, 78,2% và 79,0%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
