@@ -5,6 +5,7 @@ Mỗi lần một phiên Claude Code chạy theo lịch làm đúng các bước
 ## Luật
 
 - Bão hòa: nếu 3 vòng liền nửa kiểm mới đã ≥ 85% trước khi sửa, ghi vào PR "đã bão hòa với câu Gemini, cần câu người dùng thật" và chỉ gom câu, không sửa app.
+- Từ vòng đầu tiên sau 02/01/2027 dùng đề mới (câu giống người thật). Điểm không so trực tiếp được với các vòng trước; bão hòa đếm lại từ vòng đó và chỉ tính nhóm T. Bảng PR ghi riêng điểm nhóm T (giống thật) và nhóm K (gài bẫy); ưu tiên sửa lỗi nhóm T.
 
 - Chỉ dạy **ý định** (hiểu câu hỏi muốn gì). Không thêm giá, giờ, số điện thoại hay tọa độ; không dùng câu trả lời của Gemini. Không có Bình Ba, Bình Hưng.
 - Nhãn Gemini gán **phải được soát từng câu** trước khi dùng. Câu nào hiểu được theo 2 nhãn thì đặt `nhap_nhang: true` (bị bỏ), đừng cố gán.
@@ -17,7 +18,7 @@ Từ gốc repo, nhánh mới `tro-ly-tu-hoc-<yyyy-mm-dd>-<hh>` tạo từ `main
 
 1. **Cài.** `cd tools/y-dinh-ml && npm install`, `cd tests && npm install` nếu cần.
 2. **Câu người dùng thật (nếu có).** Nếu biến `BT_DB_URL` có sẵn: `node tools/hoc/lay-gop-y.mjs`, rồi `node tools/y-dinh-ml/cho-duyet.mjs`. Câu "Chưa đúng" vì hiểu sai Ý: soát, gán nhãn, đưa vào nửa học (`node them-cau.mjs`). Không có biến thì bỏ qua.
-3. **Gemini đặt câu.** `tools/hoi-gemini/kho/dat-cau.sh /tmp/gem-tuan` (khoảng 10–30 phút, 35 câu × 10 kiểu). Được dưới 150 câu thì ghi vào báo cáo và vẫn làm tiếp với số đã có.
+3. **Gemini đặt câu.** `tools/hoi-gemini/kho/dat-cau.sh /tmp/gem-tuan` (khoảng 5–10 phút, 35 câu × 10 kiểu: 8 kiểu T1–T8 giống người dùng thật trong `kieu.txt`, 2 kiểu gài bẫy K lấy ngẫu nhiên trong `kieu-kho.txt`). Có kiểu nào "KHÔNG lấy được" thì chạy lại đúng lệnh đó, kiểu đã có được giữ nguyên. Được dưới 150 câu thì ghi vào báo cáo và vẫn làm tiếp với số đã có.
 4. **Soát nhãn.** Chia đôi trước: gắn `"nua": "hoc"` / `"kiem"` xen kẽ trong từng kiểu, soát nửa học, làm bước 6, commit chốt quy tắc rồi mới mở và soát nửa kiểm. Đọc từng câu trong `/tmp/gem-tuan/tat-ca.json`, sửa `y` sai, đặt `nhap_nhang: true` cho câu mơ hồ, ghi `ly_do` cho câu đã sửa. Rồi `node chia-dot.mjs /tmp/gem-tuan/tat-ca.json dot/<ngày>-tu-hoc` (tự bỏ câu trùng các đợt trước).
 5. **Đo trước.** Ghi cả độ đúng theo từng `chu_de` (ăn uống, đặc sản, đi lại tại chỗ, phương tiện đến nơi, địa điểm tham quan, làng nghề) vào bảng PR; chủ đề nào thấp nhất thì ưu tiên sửa trước. `node cham-dot.mjs dot/<ngày>-tu-hoc-hoc.json` và `...-kiem.json`. Chấm luôn `dot/2026-12-24-gemini-kiem.json` và các `dot/*-kiem.json` cũ để làm mốc chống tụt.
 6. **Sửa quy tắc từ nửa học.** `node cham-dot.mjs dot/<ngày>-tu-hoc-hoc.json --sai`. Sửa `app/ai/y-dinh.js` (từ khóa, phủ định), `app/ai/goi-y.js` (viết tắt) cho các lỗi lặp lại thành nhóm, không vá từng câu. Câu tốt của nửa học đưa vào `cau-that.json` (trừ nhãn `ngoai` và `gia`).

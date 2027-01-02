@@ -1087,6 +1087,16 @@ Biết mà chưa sửa:
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 79,0%, 71,7% và 73,1%, đều dưới 85%.
 
+## Đổi đề đặt câu (02/01/2027)
+
+Chủ dự án yêu cầu đặt câu hỏi khác. Đề cũ bắt Gemini đóng vai người khó tính nhất và gài bẫy; câu dài, giống câu đố. Trung vị 23 chữ, trong khi 161 câu thật từ diễn đàn có trung vị 8 chữ.
+
+- `de.txt`: viết như người Việt bình thường hỏi; mỗi lần kèm 10 câu thật ngẫu nhiên từ `tests/hypotheses/cau-hoi-that.json` làm mẫu giọng, câu chép nguyên văn bị bỏ.
+- `kieu.txt`: 8 kiểu theo tình huống T1–T8. 10 kiểu gài bẫy cũ chuyển sang `kieu-kho.txt`, mỗi vòng lấy ngẫu nhiên 2 kiểu.
+- `dat-cau.py`: gọi thẳng API, 4 kiểu song song, xoay đủ 6 chủ đề mỗi vòng (trước đây bốc ngẫu nhiên, có thể lặp).
+
+Thử 80 câu kiểu T1, T2, T5, T7: trung vị 13 chữ; trợ lý bt-v69 đúng 56/80 (70%) theo nhãn Gemini **chưa soát**. Câu dễ đọc hơn nhưng điểm không cao hơn, tức là trợ lý còn sai ở câu thường ngày, nhất là câu của người đang ở nơi đó (T5: 11/20). Không dùng 80 câu này để sửa quy tắc hay làm nửa kiểm.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.

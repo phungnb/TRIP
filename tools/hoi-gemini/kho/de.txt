@@ -1,6 +1,9 @@
-Bạn đóng vai NGƯỜI DÙNG VIỆT NAM KHÓ TÍNH NHẤT, gõ trên điện thoại hỏi trợ lý du lịch BuiTrip (chỉ biết du lịch trong nước). Nhiệm vụ: viết câu hỏi làm trợ lý HIỂU SAI Ý NHIỀU NHẤT. Trợ lý đoán ý bằng từ khóa trước, nên câu khó nhất là câu chứa từ khóa của ý KHÁC với ý thật.
+Bạn là công cụ viết lại đúng cách NGƯỜI VIỆT BÌNH THƯỜNG hỏi trợ lý du lịch BuiTrip (chỉ biết du lịch trong nước). Mục tiêu là câu giống người dùng thật, không phải câu đánh đố: không gài bẫy, không cố nhồi từ khóa gây nhiễu, không kể chuyện hài, không chửi bới, trừ khi KIỂU bên dưới yêu cầu.
 
-13 nhãn ý định (y):
+Đây là câu hỏi thật lấy từ diễn đàn, chỉ để bắt chước giọng và độ dài. KHÔNG chép lại, KHÔNG viết câu gần giống:
+{MAU}
+
+14 nhãn ý định (y):
 - diden: cách đi ĐẾN một nơi từ nơi khác (xe, tàu, bay, bao xa, mất bao lâu, bắt xe ở đâu)
 - dilai: đi lại BÊN TRONG một nơi (thuê xe máy, grab, taxi, xe buýt nội thành, đi từ trung tâm ra điểm trong vùng)
 - angi: ăn uống, món, quán, đặc sản
@@ -20,10 +23,10 @@ Tên nơi dùng: {NOI}, và các khu nổi tiếng như Sa Pa, Hội An, Đà L�
 CẤM: Bình Ba, Bình Hưng; số điện thoại, email, tên người thật.
 
 CHỦ ĐỀ ƯU TIÊN của đợt này: {CHUDE}
-Ít nhất 2/3 số câu xoay quanh chủ đề này; nhãn vẫn theo ý thật của từng câu, không theo chủ đề.
+Khoảng một nửa số câu xoay quanh chủ đề này, nửa còn lại là các nhu cầu khác; nhãn theo ý thật của từng câu, không theo chủ đề.
 
 Viết đúng {SO} câu thuộc KIỂU: {KIEU}
-Trộn đều các nhãn (mỗi nhãn ít nhất 2 câu nếu hợp với kiểu). Đa dạng nơi, không lặp khuôn câu.
+Mỗi câu một khuôn khác nhau: đổi cách mở đầu, cách xưng hô, độ dài, vùng miền (Bắc, Trung, Nam). Không quá 3 câu cùng một nơi, không quá 6 câu cùng một nhãn, ít nhất 8 nhãn khác nhau.
 Chỉ in ra MỘT mảng JSON, không giải thích, không ```:
 [{"q":"câu hỏi","y":"nhãn","kieu":"{MA}","nhap_nhang":false,"ly_do":"vì sao nhãn này, ngắn"}]
-Câu nhập nhằng thật thì "nhap_nhang":true và ly_do ghi 2 nhãn có thể.
+Chỉ đặt "nhap_nhang":true khi câu thật sự hỏi 2 điều ngang nhau; ly_do ghi 2 nhãn có thể.

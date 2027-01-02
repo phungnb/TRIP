@@ -1,0 +1,10 @@
+K1|Mồi từ khóa sai: câu chứa từ khóa của nhãn khác nhãn thật. Ví dụ "ăn gì để không say xe khi đi hà giang" là mang (không phải angi)
+K2|Hai ý trong một câu, ý chính đứng SAU; nhãn là ý chính. Ví dụ "đà lạt lạnh nhỉ, mà ở đó thuê xe máy ở đâu" là dilai
+K3|Phủ định, loại trừ: người hỏi nói rõ KHÔNG hỏi điều A mà hỏi điều B. Ví dụ "không hỏi giá vé, chỉ hỏi đi bằng gì ra cô tô" là diden
+K4|Hỏi vòng vo, KHÔNG có từ khóa rõ ràng nào; ý phải suy ra từ hoàn cảnh. Ví dụ "nhà có ông bà 80 tuổi, đi phong nha có nổi không"
+K5|Gõ ẩu: không dấu, sai chính tả, viết tắt, teencode (j, ko, bn, dc, sg, hn, dl, ks, tieg). Ví dụ "di dl tu sg mat bn tieg" là diden
+K6|Kể hoàn cảnh dài 40-80 chữ, câu hỏi thật nằm ở cuối, phần kể chứa nhiều từ khóa gây nhiễu
+K7|Từ đồng âm khi bỏ dấu: mua (mùa/mưa/mua), ve (vé/về), thuoc (thuộc/thuốc), gio (giờ/gió), an (ăn/an toàn), di (đi/dì); viết KHÔNG DẤU để gây nhầm
+K8|Tên nơi trùng từ thường: Lai Châu (đi lại), Bến Tre (bến xe), Hội An (hỏi ăn), Cửa Lò, Chợ Lách, Sơn Trà (trà), Đồng Văn, Bãi Cháy (cháy), Mũi Né (né), Tam Cốc, Hà Tiên (tiền); nhãn theo nghĩa thật của câu
+K9|Tỉnh cũ, sáp nhập, hỏi kiểu nghi ngờ, mỉa mai hoặc sai sự thật ("quảng nam bị xóa sổ rồi à", "bình định giờ ở đâu", "hà giang còn không"); phần lớn là thuoc_tinh nhưng xen câu có tên tỉnh cũ mà hỏi ý khác
+K10|Ngoài phạm vi nhưng giống du lịch: visa, vé số, mua đất, việc làm thời vụ, đổi ngoại tệ, đi nước ngoài, thuê nhà dài hạn; nhãn ngoai. Xen 1/3 câu trông như ngoài phạm vi nhưng thật ra là du lịch (ghi nhãn đúng)
