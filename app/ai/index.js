@@ -186,10 +186,12 @@
   };
   function askCu(q, opt) {
     var t0 = Date.now(); q = String(q == null ? "" : q).trim();
+    var qTho = q;
     if (typeof BT_BIEN_THE !== "undefined") BT_BIEN_THE.forEach(function (v) { var re = new RegExp("(^|\\s)" + v[0] + "(?=\\s|$|[?.,!])", "gi"); q = q.replace(re, "$1" + v[1]); });
     if (A.dayGoSai) q = A.dayGoSai(q);
     if (!q) return { html: "", kind: "", ms: 0 };
     if (A.vietTat) q = A.vietTat(q);
+    var qDu = q;
     A.index();
     /* "nhà mình có con nhỏ, cho hỏi Làng Quan họ Diềm ở đâu": phần kể hoàn cảnh đứng trước "cho hỏi" không được che
        địa danh, món nêu đích danh phía sau (trước đây nhánh gợi ý theo đối tượng trả thay). Chỉ cắt khi phần sau
@@ -215,7 +217,13 @@
        đã hỏi thẳng "thuộc tỉnh nào" thì không đổi sang chỗ chơi, món ăn; đã xin lộ trình thì không đổi sang đường đi (trên câu nửa học mô hình đè kiểu này sai cả 5 lần) */
     var Y_ML = ["diden", "dilai", "angi", "odau", "mua", "gia", "chiphi", "lichtrinh", "chatchem", "mang", "didau", "khancap", "thuoc_tinh"];
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
-    if (G && G.y && A.fold(G.q).indexOf(A.fold(q)) >= 0 && (!I.intent && !I.want.length && G.p >= Math.max(G.nguong, G.y === "khancap" ? 0.4 : 0) || G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "thuoc_tinh" && (G.y === "didau" || G.y === "angi")) && !(I.intent === "lichtrinh" && G.y === "diden") && !(G.y === "thuoc_tinh" && I.intent !== "ngoai_mien" && A.cacVe(q).length > 1) && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
+    /* mô hình đoán trên câu gõ thô, còn q đã viết đủ "ko", "j", "bn": so thêm với bản đã viết đủ, không thì gợi ý bị bỏ oan. Trường hợp này chỉ cho lấp chỗ trống, không cho đè quy tắc */
+    var khopTho = G && A.fold(G.q).indexOf(A.fold(q)) >= 0, khopDu = G && A.fold(G.q) === A.fold(qTho) && A.fold(qDu).indexOf(A.fold(q)) >= 0;
+    /* 2 trường hợp mới cho lấp (câu viết tắt, chữ "giờ") cần tin ≥ 0,4; riêng khẩn cấp phải có chữ chỉ chuyện nguy: "Ae nào đang trên HG update tình hình hoa hoét" từng bị đoán là khẩn cấp (p 0,85) */
+    var NGUY = /\b(say|nga|te|dau|mat|trom|cuop|giat|gay|thuong|tray|chay mau|cap cuu|sot|benh|om|lac|hong xe|thung|ngat|ngo doc|can|dot|bong|phong|cong an|cuu)\b/;
+    /* "xong giờ chiều ra đâu cho vui": chữ "giờ" nghĩa là "bây giờ", không phải hỏi giờ mở cửa, nên không được chặn gợi ý */
+    var giaGio = I.want.join() === "hours" && !/\b((may|nhung|gio) gio|gio nao|(gio|luc nao|khi nao) (mo|dong)|(mo|dong) cua|(mo|dong) luc|gio (giac|hoat dong|tham quan|lam viec))\b/.test(A.fold(q));
+    if (G && G.y && (khopTho || khopDu) && (!I.intent && (!I.want.length || giaGio) && G.p >= Math.max(G.nguong, G.y === "khancap" || !khopTho || giaGio ? 0.4 : 0) && !(G.y === "khancap" && !khopTho && !NGUY.test(A.fold(q))) || khopTho && G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "thuoc_tinh" && (G.y === "didau" || G.y === "angi")) && !(I.intent === "lichtrinh" && G.y === "diden") && !(G.y === "thuoc_tinh" && I.intent !== "ngoai_mien" && A.cacVe(q).length > 1) && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;
