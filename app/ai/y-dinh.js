@@ -190,7 +190,7 @@
     /* "có chỗ nào sạch sẽ chui vào ngủ bù", "tối ngủ lại khu nào": nhắc bến xe chỉ là hoàn cảnh */
     ["odau", /\b(cho|khu|noi) nao\b.{0,30}\bngu (bu|nho|tam|lai|qua dem|nghi)\b|\bngu lai (o )?(khu|cho|doan) nao\b/, /\b(gia|bao nhieu)\b/],
     /* "ký gửi chai nước mắm lên tàu bay", "gói giấy hay hộp nhựa đỡ dập", "thủ sẵn cái gì", "cần đem theo đồ gì" */
-    ["mang", /\b(ky gui|mang|xach|dem) .{2,40}\blen (may|tau) bay\b|\bgoi (giay|bang|ky|sao|the nao|kieu)\b.{0,40}\b(dap|be|vo|nat|hong|ung)\b|\b(thu|nhet|cam|dem|xach) (san|theo) (cai |do |mon |nhung |them )*gi\b/, /\b(gia|bao nhieu|an gi|mua o dau|mat (tien )?ve)\b/],
+    ["mang", /\b(ky gui|mang|xach|dem)\b.{1,40}\b(len|gui) (may|tau) bay\b|\bgoi (giay|bang|ky|sao|the nao|kieu)\b.{0,40}\b(dap|be|vo|nat|hong|ung)\b|\b(thu|nhet|cam|dem|xach) (san|theo) (cai |do |mon |nhung |them )*gi\b/, /\b(gia|bao nhieu|an gi|mua o dau|mat (tien )?ve)\b/],
     /* "mấy bác chạy tới kéo tay đòi chở đi" */
     ["chatchem", /\b(keo|niu|loi) tay\b.{0,15}\b(doi|bat|ep|moi)\b/],
     /* "limousine đi Ninh Bình bắt ở đâu" (bắt xe, không phải chỗ ngủ) */

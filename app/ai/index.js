@@ -41,6 +41,9 @@
   function route(q, I, rest, ctxEnt) {
     var f = A.fold(q);
     if (I.intent === "ngoai_mien") return outOfDomain(I, q);
+    /* "mua nước mắm xách lên máy bay có bị giữ lại không": hỏi quy định của hãng bay, app không có; nói thẳng thay vì đưa danh sách đồ mang đi chơi */
+    if (I.intent === "mang" && /\b(mang|xach|dem|gui|ky gui|dong goi|dong thung)\b.{0,60}\b(len|gui|qua) (may|tau) bay\b|\b(mang|ky gui)\b.{0,40}\bmay bay ve\b/.test(A.fold(q)) && !/\b(mac|ao khoac|ao am|chong say|say xe|mang (theo )?(nhung )?(do )?gi)\b/.test(A.fold(q)))
+      return { kind: "fallback", html: A.fallback({ what: "quy định mang đồ lên máy bay", asked: q, how: ["Mở mục Hành lý trên trang web của hãng bay ghi trên vé để xem đồ nào được xách tay, đồ nào phải ký gửi, đồ nào không nhận chở.", "Đồ lỏng, có mùi hoặc dễ vỡ: hỏi quầy làm thủ tục của hãng trước khi đóng gói."] }), ent: null };
     var E = ctxEnt || entOf(q);
     /* vé máy bay theo ngày cụ thể: không có trong dữ liệu */
     if (/\b(ngay \d{1,2}(?! dem\b)|\d{1,2} \d{1,2}|thang \d{1,2} nam)\b/.test(f) && I.mode === "bay" && I.intent !== "lichtrinh" && /\b(gia|ve|bao nhieu)\b/.test(f))
@@ -219,11 +222,11 @@
     var G = (A.yDinhNho && A.yDinhNho(q)) || A.yDinhGoiY;
     /* mô hình đoán trên câu gõ thô, còn q đã viết đủ "ko", "j", "bn": so thêm với bản đã viết đủ, không thì gợi ý bị bỏ oan. Trường hợp này chỉ cho lấp chỗ trống, không cho đè quy tắc */
     var khopTho = G && A.fold(G.q).indexOf(A.fold(q)) >= 0, khopDu = G && A.fold(G.q) === A.fold(qTho) && A.fold(qDu).indexOf(A.fold(q)) >= 0;
-    /* 2 trường hợp mới cho lấp (câu viết tắt, chữ "giờ") cần tin ≥ 0,4; riêng khẩn cấp phải có chữ chỉ chuyện nguy: "Ae nào đang trên HG update tình hình hoa hoét" từng bị đoán là khẩn cấp (p 0,85) */
-    var NGUY = /\b(say|nga|te|dau|mat|trom|cuop|giat|gay|thuong|tray|chay mau|cap cuu|sot|benh|om|lac|hong xe|thung|ngat|ngo doc|can|dot|bong|phong|cong an|cuu)\b/;
+    /* 2 trường hợp mới cho lấp cần mô hình chắc hơn: câu viết tắt ≥ 0,4, câu có chữ "giờ" ≥ 0,6; câu dưới 8 chữ ("phu quoc ok ko mn", "cát bà giờ sao rồi") ≥ 0,85, không thì giữ thẻ tổng quan. Riêng khẩn cấp phải có chữ chỉ chuyện nguy: "Ae nào đang trên HG update tình hình hoa hoét" từng bị đoán là khẩn cấp (p 0,85) */
+    var NGUY = /\b(say|nga|te|dau|mat|trom|cuop|giat|gay|thuong|tray|chay mau|cap cuu|sot|benh|om|lac|hong xe|thung|ngat|ngo doc|bi (can|dot|bong|phong)|cong an|cuu)\b/;
     /* "xong giờ chiều ra đâu cho vui": chữ "giờ" nghĩa là "bây giờ", không phải hỏi giờ mở cửa, nên không được chặn gợi ý */
-    var giaGio = I.want.join() === "hours" && !/\b((may|nhung|gio) gio|gio nao|(gio|luc nao|khi nao) (mo|dong)|(mo|dong) cua|(mo|dong) luc|gio (giac|hoat dong|tham quan|lam viec))\b/.test(A.fold(q));
-    if (G && G.y && (khopTho || khopDu) && (!I.intent && (!I.want.length || giaGio) && G.p >= Math.max(G.nguong, G.y === "khancap" || !khopTho || giaGio ? 0.4 : 0) && !(G.y === "khancap" && !khopTho && !NGUY.test(A.fold(q))) || khopTho && G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "thuoc_tinh" && (G.y === "didau" || G.y === "angi")) && !(I.intent === "lichtrinh" && G.y === "diden") && !(G.y === "thuoc_tinh" && I.intent !== "ngoai_mien" && A.cacVe(q).length > 1) && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
+    var giaGio = I.want.join() === "hours" && !/\b(may (chuc|tram|nghin|ngan)|(may|nhung|gio) gio|gio nao|(gio|luc nao|khi nao) (mo|dong)|(mo|dong) cua|(mo|dong) luc|gio (giac|hoat dong|tham quan|lam viec))\b/.test(A.fold(q));
+    if (G && G.y && (khopTho || khopDu) && (!I.intent && (!I.want.length || giaGio) && G.p >= Math.max(G.nguong, giaGio ? 0.6 : G.y === "khancap" || !khopTho ? 0.4 : 0) && !((giaGio || !khopTho) && G.p < 0.85 && Math.min(A.fold(q).split(" ").length, A.fold(qTho).split(" ").length) < 8) && !(G.y === "khancap" && !khopTho && !NGUY.test(A.fold(q))) || khopTho && G.p >= G.nguong_de && !tach && Y_ML.indexOf(I.intent) >= 0 && !(I.intent === "chatchem" && G.y === "didau") && !(I.intent === "mang" && G.y === "angi") && !(I.intent === "thuoc_tinh" && (G.y === "didau" || G.y === "angi")) && !(I.intent === "lichtrinh" && G.y === "diden") && !(G.y === "thuoc_tinh" && I.intent !== "ngoai_mien" && A.cacVe(q).length > 1) && !(I.intent === "dilai" && G.y === "diden" && /\bmetro\b/.test(A.fold(q)))) && G.y !== I.intent) {
       if (G.y === "gia") { if (I.want.indexOf("price") < 0) I.want.push("price"); if (I.intent !== "didau") I.intent = ""; }
       else if (G.y === "mua") { I.intent = "mua"; if (I.want.indexOf("season") < 0) I.want.push("season"); }
       else I.intent = G.y;
