@@ -1010,6 +1010,83 @@ Biết mà chưa sửa: 11 câu hỏi mùa đi Lý Sơn ở các nửa học cũ
 
 Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 78,2%, 79,0% và 71,7%, đều dưới 85%.
 
+### Vòng tự học 2027-01-02 (14h, giờ Việt Nam)
+
+350 câu mới do Gemini đặt theo đề xoay 6 chủ đề (đủ cả 6): 8 kiểu (280 câu) bằng gemini-4-hydrogen; K6, K10 (70 câu) bằng gemini-3.5-flash-lite (gemini-pro-latest trả 429, gemini-4-hydrogen có lúc trả 429, 503). Gọi thẳng API với cùng đề bài. Chia đôi trước khi soát. Còn 333 câu: `dot/2027-01-02-14-tu-hoc-hoc.json` 173, `-kiem.json` 160 (bỏ 17 câu nhập nhằng). Câu đã sửa nhãn nằm trong `-goc.json` (trường `ly_do`): phần lớn là bỏ cờ nhập nhằng đặt thừa ở K6 và đổi nhãn gõ sai "dilen" thành `diden` hoặc `dilai`; 2 câu đổi hẳn nhãn ("ăn gì để không bị chặt chém" thành `angi`, câu cuối hỏi giá vé xe buýt thành `gia`).
+
+| | Trước | Sau |
+|---|---|---|
+| Nửa kiểm mới (160) | 73,1% (117) | 76,9% (123) |
+| Nửa học mới (173) | 80,3% (139) | 94,2% (163) |
+| Bộ Gemini (350) | 81,4% (285) | 81,4% (285) |
+| Cộng 23 bộ kiểm cũ (3433) | 2840 | 2884 |
+| 2026-12-24-07-tu-hoc (154) | 131 | 135 |
+| 2026-12-24-19-tu-hoc (149) | 134 | 136 |
+| 2026-12-24-kho (152) | 93 | 99 |
+| 2026-12-24-tu-hoc-2 (130) | 118 | 120 |
+| 2026-12-24-tu-hoc-3 (130) | 117 | 118 |
+| 2026-12-26-02-tu-hoc (154) | 137 | 141 |
+| 2026-12-26-14-tu-hoc (132) | 106 | 107 |
+| 2026-12-27-02-tu-hoc (160) | 135 | 136 |
+| 2026-12-27-14-tu-hoc (142) | 120 | 122 |
+| 2026-12-28-02-tu-hoc (150) | 136 | 137 |
+| 2026-12-29-02-tu-hoc (147) | 125 | 126 |
+| 2026-12-29-14-tu-hoc (153) | 133 | 134 |
+| 2026-12-29-20-tu-hoc (157) | 115 | 120 |
+| 2026-12-30-02-tu-hoc (156) | 130 | 132 |
+| 2026-12-31-02-tu-hoc (165) | 119 | 121 |
+| 2026-12-31-14-tu-hoc (164) | 125 | 129 |
+| 2027-01-01-02-tu-hoc (156) | 126 | 128 |
+| 2027-01-01-14-tu-hoc (143) | 114 | 116 |
+| 2027-01-02-02-tu-hoc (166) | 125 | 126 |
+| 4 bộ kiểm cũ còn lại | | không đổi số câu đúng |
+| Ngân hàng / live / ngoài dữ liệu | 956/961, 120/120, 20/20 | 956/961, 120/120, 20/20 |
+| Bộ sinh thêm (14.889) | 14.827 đúng, 11 CHẶN | 14.827 đúng, 11 CHẶN |
+| Câu thật từ diễn đàn (161) | 153, 0 CHẶN | 153, 0 CHẶN |
+
+Nửa kiểm theo chủ đề:
+
+| Chủ đề | Trước | Sau |
+|---|---|---|
+| Địa điểm tham quan | 10/16 | 11/16 |
+| Phương tiện đến nơi | 19/30 | 19/30 |
+| Đi lại tại chỗ | 10/15 | 10/15 |
+| Đặc sản | 23/32 | 27/32 |
+| Làng nghề | 27/34 | 28/34 |
+| Ăn uống | 28/33 | 28/33 |
+
+Nửa kiểm: 6 câu từ sai thành đúng, không câu nào từ đúng thành sai. Mức tăng 6 câu trên 160 vẫn nhỏ. Các bộ kiểm cũ thêm 44 câu đúng, nhưng chúng đã dùng để chọn ngưỡng và chống tụt nên không phải phép đo độc lập.
+
+**Lỗi chung tìm được (đáng giá nhất vòng này):** app viết đủ "ko", "j", "bn", "ks" trước khi hiểu câu, rồi so với câu gõ thô mà mô hình đã đoán; hai câu khác chữ nên gợi ý của mô hình bị bỏ, đúng ở nhóm câu teencode cần nó nhất. Nay so cả với bản đã viết đủ, chỉ cho lấp chỗ trống, không cho đè quy tắc. Tương tự, chữ "giờ" nghĩa là "bây giờ" từng bị đọc là hỏi giờ mở cửa và chặn gợi ý ("Bình Định giờ là tỉnh gì").
+
+Quy tắc mới từ nửa học:
+- "vs trẻ con", "vs gia đình" là "với", không phải so sánh 2 nơi. Vế cuối chỉ là lời đồn ("nghe nói ở đó chặt chém lắm") thì lấy vế có câu hỏi.
+- Trời mưa mà hỏi công an, bệnh viện hay mua gì ăn thì không ra gợi ý trú mưa.
+- Mang: xách, gửi đồ lên máy bay; gói sao cho khỏi dập; thủ sẵn, đem theo cái gì. Chỗ ngủ: chỗ nào ngủ bù, ngủ lại khu nào. Đi đến: limousine, xe khách bắt ở đâu. Chi phí: cả chuyến bao nhiêu, có đủ xoay không. Chặt chém: kéo tay đòi chở. Chỗ chơi: ra đâu chơi. Tỉnh mới: đổi địa giới, đặc sản tỉnh nào. Ngoài phạm vi: ôm lô đất, trọ nguyên căn, đổi sang ngoại tệ.
+- Giá 1 ký, 1 hộp "mấy trăm, mấy chục" ra danh sách món có khoảng giá, không ra tổng cả chuyến.
+
+Một thay đổi ở phần trả lời: hỏi mang đồ lên máy bay thì app nói thẳng chưa có quy định, chỉ người hỏi xem mục Hành lý của hãng. Trước đó app đưa danh sách đồ đi chơi hoặc đường đi, không dùng được. Câu trả lời này không chứa số hay quy định nào.
+
+Tự duyệt:
+- Thử ngược 16.323 câu của `tests/hypotheses`, `cau-that.json` và bộ mẫu câu: 2 câu đổi ý, cả 2 từ không ra ý thành đúng ("phú quốc cần đem theo gì", "thái bình đổi địa giới chưa").
+- Khoảng 100 câu tự đặt. Bắt được và đã sửa: "phu quoc ok ko mn" ra chỗ ngủ, "cát bà giờ sao rồi mn" ra thuộc tỉnh nào (nay câu dưới 8 chữ cần mô hình tin từ 0,85); "đủ xoay xe ở đèo" thành chi phí; "1 kg hành lý" thành món ăn; "cả chuyến chạy bao nhiêu km" thành chi phí; "kẹo tay" thành chặt chém; "cần mang gì khi đi máy bay ra Côn Đảo" phải giữ danh sách đồ.
+- Bộ câu thật từ diễn đàn bắt được 1 lỗi nặng: "update tình hình hoa hoét" ra số khẩn cấp. Đã sửa: câu viết tắt phải có chữ chỉ chuyện nguy mới ra khẩn cấp.
+- Đọc câu trả lời của cả 6 câu nửa kiểm vừa đúng: 5 câu dùng được (2 câu trong đó là lời nói thẳng app chưa có quy định hành lý). 1 câu chưa trọn: "thác Đứng tháng mấy nước trong" trước ra số khẩn cấp, nay ra danh sách thác, hồ quanh Đồng Xoài nhưng chưa trả lời tháng.
+- Đọc lại ngẫu nhiên 30 câu: không câu nào sai nhãn.
+- Quy tắc được commit chốt trước khi mở nửa kiểm (117 lên 123). Sau đó có sửa tiếp: nâng ngưỡng cho câu ngắn và câu có "giờ", bắt thêm "xách lên máy bay" viết liền (theo câu tự đặt), và câu trả lời hành lý. Câu trả lời hành lý được thêm sau khi đọc câu trả lời của nửa kiểm, dù nửa học cũng có lỗi này. Điểm nửa kiểm cuối vẫn là 123.
+- Không có giá, giờ, số điện thoại, tọa độ, khóa hay chuỗi kết nối trong phần sửa app.
+
+**Đã dạy lại lớp đầu ra nhưng không dùng** (thêm 139 câu nửa học): câu thử mẫu 94,8% so với mốc 96,2%, trượt cổng của `day.mjs` lần thứ 4 liền. `dau.json` và `cau-that.json` giữ bản cũ.
+
+`npm test`: các phần chạy bằng Node đạt hết. Hai phần trình duyệt hỏng trên máy của vòng này với lỗi `PROV_DATA is not defined`; chạy trên `main` cũng hỏng y như vậy. CI chạy `trinh-duyet.mjs`; `trang-admin.mjs` chưa được kiểm (không sửa gì ở trang admin).
+
+Biết mà chưa sửa:
+- Nhãn `gia` bị chấm sai dù câu trả lời đúng (giá thuê xe ra bảng giá thuê xe, giá 1 món ra danh sách món). Đây là lỗi cách chấm; vì vậy điểm thật cao hơn số trong bảng.
+- Câu viết tắt mà mô hình đoán sai thì nay ra sai ý thay vì thẻ tổng quan, ví dụ hỏi làng đan lát ở Bến Tre ra món ăn; "côn đảo có sóng đt ko" ra đường đi.
+- "Mang mắm ruốc bằng máy bay về Sài Gòn" vẫn ra đường đi.
+
+Chưa bão hòa theo luật: nửa kiểm trước khi sửa của 3 vòng gần nhất là 79,0%, 71,7% và 73,1%, đều dưới 85%.
+
 ## Theo dõi sau khi đưa lên
 
 - Tỷ lệ "Chưa đúng" trên câu có dùng mô hình (`res.ml` khác rỗng) so với câu chỉ dùng quy tắc. Mô hình làm tệ hơn thì nâng `NGUONG` (0 lên 0,5) trong `day.mjs`, hoặc tắt hẳn: xóa `<script src="ai/y-dinh-ml.js">` khỏi `index.html`.
