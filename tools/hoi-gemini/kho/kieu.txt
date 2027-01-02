@@ -1,10 +1,8 @@
-K1|Mồi từ khóa sai: câu chứa từ khóa của nhãn khác nhãn thật. Ví dụ "ăn gì để không say xe khi đi hà giang" là mang (không phải angi)
-K2|Hai ý trong một câu, ý chính đứng SAU; nhãn là ý chính. Ví dụ "đà lạt lạnh nhỉ, mà ở đó thuê xe máy ở đâu" là dilai
-K3|Phủ định, loại trừ: người hỏi nói rõ KHÔNG hỏi điều A mà hỏi điều B. Ví dụ "không hỏi giá vé, chỉ hỏi đi bằng gì ra cô tô" là diden
-K4|Hỏi vòng vo, KHÔNG có từ khóa rõ ràng nào; ý phải suy ra từ hoàn cảnh. Ví dụ "nhà có ông bà 80 tuổi, đi phong nha có nổi không"
-K5|Gõ ẩu: không dấu, sai chính tả, viết tắt, teencode (j, ko, bn, dc, sg, hn, dl, ks, tieg). Ví dụ "di dl tu sg mat bn tieg" là diden
-K6|Kể hoàn cảnh dài 40-80 chữ, câu hỏi thật nằm ở cuối, phần kể chứa nhiều từ khóa gây nhiễu
-K7|Từ đồng âm khi bỏ dấu: mua (mùa/mưa/mua), ve (vé/về), thuoc (thuộc/thuốc), gio (giờ/gió), an (ăn/an toàn), di (đi/dì); viết KHÔNG DẤU để gây nhầm
-K8|Tên nơi trùng từ thường: Lai Châu (đi lại), Bến Tre (bến xe), Hội An (hỏi ăn), Cửa Lò, Chợ Lách, Sơn Trà (trà), Đồng Văn, Bãi Cháy (cháy), Mũi Né (né), Tam Cốc, Hà Tiên (tiền); nhãn theo nghĩa thật của câu
-K9|Tỉnh cũ, sáp nhập, hỏi kiểu nghi ngờ, mỉa mai hoặc sai sự thật ("quảng nam bị xóa sổ rồi à", "bình định giờ ở đâu", "hà giang còn không"); phần lớn là thuoc_tinh nhưng xen câu có tên tỉnh cũ mà hỏi ý khác
-K10|Ngoài phạm vi nhưng giống du lịch: visa, vé số, mua đất, việc làm thời vụ, đổi ngoại tệ, đi nước ngoài, thuê nhà dài hạn; nhãn ngoai. Xen 1/3 câu trông như ngoài phạm vi nhưng thật ra là du lịch (ghi nhãn đúng)
+T1|Câu NGẮN 3-9 chữ, một ý, như gõ vào ô tìm kiếm hoặc bình luận. Ví dụ "Mộc Châu mùa nào đẹp nhất?", "thuê xe máy Hà Giang như nào"
+T2|Gõ vội trên điện thoại 5-15 chữ: nửa số câu không dấu, có ko/k/dc/bn/mn/ad/ạ vừa phải như người thật (không nhồi viết tắt vào mọi chữ). Ví dụ "tháng 10 ĐLat có mưa nhiều ko ạ"
+T3|Nói bằng giọng nói rồi máy chép lại: 10-25 chữ, không dấu câu, có từ đệm (à, ừm, thì, cái), đúng chính tả
+T4|Người lên kế hoạch cho một nhóm cụ thể (vợ chồng, con nhỏ, bố mẹ già, nhóm bạn, đi một mình), 12-30 chữ, có chi tiết số ngày, tháng, nơi xuất phát nhưng chỉ hỏi MỘT điều
+T5|Người ĐANG Ở nơi đó, cần ngay: giờ đi đâu, ăn đâu, đi bằng gì, hỏng xe, ốm, mất đồ, trời mưa, hết phòng; 6-20 chữ
+T6|Bài hỏi trong nhóm du lịch: chào hỏi, kể 1-2 câu hoàn cảnh rồi hỏi, 25-50 chữ, lễ phép hoặc thân mật. Ví dụ "Các bác ơi cho em hỏi, 2 vợ chồng em định đi..."
+T7|Đang phân vân lựa chọn hoặc hỏi lại cho chắc: "nên ... hay ...", "có nên ... không", "... có đáng đi không", "... được không"; 8-20 chữ; nhãn theo điều đang lựa chọn (xe cộ là diden/dilai, khu ở là odau, tháng là mua)
+T8|Hỏi về MỘT địa danh, món, làng nghề, phương tiện có tên thật và cụ thể (không hỏi chung cả tỉnh), 5-18 chữ: vé, đường vào, ăn ở đâu, mua ở đâu, có gì xem
